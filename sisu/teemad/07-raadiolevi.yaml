@@ -16,10 +16,37 @@ lisa:
     tekst: Raadiohorisont kilomeetrites on umbes 4,1 × ruutjuur antenni kõrgusest meetrites. 10 m kõrgune
       antenn annab umbes 13 km, 25 m umbes 20 km. Mõlema jaama kaugused liidetakse. Repiiter kõrges mastis
       pikendab sidet just seepärast.
-  - pealkiri: Ootamatu kauglevi
-    tekst: Suvel tekib vahel tihe sporaadiline E-kiht, mis toob 10 m, 6 m ja harva ka 2 m alale jaamad
-      üle Euroopa. Vaikse kõrgrõhkkonnaga võib 2 m ja 70 cm side ulatuda üle mere sadade kilomeetrite
-      taha.
+  - pealkiri: Miks lühilaine õhtul muutub
+    tekst: 'Päeval toodab Päike ionosfääri juurde, öösel see hõreneb. Sellel on kaks tagajärge. Neelav D-kiht
+      kaob pärast loojangut kiiresti, seepärast kuuled 80 m alal õhtul järsku jaamu üle Euroopa. Kõrgem F-kiht
+      hõreneb aeglasemalt ega suuda enam kõrgeid sagedusi tagasi peegeldada, seepärast vaibub 10 m ala.
+      Rusikareegel: päeval kõrgem sagedus, öösel madalam.'
+  - pealkiri: Miks naaber talveõhtul 80 m alalt kaob
+    tekst: 'Eesti-sisene 80 m side käib peaaegu otse üles ja tagasi. Talveõhtul võib ionosfäär jääda selleks
+      liiga hõredaks: laine läheb otse üles minnes kosmosesse, aga kaugele viltu minnes peegeldub endiselt.
+      Siis kuuled Saksamaad hästi, aga Tartut mitte. Jaam ei ole rikkis. Proovi uuesti päeval või lepi varuks
+      kokku teine ala.'
+  - pealkiri: Hämarik
+    tekst: Päikesetõusu ja loojangu ajal on D-kiht nõrk, aga kõrgem kiht veel või juba tugev. Siis võib 80 m
+      alal lühikest aega kuulda väga kaugeid jaamu, eriti neid, kes on ka ise hämariku piiril.
+  - pealkiri: Ülelevi ehk tropo
+    tekst: 'Tavaliselt on õhk kõrgemal külmem. Vaikse kõrgrõhkkonnaga võib soe õhk jääda külma peale. Selline
+      kiht painutab 2 m ja 70 cm laineid mööda maapinda edasi, vahel nagu toru sees. Side ulatub siis sadade
+      kilomeetrite taha, eriti üle mere: Soome, Rootsi ja kaugemale. Märgid: kõrge õhurõhk, tuulevaikus,
+      udu, selge õhtu või varahommik. Kuuled võõraid repiitereid ja FM-raadiosse ilmuvad kaugjaamad. Ülelevi
+      kestab tundidest mõne päevani. Eksamiküsimus M7D-10 räägib ainult ionosfäärist, vasta seal nii nagu
+      küsimustikus.'
+  - pealkiri: Sporaadiline E
+    tekst: Mai lõpust augustini tekib umbes 100 km kõrgusele vahel väga tihe laik. See peegeldab 10 m, 6 m ja
+      4 m, harva ka 2 m laineid. Korraga on kuulda üht piirkonda 800–2200 km kaugusel, näiteks Itaaliat, ja
+      signaal on tugev ka väikese võimsusega. Levi võib kaduda minutitega, seega pea side lühike.
+  - pealkiri: Virmalised ja meteoorid
+    tekst: Virmaliste ajal on lühilaine sageli halb, aga 6 m ja 2 m laine võib peegelduda virmalistelt endilt.
+      Suuna antenn põhja. Hääl on kähisev, telegraaf töötab kõnest paremini. Ka meteoori jälg peegeldab
+      ultralühilainet, enamasti ainult sekundi murdosa kuni mõne sekundi, seda kasutavad digiliigid.
+  - pealkiri: Kuidas teada, kas levi on
+    tekst: 'Kuula enne, kui kutsud. Lühilainel kuula SDR-iga, mis alal on jaamu. 2 m alal kuula kaugeid
+      repiitereid ja majakaid. Vaikus ei tähenda alati halba levi: vahel lihtsalt ei saada keegi. Kutsu CQ.'
 tabel:
   veerud: [Laineala, Päeval, Öösel]
   read:
@@ -27,3 +54,13 @@ tabel:
     - [20 m, kaugside, sageli kaugside]
     - [10 m, 'kaugside, kui Päike on aktiivne', enamasti lähiside]
     - [2 m ja 70 cm, otsenähtavus, otsenähtavus]
+seletustabelid:
+  - pealkiri: Ultralühilaine kaugele, mis on mis
+    tekst: Kaugused on tüüpilised, mitte piirid. Ülelevi tugevneb sageli sageduse kasvades, sporaadiline E
+      nõrgeneb.
+    veerud: [Nähtus, Millal, Alad, Kaugus]
+    read:
+      - [Otsenähtavus, alati, 2 m ja 70 cm, kümned kilomeetrid]
+      - [Ülelevi, 'kõrgrõhkkond, õhtu ja hommik', '2 m, 70 cm, 23 cm', sadu kilomeetreid]
+      - [Sporaadiline E, 'suvi, enamasti päeval', '10 m, 6 m, 4 m, harva 2 m', 800–2200 km]
+      - [Virmalised, magnettormi ajal, 6 m ja 2 m, kuni umbes 2000 km]
