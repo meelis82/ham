@@ -1,0 +1,59 @@
+name: Kontroll ja ehitus
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ehitus-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  ehita:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Kontrolli sisu
+        run: python ehitus/kontroll.py
+      - run: playwright install --with-deps chromium
+      - name: Ehita leht ja PDF-id
+        run: python ehitus/ehita.py
+      - name: Salvesta tulemus vaatamiseks
+        uses: actions/upload-artifact@v7
+        with:
+          name: eksam
+          path: valjund/
+          retention-days: 30
+      - name: Valmista GitHub Pages ette
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && vars.PAGES == 'jah'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: valjund/
+
+  avalda:
+    needs: ehita
+    # Lülita sisse: Settings > Secrets and variables > Actions > Variables: PAGES = jah
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && vars.PAGES == 'jah'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.leht.outputs.page_url }}
+    steps:
+      - id: leht
+        uses: actions/deploy-pages@v5
