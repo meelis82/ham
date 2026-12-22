@@ -130,6 +130,17 @@ def koostajad(veeb):
             + f'</ul><p>{LOPP}</p><p class="trap"><b>Kontakt.</b> Küsimused, ettepanekud ja leitud vead: {MEIL} ({kes}, {nimi.rstrip(")")}). Vea puhul lisa küsimuse number.</p></div>')
 
 
+def ettepanek():
+    """Jaluse kontaktikast: GitHubi vormid, kui repo on seadistatud, muidu ainult e-post."""
+    if not SEADED["repo"]:
+        return "<h2>Kontakt</h2>", "Kui sul on küsimusi, ettepanekuid või leidsid vea, kirjuta:"
+    vorm = f'https://github.com/{SEADED["repo"]}/issues/new?template='
+    return ("<h2>Tuli idee, kuidas õpikut täiendada?</h2><p>Pane see GitHubis kirja. Vormi täitmiseks on vaja tasuta GitHubi kontot.</p>"
+            f'<p class="nupud"><a href="{vorm}2-ettepanek.yml" target="_blank" rel="noopener">Tee ettepanek</a>'
+            f'<a href="{vorm}1-viga.yml" target="_blank" rel="noopener">Teata veast</a></p>',
+            "Kontot ei ole või on küsimus? Kirjuta:")
+
+
 # ---------- andmed skriptile ----------
 def js(x):
     return json.dumps(x, ensure_ascii=False).replace("</", "<\\/")
@@ -179,6 +190,7 @@ def ehita_leht(lehti, artifact=False):
         "/*TOP*/": jsread([[t["pealkiri"], t["kokkuvote"], t["pane_tahele"]] for t in TEEMAD]), "/*MORE*/": jsread(MORE), "/*QS*/": jsread(Q),
         "/*PLAN*/": js([[x["samm"], x["teemad"]] for x in OPPEPLAAN]), "/*DICT*/": js(SONASTIK),
         "/*PARANDA*/": js(parandus), "/*MEIL*/": js(SEADED["kontakt"]), "/*LK*/": str(lehti), "/*LYHIAADRESS*/": LYHIAADRESS,
+        "/*ETTEPANEK*/": ettepanek()[0], "/*KIRJUTA*/": ettepanek()[1],
         "/*KOOSTAJA*/": SEADED["koostaja"].replace(" (", ", ").rstrip(")"),
         "/*PDFKAUST*/": AADRESS if artifact else "",
     }
