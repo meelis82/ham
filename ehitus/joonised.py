@@ -42,5 +42,19 @@ antennituubid=svg(700,310,
  +cell(240,'täislaineraam','<path class="wv" d="M65 20H155V98H65Z"/><path class="ln" d="M110 98V122"/>'+gnd)
  +cell(475,'otsast toidetud traat','<path class="wv" d="M28 92L195 24"/><path class="ln" d="M20 88h16v14h-16zM28 102V122M195 24V122"/>'+gnd)+'</g>','Kuus antennitüüpi')
 antenni_korgus=svg(700,150,'<path class="gr" d="M0 128H700V150H0Z"/><path class="ln" d="M175 128V104M525 128V44"/><path class="wv" d="M130 104H220M480 44H570"/><path class="wd" d="M175 100V22M168 100L120 26M182 100L230 26"/><path class="wd" d="M532 40L655 8M518 40L395 8"/>'+tx(175,145,'madal: laine läheb üles, side lähedale','gt')+tx(525,145,'kõrge: laine läheb kaugele','gt'),'Antenni kõrgus ja kiirgusnurk')
+# ---------- antenni töö: vool ja pinge, kiirgusmuster ----------
+antenni_vool=svg(700,200,'<path class="wv" d="M110 110H344M356 110H590"/><path class="ln" d="M346 110V182M354 110V182"/>'
+ +'<path class="s" d="M110 110'+''.join(f'L{x} {110-62*math.sin((x-110)/480*math.pi):.1f}' for x in range(110,591,8))+'L590 110Z" opacity=".55"/>'
+ +'<path class="wd" d="'+''.join(f'{"L" if x>110 else "M"}{x} {110-62*math.cos((x-110)/480*math.pi):.1f}' for x in range(110,591,8))+'"/>'
+ +tx(350,38,'vool on suurim keskel')+tx(104,40,'pinge','','start')+tx(596,192,'pinge on suurim otstes','','end')+tx(338,176,'kaabel: palju voolu, vähe pinget','','end'),'Voolu ja pinge jaotus poollainedipoolil')
+# Horisontaalse dipooli muster traadiga risti, 28,5 MHz, keskmine pinnas. Arvutatud NEC-2 mudeliga, samm 3 kraadi seniidist horisondini.
+MUSTER=[('1/4 lainet', 63, [0.987, 0.987, 0.988, 0.99, 0.992, 0.994, 0.996, 0.998, 1.0, 1.0, 0.999, 0.996, 0.991, 0.983, 0.972, 0.956, 0.936, 0.911, 0.88, 0.843, 0.8, 0.75, 0.693, 0.628, 0.557, 0.479, 0.394, 0.303, 0.207, 0.105]), ('1/2 lainet', 28, [0.244, 0.243, 0.242, 0.24, 0.24, 0.244, 0.256, 0.276, 0.308, 0.35, 0.403, 0.464, 0.531, 0.603, 0.677, 0.749, 0.819, 0.881, 0.934, 0.973, 0.996, 0.999, 0.98, 0.937, 0.87, 0.777, 0.66, 0.52, 0.361, 0.186]), ('1 laine', 14, [0.23, 0.229, 0.227, 0.229, 0.239, 0.266, 0.312, 0.377, 0.458, 0.548, 0.642, 0.732, 0.809, 0.864, 0.887, 0.869, 0.802, 0.683, 0.514, 0.306, 0.132, 0.28, 0.527, 0.749, 0.913, 0.994, 0.977, 0.856, 0.638, 0.342])]
+def muster(x,nimi,nurk,g):
+    p=[(math.radians(90-3*i),r) for i,r in enumerate(g)];p=[(math.pi-a,r) for a,r in reversed(p)]+p[1:]
+    X=lambda a,r:f'{x+100*r*math.cos(a):.1f} {128-100*r*math.sin(a):.1f}'
+    return (f'<path class="th" d="M{x-104} 128A104 104 0 0 1 {x+104} 128"/><path class="wv" fill="none" d="M{x} 128L'+'L'.join(X(a,r) for a,r in p)+'Z"/>'
+            +f'<path class="ln" d="M{x-108} 128H{x+108}"/>'+tx(x,150,f'kõrgus {nimi}')+tx(x,170,f'tugevaim {nurk}° all' if nurk<60 else "enamik läheb üles"))
+kiirgusmuster=svg(700,180,''.join(muster(118+232*i,*m) for i,m in enumerate(MUSTER)),'Dipooli kiirgus külgvaates kolmel kõrgusel')
 CSS='.fig{display:block;width:100%;max-width:700px;height:auto;margin:6px 0}.fig text{fill:var(--ink)}.fig .b{fill:var(--blue)}.fig .s{fill:var(--sun)}.fig .bt{fill:#fff}.fig .st,.fig .gt{fill:#11131a}.fig .ln{fill:none;stroke:var(--ink);stroke-width:2}.fig .th{fill:none;stroke:var(--line);stroke-width:1.5}.fig .wv{fill:none;stroke:var(--link);stroke-width:3;stroke-linejoin:round}.fig .wd{fill:none;stroke:var(--link);stroke-width:3;stroke-dasharray:5 5}.fig .sk{fill:#ffd21f}.fig .gr{fill:#8fce9b}'
-JOONISED={"vooluahel":circ,"siinus":sine,"tingmargid":sym,"toiteplokk":psu,"saatja":txb,"vastuvotja":rxb,"modulatsioon":modw(),"levi":hop,"dipool":dip,"antennituubid":antennituubid,"antenni-korgus":antenni_korgus}
+JOONISED={"vooluahel":circ,"siinus":sine,"tingmargid":sym,"toiteplokk":psu,"saatja":txb,"vastuvotja":rxb,"modulatsioon":modw(),"levi":hop,"dipool":dip,"antennituubid":antennituubid,"antenni-korgus":antenni_korgus,
+ "antenni-vool":antenni_vool,"kiirgusmuster":kiirgusmuster}
