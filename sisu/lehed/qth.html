@@ -1,0 +1,50 @@
+<p>QTH tähendab sinu jaama asukohta. Tavaliselt piisab linnast, alevist või külast. Kodust aadressi eetris ei öelda, sest seda pole vaja ja kõik kuulevad.</p>
+<!--veeb-->
+<div class="calc"><label for="qth"><b>Leia oma lokaator</b></label><p>Ava <a href="https://www.openstreetmap.org/#map=8/58.700/25.200">OpenStreetMap</a>, liiguta oma koht kaardi keskele ja kopeeri brauseri aadress siia. Sobivad ka koordinaadid: kõigepealt laius, siis pikkus.</p>
+<div class="bar"><input id="qth" value="59.437, 24.754" autocomplete="off" spellcheck="false"><button class="go" id="geo" hidden>Kasuta minu asukohta</button><button class="go" id="mapb" hidden>Vali kaardilt</button></div>
+<div id="map" hidden></div>
+<p id="mapm" class="soft" role="status"></p>
+<div id="qo" aria-live="polite"></div>
+</div>
+<!--/veeb-->
+<h2>Kui täpselt seda öelda</h2>
+<table class="fr">
+<thead>
+<tr><th>Olukord</th><th>Täpsus</th><th>Näide</th></tr>
+</thead>
+<tbody>
+<tr><td>Kohalik FM-side</td><td>linn või linnaosa</td><td>„QTH on Tallinn, Kristiine“</td></tr>
+<tr><td>Lühilaine</td><td>linn või lähim tuntud koht</td><td>„QTH Tallinn“</td></tr>
+<tr><td>Autos või matkal</td><td>tee või lähim asula</td><td>„Tallinna–Tartu maantee, Mäo juures“</td></tr>
+<tr><td>2 m ja 70 cm kaugside, võistlused</td><td>6-kohaline lokaator</td><td>KO29JK</td></tr>
+<tr><td>FT8 ja muu digiside</td><td>4-kohaline lokaator</td><td>KO29</td></tr>
+<tr><td>Hädaolukord</td><td>nii täpselt kui võimalik</td><td>aadress või koordinaadid</td></tr>
+</tbody></table>
+<p>Kui töötad ajutiselt mujal, ütle selle koha QTH, mitte kodune. Teises piirkonnas lisa kutsungile ka piirkonna number, näiteks ES1ABCD/3.</p>
+<h2>Mis on lokaator</h2>
+<p>Lokaator on lühike kood, mis jagab maakera ruutudeks. Mida pikem kood, seda väiksem ruut. Mõõdud on Eesti kohta umbkaudsed.</p>
+<table class="fr">
+<thead>
+<tr><th>Kood</th><th>Ruudu suurus</th><th>Kasutus</th></tr>
+</thead>
+<tbody>
+<tr><td>KO29</td><td>113 × 111 km</td><td>digiside, lühilaine</td></tr>
+<tr><td>KO29JK</td><td>5 × 5 km</td><td>tavaline täpsus 2 m ja 70 cm alal</td></tr>
+<tr><td>KO29JK04</td><td>500 × 500 m</td><td>mikrolained, vaja harva</td></tr>
+</tbody></table>
+<p>Eetris öeldakse see tähestiku järgi: Kilo, Oscar, kaks, üheksa, Juliett, Kilo.</p>
+<!--pdf-->
+<h2>Kuidas enda oma leida</h2>
+<p>Veebilehel {{aadress}} on vahelehel „QTH“ kalkulaator: vali koht kaardilt või kopeeri sinna koordinaadid ja saad lokaatori. Asukoha leiad ka lehelt openstreetmap.org. Kaardil saab vaadata ka lehtedel levinecentral.com/ham/grid_square.php ja f5len.org/tools/locator.</p>
+<p><b>Minu lokaator:</b> ______________________ &nbsp; <b>Minu QTH:</b> ______________________________</p>
+<!--/pdf-->
+<h2>Eesti linnad</h2>
+<p>Arvutatud linna keskpunkti järgi. Linna servas võib viimane täht olla teine.</p>
+{{tabel:linnad}}<!--veeb-->
+<h2>Kaardid internetis</h2>
+<ul>
+<li><a href="https://www.openstreetmap.org/#map=8/58.700/25.200">OpenStreetMap</a>: tasuta kaart, kust saab asukoha kalkulaatorisse kopeerida.</li>
+<li><a href="https://www.levinecentral.com/ham/grid_square.php">Levine Central</a>: otsi aadressi, kutsungi või lokaatori järgi ja vaata ruutu kaardil.</li>
+<li><a href="https://f5len.org/tools/locator/">F5LEN</a>: suumi kaardil oma kohani ja loe täpne lokaator.</li>
+</ul>
+<!--/veeb-->

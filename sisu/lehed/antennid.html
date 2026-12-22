@@ -1,0 +1,95 @@
+<p>Antenn on jaama kõige tähtsam osa. Sama 10 W annab hea antenniga sideme ja halva antenniga vaikuse. Alusta lihtsast antennist, pane see nii kõrgele ja vabalt kui saad, ning alles siis mõtle võimsusele.</p>
+<!--veeb-->
+<div class="calc"><label for="af"><b>Antenni mõõtude kalkulaator</b></label><p>Kirjuta sagedus megahertsides või vali laineala.</p>
+<div class="bar"><input id="af" inputmode="decimal" autocomplete="off" value="145"></div>
+<div class="bar" id="afb"></div>
+<div id="ao" aria-live="polite"></div>
+</div>
+<!--/veeb-->
+<h2>Milline antenn valida</h2>
+<table class="fr">
+<thead>
+<tr><th>Olukord</th><th>Hea algus</th><th>Miks</th></tr>
+</thead>
+<tbody>
+<tr><td>Rõdu või korter</td><td>2 m ja 70 cm vertikaal väljas</td><td>väike, sobib FM-iks ja repiiteriteks</td></tr>
+<tr><td>Oma maja või maakoht</td><td>vertikaal katusele ja 80 m traat puude vahele</td><td>kohalik side ja kogu Eesti</td></tr>
+<tr><td>Auto</td><td>magnetjalaga varras katuse keskel</td><td>katus on vastukaal</td></tr>
+<tr><td>Matk või välipäev</td><td>otsast toidetud traat või rulli keeratav dipool</td><td>kerge, üks puu on piisav</td></tr>
+<tr><td>Kaugside 2 m ja 70 cm alal</td><td>Yagi pööraja või käega</td><td>suunab sama võimsuse ühte kohta</td></tr>
+</tbody></table>
+<p>Korterelamus küsi enne välisantenni paigaldamist luba korteriühistult.</p>
+<h2>Põhitüübid</h2>
+{{joonis:antennituubid}}<dl class="pairs">
+<div><dt>Dipool</dt>
+<dd>Kaks võrdset haru, kaabel keskel. Kiirgab kõige rohkem traadiga risti.</dd>
+</div>
+<div><dt>Ümberpööratud V</dt>
+<dd>Dipool ühe mastiga. Hoia harude vaheline nurk üle 90 kraadi ja otsad käeulatusest kõrgemal. Tee harud paar protsenti lühemaks.</dd>
+</div>
+<div><dt>Vertikaal</dt>
+<dd>Kiirgab igasse suunda ja madala nurga all. Vajab vastukaalu: radiaale, autokatust või plekk-katust.</dd>
+</div>
+<div><dt>Yagi</dt>
+<dd>Aktiivne element, taga reflektor ja ees direktorid. Kolm elementi annab umbes 5–6 dB dipooliga võrreldes ehk ligi neljakordse võimsuse ühes suunas.</dd>
+</div>
+<div><dt>Täislaineraam</dt>
+<dd>Traat ringiratast, pikkus umbes 306 / sagedus (MHz) meetrit. Vaikne vastuvõtt, vajab mitut kinnituspunkti.</dd>
+</div>
+<div><dt>Otsast toidetud traat</dt>
+<dd>Poollainetraat, mille ühes otsas on umbes 49 : 1 trafo. Lihtne üles panna, aga kaabel vajab drosselit.</dd>
+</div>
+</dl>
+<h2>Kõrgus ja suund</h2>
+{{joonis:antenni-korgus}}<p>Lühilainel loeb kõrgus lainepikkustes. Dipool veerandlaine kõrgusel kiirgab peamiselt üles ja sobib naaberriikideni. Kaugsideks peaks see olema vähemalt poole lainepikkuse kõrgusel: 10 m alal on see 5 m, 80 m alal 40 m. Seepärast on 80 m D-klassi jaoks enamasti Eesti ja lähiriikide ala.</p>
+<p>Ultralühilainel võidab see, kelle antenn on kõrgemal ja vabam. Kohalikuks FM-sideks pane antenn püsti. SSB kaugsides 2 m ja 70 cm alal kasutatakse pikali antenne. Vale asend võib maksta 20 dB.</p>
+<h2>Mõõdud D-klassi lainealadele</h2>
+{{tabel:antenni-moodud}}<p>Need on alguspikkused. Jäta traat paar protsenti pikemaks ja lühenda mõõtes. Isoleeritud traat tuleb veidi lühem kui paljas.</p>
+<h2>Ehita ise: 2 m vertikaal</h2>
+<ol class="steps">
+<li>Võta kruviaukudega SO-239 pesa ja umbes 3 m jäika vasktraati (2 mm).</li>
+<li>Lõika üks 50 cm traat ja joota see pesa keskkontakti külge püsti. See on kiirgur.</li>
+<li>Lõika neli 52 cm traati ja kinnita need pesa nurkadesse. Need on radiaalid.</li>
+<li>Painuta radiaalid umbes 45 kraadi alla. Nii tuleb takistus 50 Ω lähedale.</li>
+<li>Mõõda SWR 145 MHz juures ja lühenda kiirgurit 2–3 mm kaupa.</li>
+<li>Kata ühendused välistingimustes veekindlalt ja pane traatide otstesse kork, et keegi silma ei vigastaks.</li>
+</ol>
+<h2>Häälestamine</h2>
+<p>Mõõda SWR laineala alguses, keskel ja lõpus. Otsi, kus see on kõige väiksem.</p>
+<ul>
+<li>Madalaim koht on soovitust <b>allpool</b>: antenn on liiga pikk, lühenda.</li>
+<li>Madalaim koht on soovitust <b>ülalpool</b>: antenn on liiga lühike, pikenda.</li>
+</ul>
+<div class="ex"><b>Uus pikkus = vana pikkus × madalaima SWR-i sagedus / soovitud sagedus</b><p>40,0 m dipool on parim 3,55 MHz juures, sina tahad 3,65 MHz: 40,0 × 3,55 / 3,65 = 38,9 m. Lühenda kumbagi haru umbes 55 cm.</p>
+</div>
+<p>Häälesti ehk tuuner teeb saatja rahulolevaks, aga antenni ja kaabli kadusid see ei vähenda. Ka väga hea SWR ei tõesta, et antenn kiirgab hästi: koormustakisti SWR on samuti 1 : 1.</p>
+<h2>Kaabel, balun ja drossel</h2>
+<table class="fr">
+<thead>
+<tr><th>10 m kaablit, saatja 10 W</th><th>2 m alal jõuab antenni</th><th>70 cm alal</th></tr>
+</thead>
+<tbody>
+<tr><td>RG-58, 5 mm</td><td>6,6 W</td><td>4,7 W</td></tr>
+<tr><td>RG-213, 10 mm</td><td>8,2 W</td><td>7,0 W</td></tr>
+<tr><td>väikese kaoga 10 mm</td><td>9,0 W</td><td>8,1 W</td></tr>
+</tbody></table>
+<p>Arvud on umbkaudsed, täpsed kaod leiad kaabli andmelehelt.</p>
+<p>Dipool on sümmeetriline, koaksiaalkaabel ei ole. Ilma balunita võib ka kaabel kiirgama hakata ja tuua häireid koju. Lihtne lahendus on 1 : 1 balun või ferriidid kaablil kohe antenni juures.</p>
+<h2>Ohutus</h2>
+<ul>
+<li>Mast ja traat peavad igas suunas kukkudes elektriliinist eemale jääma. Traati ei visata kunagi üle liini.</li>
+<li>Ühenda antenn enne äikest lahti. Statsionaarne mast ja kaabel vajavad maandust ja liigpingekaitset, küsi abi elektrikult.</li>
+<li>Traatantenni otstes on saate ajal kõrge pinge. Hoia need käeulatusest eemal.</li>
+<li>Jäta puude vahele traadile lõtku, sest tuul liigutab puid.</li>
+</ul>
+<h2>Sagedased vead</h2>
+<ul>
+<li>Antenn on toas või vastu plekkseina.</li>
+<li>Vertikaalil puudub vastukaal.</li>
+<li>70 cm alal on pikk peenike kaabel.</li>
+<li>Vesi on pistikus: SWR muutub vihmaga.</li>
+<li>Traat lõigati kohe täpseks ja jäi lühikeseks.</li>
+</ul>
+<!--veeb-->
+<p class="lk"><button data-t="6">Eksamiküsimused: teema 6</button><button data-t="7">Raadiolevi: teema 7</button></p>
+<!--/veeb-->
