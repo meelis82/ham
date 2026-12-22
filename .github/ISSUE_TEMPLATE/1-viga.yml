@@ -1,0 +1,24 @@
+name: Leidsin vea
+description: Vale selgitus, aegunud info, trükiviga või katkine link
+title: 'Viga: '
+labels: [viga]
+body:
+  - type: input
+    id: koht
+    attributes:
+      label: Kus viga on?
+      description: Küsimuse number või peatükk
+      placeholder: M7D-9 või Antennid, häälestamine
+    validations:
+      required: true
+  - type: textarea
+    id: mis
+    attributes:
+      label: Mis on valesti ja kuidas peaks olema?
+    validations:
+      required: true
+  - type: input
+    id: allikas
+    attributes:
+      label: Allikas
+      description: Link või raamat, kui tead. Aitab parandust kiiremini kinnitada.
