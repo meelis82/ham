@@ -1,0 +1,7 @@
+# Üldised seaded. Kui aadress või repo muutub, muuda ainult siin.
+aadress: https://temp.sipsu.eu/eksam/   # kus leht avalikult on, kaldkriipsuga lõpus
+repo: meelis82/ham                       # GitHubi repo. Tühi ('') = parandamise linke ei näidata
+haru: main
+koostaja: ES1MVLI (Meelis Valgeväli)
+kontakt: [meelis82, gmail.com]          # e-post kahes osas, et robotid seda ei korjaks
+allikad_vaadatud: 21.–22.12.2026
