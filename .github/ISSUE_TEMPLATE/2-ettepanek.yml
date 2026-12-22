@@ -1,0 +1,16 @@
+name: Mul on ettepanek
+description: Uus teema, parem selgitus, joonis või idee
+title: 'Ettepanek: '
+labels: [ettepanek]
+body:
+  - type: textarea
+    id: mis
+    attributes:
+      label: Mida võiks lisada või muuta?
+    validations:
+      required: true
+  - type: textarea
+    id: miks
+    attributes:
+      label: Keda see aitab?
+      placeholder: Algajal jääb arusaamatuks, miks…
