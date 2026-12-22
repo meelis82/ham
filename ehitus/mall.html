@@ -19,17 +19,17 @@ button.go{background:var(--blue);border-color:var(--blue);color:#fff;font-weight
 <style>
 header{background:var(--blue);color:#fff;padding-top:28px}header p{margin-top:10px;max-width:62ch}
 .pdf{display:inline-block;background:var(--sun);color:#11131a;font-weight:600;text-decoration:none;padding:10px 16px;border-radius:6px;margin-top:4px}
-#dial{display:grid;grid-template-columns:repeat(12,1fr);margin-top:24px;gap:2px}
+#dial{display:grid;grid-template-columns:repeat(12,1fr);margin-top:10px;gap:2px}header .vali{margin-top:22px}
 #dial button{background:none;border:0;border-radius:0;color:#fff;padding:0 2px 8px;text-align:center;font-weight:800;font-size:18px}
 #dial i{display:block;height:58px;margin-bottom:8px;background:repeating-linear-gradient(90deg,#ffffff66 0 1px,transparent 1px 12.5%) bottom/100% 14px no-repeat;border-left:2px solid #fff;position:relative}
 #dial i b{position:absolute;left:0;bottom:0;width:100%;background:var(--sun)}
-#dial [aria-current=true]{background:#0d2f92}
+#dial button{cursor:pointer}#dial button:hover{background:#ffffff26}#dial [aria-current=true],#dial [aria-current=true]:hover{background:#0d2f92}
 nav{border-bottom:1.5px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:2}nav .w{display:flex;overflow-x:auto;gap:4px}
 @media(min-width:700px){nav .w{flex-wrap:wrap}nav a{padding-block:9px 6px!important}}
 nav a{flex:none;color:var(--ink);text-decoration:none;padding:14px 12px 11px;border-bottom:4px solid transparent;font-weight:600}nav a[aria-current=page]{border-color:var(--blue)}
 @media(max-width:560px){#dial{grid-template-columns:repeat(6,1fr)}#dial i{height:34px}nav a{padding-inline:8px}}
 </style>
-<header><div class="w"><h1>Raadioamatööri D&#8209;klass</h1><p>150 küsimust 12 teemas. Eksamil on 20 küsimust, läbimiseks on vaja 15 õiget, aega on kuni kaks tundi. Lisaks tuleb pidada üks FM-raadioside.</p><p id="sum"></p><p><a class="pdf" data-pdf="D-klassi-opik.pdf" href="/*PDFKAUST*/D-klassi-opik.pdf" download>Laadi alla printimiseks (PDF, /*LK*/ lk)</a> <span role="status"></span></p><div id="dial" aria-label="Teemad"></div></div></header>
+<header><div class="w"><h1>Raadioamatööri D&#8209;klass</h1><p>150 küsimust 12 teemas. Eksamil on 20 küsimust, läbimiseks on vaja 15 õiget, aega on kuni kaks tundi. Lisaks tuleb pidada üks FM-raadioside.</p><p id="sum"></p><p><a class="pdf" data-pdf="D-klassi-opik.pdf" href="/*PDFKAUST*/D-klassi-opik.pdf" download>Laadi alla printimiseks (PDF, /*LK*/ lk)</a> <span role="status"></span></p><p class="vali"><b>Vali teema:</b> vajuta numbrile.</p><div id="dial" role="group" aria-label="Teemad"></div></div></header>
 <nav><div class="w"><a href="#alusta">Alusta</a><a href="#alused">Alused</a><a href="#opi">Õpi</a><a href="#harjuta">Harjuta</a><a href="#eksam">Proovieksam</a><a href="#antennid">Antennid</a><a href="#aegunud">Vanad küsimused</a><a href="#sagedused">Sagedused</a><a href="#qth-lokaator">QTH</a></div></nav>
 <style>
 main{padding-block:32px 64px}section{display:grid;gap:20px}
