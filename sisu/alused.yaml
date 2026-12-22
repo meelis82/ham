@@ -26,7 +26,8 @@
     - 'Võrgupinge 230 V on efektiivväärtus: nii tugev on selle mõju. Laine tipp ulatub umbes 325 voldini.'
   joonis: siinus
   valem: Lainepikkus (m) = 300 / sagedus (MHz)
-  naide: '7 MHz: 300 / 7 = 43 m. 100 MHz (FM-raadio): 300 / 100 = 3 m.'
+  naide: '300 on valguse kiirus miljonites meetrites sekundis. 7 MHz: 300 / 7 = 43 m. 100 MHz (FM-raadio): 300
+    / 100 = 3 m.'
 
 - pealkiri: Komponendid ja skeemi lugemine
   teemad: [2]
