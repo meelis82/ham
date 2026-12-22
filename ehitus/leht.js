@@ -102,6 +102,13 @@ addEventListener('keydown',e=>{if(!$('v-harjuta').hidden&&!/SELECT|INPUT/.test(e
 addEventListener('hashchange',route);
 addEventListener('claude:export',e=>e.detail.setRows('#list',Q.map(q=>({Nr:q.id,Teema:T[q.m-1][0],Küsimus:q.q,Õige:q.a[q.c],Valed:q.a.filter((_,i)=>i!==q.c).join(' / '),Selgitus:q.w,Märkus:q.old?'Vananenud: '+q.old:q.dis||''}))));
 const boot=d=>{try{load(JSON.parse(localStorage.getItem(KEY)))}catch{}load(d);if(d?.q)$('qth').value=d.q;delete S.q;if(d?.af)$('af').value=d.af;delete S.af;delete S.fb;qth();ant();head();learn();$('oldl').innerHTML=Q.filter(q=>q.old).map(q=>card(q)).join('');$('disl').innerHTML=Q.filter(q=>q.dis).map(q=>card(q)).join('');route()};
+// Ettepaneku- ja veavorm avanevad eeltäidetult: kaasa läheb teema, küsimus või vaheleht, mida parajasti vaadati.
+const koht=()=>{const v=[...document.querySelectorAll('nav a')].find(a=>a.hasAttribute('aria-current')),h=v?.hash;
+ if(h==='#harjuta'&&S.p?.ids[S.p.i])return S.p.ids[S.p.i];
+ if(h==='#opi')return $('find').value.trim()?'':`Teema ${S.t}. ${T[S.t-1][0]}`;
+ return v?.textContent||''};
+document.addEventListener('click',ev=>{const a=ev.target.closest('a[data-vorm]');if(!a)return;const u=new URL(a.href),k=koht(),viga=a.dataset.vorm==='viga';
+ u.searchParams.set('title',(viga?'Viga: ':'Ettepanek: ')+k);if(viga)u.searchParams.set('koht',k);a.href=u});
 // Artifactis salvestab nupp kaasasoleva PDF-i; mujal on see tavaline link.
 let dl=null;window.claude?.use?.('downloads').then(d=>{dl=d},()=>{});
 document.addEventListener('click',async ev=>{

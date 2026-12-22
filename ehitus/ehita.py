@@ -122,7 +122,7 @@ def koostajad(veeb):
         s = ('<h2 style="font-size:20px;color:var(--ink)">Koostajad ja allikad</h2>' + f'<p style="margin-top:8px">{KES}</p><ul style="margin:8px 0;padding-left:20px">'
              + "".join(f'<li><a href="{x["aadress"]}">{x["nimi"]}</a>: {x["milleks"]}</li>' for x in ALLIKAD) + f"</ul><p>{LOPP}</p>")
         if SEADED["repo"]:
-            s += (f'<p style="margin-top:8px"><b>Tahad midagi parandada?</b> Õpiku lähtefailid ja muudatusettepanekud on <a href="https://github.com/{SEADED["repo"]}">GitHubis</a>.</p>')
+            s += (f'<p style="margin-top:8px"><b>Tahad teksti ise muuta?</b> <a href="https://github.com/{SEADED["repo"]}/blob/{SEADED["haru"]}/KAASTOO.md">Juhend kaastöölisele</a>.</p>')
         return s
     kes, _, nimi = SEADED["koostaja"].partition(" (")
     return ('<div style="break-inside:avoid"><h2>Koostajad ja allikad</h2>' + f"<p>{KES}</p><ul>"
@@ -136,8 +136,8 @@ def ettepanek():
         return "<h2>Kontakt</h2>", "Kui sul on küsimusi, ettepanekuid või leidsid vea, kirjuta:"
     vorm = f'https://github.com/{SEADED["repo"]}/issues/new?template='
     return ("<h2>Tuli idee, kuidas õpikut täiendada?</h2><p>Pane see GitHubis kirja. Vormi täitmiseks on vaja tasuta GitHubi kontot.</p>"
-            f'<p class="nupud"><a href="{vorm}2-ettepanek.yml" target="_blank" rel="noopener">Tee ettepanek</a>'
-            f'<a href="{vorm}1-viga.yml" target="_blank" rel="noopener">Teata veast</a></p>',
+            f'<p class="nupud"><a data-vorm="ettepanek" href="{vorm}2-ettepanek.yml" target="_blank" rel="noopener">Tee ettepanek</a>'
+            f'<a data-vorm="viga" href="{vorm}1-viga.yml" target="_blank" rel="noopener">Teata veast</a></p>',
             "Kontot ei ole või on küsimus? Kirjuta:")
 
 
