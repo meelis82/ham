@@ -10,6 +10,12 @@ lisa:
   - pealkiri: Kuidas lainepikkust peast arvutada
     tekst: 'Jaga 300 sagedusega megahertsides ja saad pikkuse meetrites. Lainealade nimed ongi selle tehte
       ümardatud vastused: 145 MHz on „2 meetrit“, 433 MHz on „70 sentimeetrit“.'
+  - pealkiri: Kust tuleb 300
+    tekst: 'See on valguse kiirus. Raadiolaine läbib sekundis umbes 300 miljonit meetrit. 145 MHz tähendab
+      145 miljonit võnget sekundis. Ühe sekundiga jõuab laine 300 miljoni meetri kaugusele ja selle maa
+      peale mahub 145 miljonit võnget. Ühe võnke pikkus on seega 300 miljonit / 145 miljonit. Miljonid
+      taanduvad välja ja jääb 300 / 145 = 2,07 m. Seepärast peab sagedus olema megahertsides. Täpne arv on
+      299,8, aga 300-ga on lihtsam arvutada.'
   - pealkiri: Kuidas ühikud omavahel seotud on
     tekst: 'Oomi seadus: pinge = vool × takistus. Võimsus = pinge × vool. Näide: kui 12 V transiiver võtab
       saates 5 A, kulub 60 W. Osa sellest läheb soojuseks, seega antenni jõuab vähem.'
