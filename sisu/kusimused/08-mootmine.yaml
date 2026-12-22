@@ -1,0 +1,87 @@
+# Küsimuse ja vastuste sõnastus on ametlik, ära seda muuda. Paranda selgitust, vananenud või tapsustus rida.
+
+- id: M8D-1
+  kusimus: 'Mõõteriista kasutamisel:'
+  A: Peate jälgima, et mõõteriista hoitakse hoolikalt ja kasutatakse ainult ettenähtud otstarbel.
+  B: Peate jälgima, et mõõteriista näidu õigsust oleks perioodiliselt kontrollitud.
+  C: Mõlemad eespool toodud tingimused on olulised.
+  oige: C
+  selgitus: Oluline on nii õige kasutus kui ka näidu kontroll.
+
+- id: M8D-2
+  kusimus: Kuidas mõõteriistu kontrollitakse?
+  A: Mõõdetakse tuntud suurusega parameetrit ja vaadatakse, kas mõõteriista näit läheb oodatava näiduga
+    kokku.
+  B: Mõõteriist on korras, kui näidu lugemisega pole probleeme.
+  C: Mõõteriistu pole vaja kontrollida, kuna tootja on neile andnud piisava garantii.
+  oige: A
+  selgitus: Mõõda midagi, mille väärtust tead, ja võrdle.
+
+- id: M8D-3
+  kusimus: 'Digitaalnäiduga mõõteriista eeliseks osutiga mõõteriista ees on:'
+  A: Suurem täpsus.
+  B: Suurem töökindlus.
+  C: Eespool toodud asjaolud ei sõltu mõõteriista näidu lugemise viisist.
+  oige: C
+  selgitus: Täpsus ja töökindlus sõltuvad riistast, mitte näidu kujust.
+
+- id: M8D-4
+  kusimus: Kas digitaalnäiduga mõõteriista näidu õigsust on vaja kontrollida?
+  A: Kontroll pole vajalik, kuna sellise mõõteriista näit on alati stabiilne ja kergesti loetav.
+  B: Kontroll on vajalik iga mõõtmise ees ja järel, kuna selline mõõteriist võib näidata mida iganes.
+  C: Kontroll on vajalik, kui tekib kahtlus näidu õigsuses, või kui mõõteriista pole pikka aega kontrollitud.
+  oige: C
+  selgitus: Numbrid ekraanil ei tähenda, et näit on õige.
+
+- id: M8D-5
+  kusimus: 'Te tahate veenduda, et elektrivõrgust saadav pinge on 220 volti. Selleks Te saate kasutada:'
+  A: Kahte suure takistusega takistit.
+  B: Testrit.
+  C: Sagedusanalüsaatorit.
+  oige: B
+  selgitus: Tester ehk multimeeter mõõdab pinget.
+
+- id: M8D-6
+  kusimus: 'Testri kasutamise põhieeliseks on:'
+  A: Kasutamismugavus, kuna üks seade võimaldab mõõta mitut parameetrit ja erinevaid mõõtepiirkondi.
+  B: Suurem täpsus ja töökindlus võrreldes kõigi teiste mõõteriistadega.
+  C: Seadme kergus.
+  oige: A
+  selgitus: Üks tester mõõdab pinget, voolu ja takistust.
+
+- id: M8D-7
+  kusimus: 'Testriga elektrivõrgust saadava pinge mõõtmisel:'
+  A: Tuleb välja lülitada kõik elektriseadmed.
+  B: On vaja jälgida, et on valitud sobiv mõõtepiirkond.
+  C: Tuleb kaks nädalat varem teatada Eesti Energiasse, et nad saaksid voolu katkestada.
+  oige: B
+  selgitus: Vale mõõtepiirkond võib testri rikkuda ja olla ohtlik.
+  vananenud: Valikvastus nimetab Eesti Energiat. Elektrivõrgu eest vastab nüüd võrguettevõtja, enamasti
+    Elektrilevi. Õige vastus ei muutu.
+
+- id: M8D-8
+  kusimus: 'Testriga takistuse mõõtmisel tuleb jälgida järgmist:'
+  A: Mõõdetav takistus ei tohi olla liiga suur, kuna mõõteseade võib läbi põleda.
+  B: Mõõdetav takistus ei tohi olla liiga väike, kuna mõõteseadme näitu ei õnnestu fikseerida.
+  C: Mõõdetav takistus ei tohi olla pinge all.
+  oige: C
+  selgitus: Pinge all ei saa õiget näitu ja võid riista rikkuda.
+  tapsustus: 'ES2ICE on siin õiget vastust muutnud: varem oli märgitud variant „ei tohi olla liiga väike“.
+    Praegune vastus on tehniliselt õige.'
+
+- id: M8D-9
+  kusimus: 'Antennielemendi pikkuse mõõtmiseks kasutatakse:'
+  A: Testrit.
+  B: Mõõdulinti.
+  C: Seisulainekoefitsienti.
+  oige: B
+  selgitus: Antennielement on füüsiline pikkus, seega mõõdulint.
+
+- id: M8D-10
+  kusimus: Kas saatja poolt kiiratava raadiolainete pikkuse mõõtmiseks saab kasutada joonlauda?
+  A: Ei saa ainult siis, kui joonlaua mõõtmed erinevad tunduvalt lainepikkusest.
+  B: Saab, kui mõõtja piisavalt kiiresti tegutseb.
+  C: Ei saa, tuleb kasutada spektrianalüsaatorit.
+  oige: C
+  selgitus: Lainet joonlauaga ei mõõda. Mõõdetakse sagedus ja arvutatakse pikkus.
+  tapsustus: Spektrianalüsaator mõõdab sagedust, lainepikkus arvutatakse sellest.

@@ -1,0 +1,86 @@
+# Küsimuse ja vastuste sõnastus on ametlik, ära seda muuda. Paranda selgitust, vananenud või tapsustus rida.
+
+- id: M9D-1
+  kusimus: Milliseid raadiohäireid võib sidepidamine põhjustada?
+  A: Televiisorite vilkumist ja häireid elektroonikaseadmete töös.
+  B: Helivõimendusseadmetele vahelesegamist.
+  C: Kõiki ülaltoodud häireid.
+  oige: C
+  selgitus: Lähedal olev saatja võib häirida mitut liiki elektroonikat.
+
+- id: M9D-2
+  kusimus: Mis võib olla häirete põhjuseks amatöörsides?
+  A: Lähedalasuvad elektriseadmed.
+  B: Atmosfäärihäired või teised raadiojaamad.
+  C: Kõik ülalloetletud asjaolud.
+  oige: C
+  selgitus: Häire võib tulla seadmetest, loodusest või teistest jaamadest.
+
+- id: M9D-3
+  kusimus: Kas Päike võib põhjustada atmosfäärihäireid?
+  A: Ei, sest Päike asub väga kaugel.
+  B: Jah, sest Päikeselt jõuavad Maale ionosfääri seisundit mõjutavad osakesed.
+  C: Päike suudab atmosfäärihäireid tekitada ainult päevasel ajal.
+  oige: B
+  selgitus: Päikeselt tulevad osakesed mõjutavad ionosfääri.
+
+- id: M9D-4
+  kusimus: 'Kui Teie naabrid kaebavad raadiojaama poolt põhjustatud raadiohäireid, siis:'
+  A: Viite raadiojaama viivitamatult mujale.
+  B: Katsute selgusele jõuda, kas ja kuidas on häired Teie raadiojaama tööga seotud.
+  C: Ostate naabritele paremad seadmed.
+  oige: B
+  selgitus: Kõigepealt selgita, kas põhjus on üldse sinu jaam.
+
+- id: M9D-5
+  kusimus: 'Kui Teie naabrid kaebavad raadiojaama poolt põhjustatud liiga suure võrgupinge üle, siis:'
+  A: Viite raadiojaama viivitamatult mujale.
+  B: Teete kõik endast oleneva, et võrgupinge normaliseerida.
+  C: Soovitate neil pöörduda Eesti Energiasse, kuna liiga suur võrgupinge ei sõltu kuidagi Teie raadiojaamast.
+  oige: C
+  selgitus: Amatöörjaam ei tõsta võrgupinget.
+  vananenud: Võrgupinge murega tuleb nüüd pöörduda oma võrguettevõtja poole, enamasti Elektrilevisse.
+    Eksamil vali ikkagi Eesti Energia vastus.
+
+- id: M9D-6
+  kusimus: 'Kui raadiojaam asub suures linnas, siis sidepidamisel:'
+  A: Esineb rohkem häireid kui maal, kuna linnas on rohkem elektriseadmeid.
+  B: Esineb vähem häireid kui maal, kuna linnamajad on kõrgemad.
+  C: Häirete tugevus ei sõltu raadiojaama asukohast.
+  oige: A
+  selgitus: Rohkem elektriseadmeid tähendab rohkem häireid.
+
+- id: M9D-7
+  kusimus: 'Äikese ajal töötades tuleb silmas pidada, et:'
+  A: Äikesest tingitud häired segavad raadiosidet oluliselt.
+  B: Tuleb vältida vee sattumist mööda kaablit transiiverisse.
+  C: Äikese ajal ei tohi töötada.
+  oige: C
+  selgitus: Äikese ajal on välgu oht. Lõpeta töö ja ühenda antenn lahti.
+
+- id: M9D-8
+  kusimus: 'Teiste raadiojaamade poolt põhjustatud häirete kõrvaldamiseks:'
+  A: Saadetakse kaebus Tehnilise Järelvalve Ametisse.
+  B: Proovitakse muuta antenni suunda või segavalt jaamalt kõrvale häälestada.
+  C: Kõik ülalloetletud teguviisid võivad aidata.
+  oige: B
+  selgitus: 'Alusta sellest, mida saad ise teha: antenni suund ja sagedus.'
+  vananenud: Asutuse nimi on vana. ERAÜ failis on Sideamet, ES2ICE lehel Tehnilise Järelevalve Amet. Praegu
+    on see TTJA. Õige vastus ei muutu.
+
+- id: M9D-9
+  kusimus: Mida tuleb silmas pidada, kui soovite reisilennukis amatöörsidet pidada?
+  A: Transiiveri võimsus peab olema piisavalt väike, et mitte lennuki seadmetes häireid põhjustada.
+  B: Suurtel kõrgustel esinevad atmosfäärihäired segavad sidepidamist oluliselt.
+  C: Reisilennukis ei tohi sidet pidada.
+  oige: C
+  selgitus: Saatja võib segada lennuki seadmeid.
+
+- id: M9D-10
+  kusimus: 'Kui ultralühilainel hakkavad Teid segama kauged jaamad, siis:'
+  A: Lõpetate viivitamatult töö.
+  B: Ei pane neid lihtsalt tähele.
+  C: Katsute nende jaamadega sidet saada, kuna levi on väga hea.
+  oige: C
+  selgitus: Kauged jaamad ultralühilainel tähendavad haruldast head levi. Kasuta see ära.
+  tapsustus: ES2ICE on selle küsimuse märkinud probleemseks („Sagedus on hõivatud?“).

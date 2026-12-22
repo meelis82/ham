@@ -1,0 +1,75 @@
+# Küsimuse ja vastuste sõnastus on ametlik, ära seda muuda. Paranda selgitust, vananenud või tapsustus rida.
+
+- id: M10D-1
+  kusimus: Miks antenn ei tohi olla elektriliinide vahetus läheduses?
+  A: Elektriliinid neelavad antennist kiirgunud elektromagnetlained ja signaali tugevus langeb järsult.
+  B: Elektriliinidest kiirguvad madalsageduslikud elektromagnetlained segavad vastuvõttu.
+  C: Antenni ja elektriliiniga kokkupuutel juhtub õnnetus.
+  oige: C
+  selgitus: Kokkupuude elektriliiniga on eluohtlik.
+
+- id: M10D-2
+  kusimus: Mida tuleb silmas pidada, kui paigaldate antenni järsu kaldega jäätunud plekk-katusele?
+  A: Antenn peab läbilöögi vältimiseks jääma katusest vähemalt 3,5 meetri kõrgusele.
+  B: Antenni paigaldamisel tohib vigastada jääkihti, kuid lubamatu on pleki kahjustamine.
+  C: Jäätunud katusel ei tohi antennitöid teha.
+  oige: C
+  selgitus: Jäisel katusel libised. Oota paremat ilma.
+
+- id: M10D-3
+  kusimus: 'Kui katusele antenni pannes hakkab antenn kukkuma, siis Te:'
+  A: Hüppate antennile järele ja ei lase seda mingil juhul lahti, kuna antenni purunemisel on kahju suur.
+  B: Lasete antennil kukkuda ja hoiatate teisi.
+  C: Palute allolijatel antenn vastu võtta.
+  oige: B
+  selgitus: Antenni saab asendada, inimest mitte. Hoiata teisi.
+
+- id: M10D-4
+  kusimus: 'Antennimasti ronides tuleb kindlasti kasutada:'
+  A: Julgestusvööd.
+  B: Vähemalt üht kaasaskantavat välgukaitset iga kolme ronija kohta.
+  C: Antennianalüsaatorit.
+  oige: A
+  selgitus: Kõrgel töötades kaitseb kukkumise eest julgestusvöö.
+
+- id: M10D-5
+  kusimus: Miks on vaja aparatuur maandada?
+  A: Maandus tagab toitepingeahela katkematuse.
+  B: Maandus kaitseb elektrilöögi ja aparatuuri riknemise eest.
+  C: Maa peal olev aparatuuriga juhtub vähem õnnetusi kukkumise tõttu.
+  oige: B
+  selgitus: Maandus juhib rikkevoolu inimesest mööda.
+
+- id: M10D-6
+  kusimus: Miks hoitakse töötades üks käsi selja taga, kui võib karta elektrilöögi saamist?
+  A: Pole näha, et käed hirmust värisevad.
+  B: Elektrilöögi saamisel ei moodusta käed südant läbivat vooluahelat.
+  C: Tööriistade kasutamine ühe käega näitab osavust.
+  oige: B
+  selgitus: Kui mõlemad käed on küljes, võib vool minna läbi südame.
+
+- id: M10D-7
+  kusimus: 'Miks pinge all olevatest juhtmetest haaranud inimene ei suuda neist lahti lasta:'
+  A: Käelihastes tekib elektrivoolu mõjul kramp ja käed tõmbuvad rusikasse.
+  B: Elektrivool tekitab sõltuvuse.
+  C: Ilmselt on ta vähe trenni teinud ja nõrk.
+  oige: A
+  selgitus: Vool paneb lihased krampi ja käsi surub end kokku.
+
+- id: M10D-8
+  kusimus: Miks on oluline, et kogu raadiojaama elektrivarustust saaks välja lülitada ühekorraga ja kiiresti?
+  A: Seadmete ühekorraga väljalülitamine pikendab oluliselt nende tööiga.
+  B: Raadiohäirete peale vihastele naabritele näitamiseks, et jaam ei tööta.
+  C: Elektriõnnetuste puhul saab kõige kiiremini asuda kannatanu abistamisele või tulekahju kustutamisele.
+  oige: C
+  selgitus: Õnnetuse korral loeb iga sekund. Üks lüliti katkestab kogu toite.
+
+- id: M10D-9
+  kusimus: 'Kui Teie kaaslane saab elektrilöögi ja kaotab teadvuse:'
+  A: Veendute, et kaaslane pole voolu all ja hakkate viivitamatult tegema kunstlikku hingamist ja südamememassaaži.
+  B: Hüüate appi või helistate mobiiltelefonilt numbril 112.
+  C: Teete mõlemaid tegevusi samaaegselt.
+  oige: C
+  selgitus: Abi kutsumine ja esmaabi peavad algama kohe, soovitavalt korraga.
+  vananenud: 'Eksami vastus jääb samaks, aga päriselus: lülita vool välja, helista 112 ja kontrolli hingamist.
+    Elustamist alusta siis, kui inimene ei hinga normaalselt.'

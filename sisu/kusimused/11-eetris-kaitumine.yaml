@@ -1,0 +1,83 @@
+# Küsimuse ja vastuste sõnastus on ametlik, ära seda muuda. Paranda selgitust, vananenud või tapsustus rida.
+
+- id: M11D-1
+  kusimus: 'Te kuulete Soome jaama kutsumas “CQ DX”. Pärast kutsumise lõppu Te:'
+  A: Edastate viivitamatult 3 korda oma kutsungi.
+  B: Kuna leviolud on soodsad, hakkate ise sellel sagedusel kutsuma.
+  C: Kuulate, kas keegi vastab, et saada aimu levitingimustest.
+  oige: C
+  selgitus: CQ DX kutsub kaugeid jaamu ja Soome on lähedal. Kuula ja hinda levi.
+
+- id: M11D-2
+  kusimus: Teie CQ-le vastanud jaam edastas oma kutsungi liiga kiiresti, nii et Te ei suutnud seda vastu
+    võtta. Mida teete?
+  A: Palute kutsungit aeglasemalt korrata.
+  B: Vahetate laineala.
+  C: Hakkate uuesti kutsuma, nagu poleks midagi kuulnud.
+  oige: A
+  selgitus: Paluda aeglasemalt korrata on täiesti tavaline.
+
+- id: M11D-3
+  kusimus: 'Töötate sagedusel, kui keegi küsib: “Kas sagedus on hõivatud?” Mida teete?'
+  A: Vahetate viivitamatult sagedust, et teine amatöör sagedusel töötada saaks.
+  B: Teavitate küsijat, et sagedus on hõivatud.
+  C: Lülitate transiiveri häälestusrežiimi näitamaks, et olete sagedusel.
+  oige: B
+  selgitus: Vasta lühidalt, et sagedus on hõivatud.
+
+- id: M11D-4
+  kusimus: Töötate sagedusel, kui Saksa jaam hakkab küsimata kutsuma “CQ DX”. Mida teete?
+  A: Lahkute viivitamatult sageduselt, kuna DX-sidet pidavad jaamad on eelisolukorras.
+  B: Alustate kutsujaga sidet.
+  C: Teavitate kutsujat, et sagedus on hõivatud, ja palute tal lahkuda.
+  oige: C
+  selgitus: Kutsuja oleks pidanud enne küsima. Teavita viisakalt.
+
+- id: M11D-5
+  kusimus: 'Küsite sagedusel: “Kas sagedus on hõivatud?” ja saate jaatava vastuse. Mida teete?'
+  A: Otsite uue vaba sageduse.
+  B: Suurendate võimsust, et sagedusel olevast jaamast tugevam olla.
+  C: Käsite sagedusel oleval jaamal viivitamatult lahkuda.
+  oige: A
+  selgitus: Hõivatud sagedusele ei minda. Leia vaba.
+
+- id: M11D-6
+  kusimus: 'Töötate sagedusel, kui keegi ütleb: “Oled loll”. Mida teete?'
+  A: Ei pööra segajale mingit tähelepanu.
+  B: Tõestate segajale, et Te pole loll ja ta on eksiarvamusel.
+  C: Tõestate segajale, et hoopis tema on loll.
+  oige: A
+  selgitus: Segaja tahab tähelepanu. Ära anna seda.
+
+- id: M11D-7
+  kusimus: Algaja amatöör on Teiega side pidamisel hädas. Mida teete?
+  A: Palute tal viivitamatult eetri risustamine lõpetada ja side katkestada.
+  B: Katkestate ise side ja vahetate sagedust.
+  C: Katsute teda igati julgustada ja soovite edu.
+  oige: C
+  selgitus: Kõik on kunagi alustanud. Ole abivalmis.
+
+- id: M11D-8
+  kusimus: 'Kolm sidet järjest on korrespondendid andnud raportiks 39. Mida teete:'
+  A: Palute anda raportiks 59.
+  B: Suurendate võimsust.
+  C: Katsute selgusele jõuda, kas transiiver on korras.
+  oige: C
+  selgitus: '39 tähendab loetavust 3: tugev, aga halvasti arusaadav. Kontrolli saatjat.'
+
+- id: M11D-9
+  kusimus: 'Teile on kolm Jaapani korrespondenti järjest andnud raportiks 59. See tähendab, et:'
+  A: Jaapanisse on hea levi.
+  B: Tuleb transiiveri korrasolekut kontrollida.
+  C: Tuleb võimsust suurendada.
+  oige: A
+  selgitus: '59 on hea raport: täiesti loetav ja tugev.'
+
+- id: M11D-10
+  kusimus: Kuulete, kuidas sagedusel kutsuv jaam edastab oma kutsungit “EchoSierra-one-Alfa-Charlie”.
+    Milline järeldus on õige?
+  A: Tegemist on Ford Sierral töötava autojaamaga.
+  B: Operaatori nimi on Charlie.
+  C: Sidet saab pidada eesti keeles.
+  oige: C
+  selgitus: Kutsung on ES1AC. ES on Eesti.

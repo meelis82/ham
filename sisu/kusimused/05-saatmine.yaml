@@ -1,0 +1,83 @@
+# Küsimuse ja vastuste sõnastus on ametlik, ära seda muuda. Paranda selgitust, vananenud või tapsustus rida.
+
+- id: M5D-1
+  kusimus: 'Raadiosignaali saatmiseks saab kasutada:'
+  A: Ostsillograafi.
+  B: Transiiverit.
+  C: Spektrianalüsaatorit.
+  oige: B
+  selgitus: Transiiveris on saatja sees. Teised kaks on mõõteriistad.
+
+- id: M5D-2
+  kusimus: Mida on vaja omada telefonitööks ettenähtud raadiojaamas?
+  A: Telegraafivõtit.
+  B: Mikrofoni.
+  C: Madalpääsfiltrit.
+  oige: B
+  selgitus: Telefonitöö tähendab kõnet, seega on vaja mikrofoni.
+
+- id: M5D-3
+  kusimus: 'Mikrofoni otstarbeks on:'
+  A: Hääle muundamine elektriliseks signaaliks.
+  B: Hääle edastamine otse antenni.
+  C: Helisignaali täielik summutamine.
+  oige: A
+  selgitus: Mikrofon muudab heli elektriliseks signaaliks.
+
+- id: M5D-4
+  kusimus: 'Käsitelegraafivõtme otstarbeks on:'
+  A: Telegraafirežiimis raadiosaatja lülitamine saatele ja saate katkestamine.
+  B: Automaatne telegraafikoodi genereerimine.
+  C: Edastatava signaali toonikõrguse tagamine.
+  oige: A
+  selgitus: Võti lülitab saatja sisse ja välja. Nii tekivad punktid ja kriipsud.
+
+- id: M5D-5
+  kusimus: 'Transiiveri laineala häälestusnupu keeramisel:'
+  A: Muudetakse mikrofoni kaudu edastatava madalsagedussignaali sagedust.
+  B: Muudetakse transiiveri poolt saadetava ja vastuvõetava raadiosignaali sagedust.
+  C: Muudetakse kõrvaklappidesse edastatava madalsagedussignaali sagedust.
+  oige: B
+  selgitus: Häälestus muudab nii saate- kui ka vastuvõtusagedust.
+
+- id: M5D-6
+  kusimus: 'Raadiosaatja võimsuseks nimetatakse:'
+  A: Raadiosaatja suurust.
+  B: Saatja poolt ajaühikus kiiratavat energiahulka.
+  C: Vastuvõetava korrespondendi signaali tugevust.
+  oige: B
+  selgitus: Võimsus on energia ajaühikus.
+  sildid: [võimsus]
+
+- id: M5D-7
+  kusimus: Mis on saatjas kasutatavate ekraanide otstarve?
+  A: Korrespondendi signaali parem summutamine.
+  B: Kaitse ebasoovitava kõrgsagedusliku kiirguse eest.
+  C: Filmi vaatamiseks töö vaheajal.
+  oige: B
+  selgitus: Metallist ekraan hoiab kõrgsagedusliku kiirguse seadme sees.
+
+- id: M5D-8
+  kusimus: 'Kui raadiosaatja võimsust suurendada, siis korrespondendi poolt vastuvõetav signaal:'
+  A: Muutub loetavamaks.
+  B: Muutub tugevamaks.
+  C: Jääb samaks.
+  oige: B
+  selgitus: Võimsus lisab tugevust, kuid ei paranda loetavust, näiteks moonutust.
+  sildid: [võimsus]
+
+- id: M5D-9
+  kusimus: 'Kui Teile öeldakse, et Teie signaal on moonutatud, siis Te:'
+  A: Suurendate võimsust, et signaali kvaliteeti parandada.
+  B: Palute korrespondendil Teid mitte solvata.
+  C: Kontrollite saatja korrasolekut.
+  oige: C
+  selgitus: Moonutus viitab rikkele või valele seadistusele. Võimsus seda ei paranda.
+
+- id: M5D-10
+  kusimus: 'Naabermajas oleva amatööriga jutuajamiseks Te:'
+  A: Kasutate nii palju võimsust kui võimalik, et naaber paremini kuuleks.
+  B: Kasutate nii vähe võimsust kui võimalik, et naabri vastuvõtuseadmeid mitte kahjustada.
+  C: Helistate side pidamiseks naabri telefonile.
+  oige: B
+  selgitus: Kasuta alati väikseimat võimsust, millest side jaoks piisab.

@@ -1,0 +1,176 @@
+# Küsimuse ja vastuste sõnastus on ametlik, ära seda muuda. Paranda selgitust, vananenud või tapsustus rida.
+
+- id: M12D-1
+  kusimus: Millistele alltoodud tingimustele peab vastama raadioamatöör?
+  A: Ta peab olema vähemalt 12 aastat vana.
+  B: Ta peab oskama käsivõtmega telegraafisignaali edastada.
+  C: Ükski eeltoodud tingimustest pole oluline.
+  oige: C
+  selgitus: Eksamiks pole vaja kindlat vanust ega D-klassis morset.
+  tapsustus: Vanuse alampiiri pole, aga alla 16-aastane vajab tööloa taotlemiseks seadusliku esindaja
+    nõusolekut.
+
+- id: M12D-2
+  kusimus: Miks raadioamatöörid sooritavad kvalifikatsioonieksami?
+  A: Eksami edukas sooritamine tõendab nende oskusi amatöörside pidamiseks ja võimaldab taotleda raadiojaama
+    tööluba.
+  B: Eksami tegemine vabastab nad riigilõivu tasumisest tööloa taotlemisel.
+  C: Kvalifikatsioonieksami sooritavad ainult inimesed, kellel pole kõrgharidust.
+  oige: A
+  selgitus: Eksam tõendab oskusi ja annab õiguse taotleda tööluba.
+
+- id: M12D-3
+  kusimus: Mida peab raadioamatöör tegema kutsungi saamiseks?
+  A: Ostma raadiojaama ja alustama vabalt valitud kutsungiga tööd.
+  B: Läbima arstliku kontrolli.
+  C: Esitama tööloa saamise avalduse ja kvalifikatsioonieksami sooritamise tõendi Tehnilise Järelvalve
+    Ametisse.
+  oige: C
+  selgitus: Esmalt eksam, siis tööloa taotlus ametile.
+  vananenud: Asutuse nimi on vana. ERAÜ failis on Sideamet, ES2ICE lehel Tehnilise Järelevalve Amet. Praegu
+    esitatakse taotlus TTJA-le.
+
+- id: M12D-4
+  kusimus: Mida tähendab lühend ERAÜ?
+  A: Viisakusväljend telefonisides.
+  B: Eesti Raadiotööliste Ametiühing.
+  C: Eesti Raadioamatööride Ühing.
+  oige: C
+  selgitus: ERAÜ = Eesti Raadioamatööride Ühing.
+
+- id: M12D-5
+  kusimus: Kes saavad olla ERAÜ liikmeteks?
+  A: Kõik raadioamatöörid.
+  B: Vähemalt 18-aastased raadioamatöörid.
+  C: Vähemalt B-kvalifikatsiooniklassi omavad raadioamatöörid.
+  oige: A
+  selgitus: Klass ega vanus ei piira liikmeks saamist.
+
+- id: M12D-6
+  kusimus: Kes annab välja raadiojaama tööloa ja kutsungi?
+  A: Tehnilise Järelvalve Amet.
+  B: ERAÜ.
+  C: Riiklik eksamikomisjon.
+  oige: A
+  selgitus: Loa ja kutsungi annab riigiamet, mitte ühing.
+  vananenud: Asutuse nimi on vana. Praegu annab tööloa ja kutsungi TTJA. ERAÜ failis on vastusena endiselt
+    Sideamet, seega tunne eksamil ära mõlemad nimed.
+
+- id: M12D-7
+  kusimus: Miks D-klassi amatöörid ei tohi töötada amatöörlainealast väljaspool?
+  A: Signaali tugevus ja loetavus langeb järsult.
+  B: Segatakse kommerts- ja teenistusjaamade tööd.
+  C: Nendel lainealadel töötamine on lubatud ainult A-klassi amatööridele.
+  oige: B
+  selgitus: Väljaspool amatöörlaineala töötavad teised teenistused.
+
+- id: M12D-8
+  kusimus: Milleks amatöörsidet ei tohi kasutada?
+  A: Isiklikust elust rääkimiseks.
+  B: Vabadel teemadel rääkimiseks.
+  C: Äri- ja tööasjade ajamiseks.
+  oige: C
+  selgitus: Amatöörside on mittetulunduslik. Äri ei aeta.
+
+- id: M12D-9
+  kusimus: Mida peab raadioamatöör silmas pidama, kui ta soovib eetris edastada muusikat?
+  A: Muusika edastamine on keelatud.
+  B: Ta peab tagama muusika piisavalt hea kvaliteedi.
+  C: Muusika edastamiseks tuleb maksta autoritasu teose avaliku esitamise eest.
+  oige: A
+  selgitus: Amatöörside ei ole ringhääling.
+  tapsustus: ES2ICE on selle märkinud probleemseks. Kehtiv määrus muusikat eraldi ei nimeta, kuid piirab
+    amatöörside kasutamise eesmärke.
+
+- id: M12D-10
+  kusimus: Kuulete telefonilainealal morsesignaali. Milline alljärgnevatest tegevustest on õige?
+  A: Selgitate viisakalt, et telegraafitöö pole sellel lainealal lubatud.
+  B: Katsute tema signaali kõigi vahenditega summutada.
+  C: Ei tee midagi.
+  oige: C
+  selgitus: Morset tohib kasutada ka telefonilõigus, seega on kõik korras.
+
+- id: M12D-11
+  kusimus: Kuulete telegraafialal jaama, kes telefoni teel edastab CQ. Milline alljärgnevatest tegevustest
+    on õige?
+  A: Pärast kutsumise lõppu vastate ja sooritate side.
+  B: Selgitate viisakalt, et telefonitöö pole sellel lainealal lubatud.
+  C: Katsute tema signaali kõigi vahenditega summutada.
+  oige: B
+  selgitus: Kõne telegraafilõigus on vale koht. Juhi viisakalt tähelepanu.
+
+- id: M12D-12
+  kusimus: Kuidas ära tunda eetris töötavat Eesti D-klassi amatööri?
+  A: Tema kutsungi prefiks on “ES0”.
+  B: Ta oskab töötada ainult eesti keeles ja telefonirežiimis.
+  C: Tema kutsungi prefiksiks on “ES” ja kutsungi lõpp koosneb neljast tähest.
+  oige: C
+  selgitus: 'D-klass: neli tähte pärast numbrit, näiteks ES1ABCD.'
+
+- id: M12D-13
+  kusimus: Kuidas ära tunda eetris töötavat Eesti A-klassi amatööri?
+  A: Tema kutsungi prefiks on “ES1”.
+  B: Tema telegraafisaatekiirus on üle 30 sõna minutis.
+  C: Tema kutsungi prefiksiks on “ES” ja kutsungi lõpp koosneb kahest tähest.
+  oige: C
+  selgitus: 'A-klass: kaks tähte pärast numbrit, näiteks ES1AB.'
+
+- id: M12D-14
+  kusimus: 'Kui D-klassi amatöör töötab klubijaamast, siis:'
+  A: Ta saab töötamiseks kasutada ainult D-kvalifikatsiooniklassi amatööridele ettenähtud lainealasid
+    ja saatevõimsust.
+  B: Ta saab töötamiseks kasutada A-kvalifikatsiooniklassi amatööridele ettenähtud lainealasid ja saatevõimsust.
+  C: Ta lisab oma kutsungile klubijaama kutsungi, eraldades need kaldkriipsuga.
+  oige: B
+  selgitus: Klubijaamas kehtivad vastutava järelevaataja klassi õigused.
+  tapsustus: 'ES2ICE on siin vastust muutnud. Praegune vastus sobib määrusega: klubijaamas kehtivad järelevaataja
+    klassi (A) nõuded, kuid ta peab ise kohal olema.'
+
+- id: M12D-15
+  kusimus: Kui suurt saatevõimsust võib kasutada raadioamatöör?
+  A: Saatevõimsus ei tohi ületada tema kvalifikatsiooniklassile ettenähtut.
+  B: Raadioamatöörid võivad kasutada piiramatut võimsust.
+  C: Üle 10 kW võimsusega jaamaga töötamiseks tuleb hankida Tehnilise Järelvalve Ameti luba.
+  oige: A
+  selgitus: Klass määrab, millist võimsust tohid kasutada.
+  vananenud: Valikvastus nimetab vana ametit, praegu on see TTJA. Õige vastus ei muutu.
+
+- id: M12D-16
+  kusimus: Mis näitab, et eetris töötab alaealine?
+  A: Tal ei saa olla A- või B- kvalifikatsiooniklassi.
+  B: Ta oskab töötada ainult telefonirežiimis.
+  C: Eelpooltoodu põhjal pole seda võimalik öelda.
+  oige: C
+  selgitus: Kutsung näitab klassi, mitte vanust.
+
+- id: M12D-17
+  kusimus: Mida näitab raadioamatööri poolt kasutav kutsung ES9B?
+  A: Tal on B-klassi amatööri tööluba.
+  B: Jaam töötab Saaremaal.
+  C: Raadiojaam kuulub ERAÜ-le.
+  oige: C
+  selgitus: Number 9 on ainult ERAÜ kasutuses.
+
+- id: M12D-18
+  kusimus: 'Te kuulete kutsumas jaama kutsungiga ES5/DJ0IB. See tähendab, et:'
+  A: Eesti amatöör töötab Saksamaalt.
+  B: Saksa amatöör töötab Eestis.
+  C: Eesti ja Saksamaa kutsungipiirkonnad on ühendatud.
+  oige: B
+  selgitus: Ees on asukohamaa (ES5), järel oma kutsung (DJ, Saksamaa).
+
+- id: M12D-19
+  kusimus: 'Te kuulete kutsumas jaama kutsungiga ES5JR/6. See tähendab, et:'
+  A: ES5JR kuulab sagedusel, mis on 6 korda väiksem kui saatesagedus.
+  B: ES5JR on kuueaastane raadioamatöör.
+  C: ES5JR töötab Võru-, Põlva- või Valgamaal.
+  oige: C
+  selgitus: '/6 näitab ajutist asukohta: Põlva-, Valga- või Võrumaa.'
+
+- id: M12D-20
+  kusimus: 'Te kuulete kutsumas jaama kutsungiga ES5YL/M. See tähendab, et:'
+  A: ES5YL töötab autost.
+  B: ES5YL on meesterahvas.
+  C: ES5YL töötab Inglismaa territooriumilt.
+  oige: A
+  selgitus: /M tähendab mobiilset jaama, tavaliselt autos.

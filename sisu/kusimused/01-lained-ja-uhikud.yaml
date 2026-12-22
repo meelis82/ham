@@ -1,0 +1,263 @@
+# Küsimuse ja vastuste sõnastus on ametlik, ära seda muuda. Paranda selgitust, vananenud või tapsustus rida.
+
+- id: M1D-1
+  kusimus: Milliseid laineid kasutatakse raadiosides?
+  A: Raadiolaineid.
+  B: Sidelaineid.
+  C: Raadiosides ei kasutata laineid.
+  oige: A
+  selgitus: Raadioside kandja on raadiolaine.
+
+- id: M1D-2
+  kusimus: Raadiolained läbivad 300 000 kilomeetrit
+  A: 1 sekundiga.
+  B: 1 päevaga.
+  C: 1 valgusaastaga.
+  oige: A
+  selgitus: Kõik elektromagnetlained liiguvad vaakumis umbes 300 000 km sekundis.
+
+- id: M1D-3
+  kusimus: Mis vahe on elektromagnetlainetel ja raadiolainetel?
+  A: Elektromagnetlained levivad vaakumis.
+  B: Nad levivad erineva kiirusega.
+  C: Neil polegi vahet.
+  oige: C
+  selgitus: Raadiolaine on elektromagnetlaine, seega levivad mõlemad ühtmoodi.
+  tapsustus: Täpselt võttes on raadiolained ainult üks osa elektromagnetlainetest. Mõeldud on, et olemuselt
+    on need samad.
+
+- id: M1D-4
+  kusimus: Mida ühist on elektromagnetlainetel ja raadiolainetel?
+  A: Kõik raadiolained on elektromagnetlained.
+  B: Nad levivad helikiirusega.
+  C: Neil pole midagi ühist.
+  oige: A
+  selgitus: Raadiolained on üks osa elektromagnetlainete spektrist.
+  sildid: [lained]
+
+- id: M1D-5
+  kusimus: Mida ühist on valgusel ja raadiolainetel?
+  A: Nad on elektromagnetlained.
+  B: Nad levivad helikiirusega.
+  C: Neil pole midagi ühist.
+  oige: A
+  selgitus: Ka valgus on elektromagnetlaine, ainult palju suurema sagedusega.
+  sildid: [lained]
+
+- id: M1D-6
+  kusimus: Mis vahe on raadiolainetel ja helilainetel?
+  A: Helilained on raadiolainetest kiiremad.
+  B: Helilaine ei suuda levida õhus.
+  C: Helilaine ei ole elektromagnetlaine.
+  oige: C
+  selgitus: Heli on õhu võnkumine, mitte elektromagnetlaine.
+  sildid: [lained, helilaine]
+
+- id: M1D-7
+  kusimus: 'Raadiolaine on:'
+  A: Umbes miljon korda kiirem kui helilaine.
+  B: Umbes kaks korda aeglasem kui helilaine.
+  C: Sama kiire kui helilaine.
+  oige: A
+  selgitus: 300 000 km/s jagatud heli kiirusega (umbes 0,34 km/s) on ligi miljon.
+  sildid: [helilaine]
+
+- id: M1D-8
+  kusimus: Mille poolest sarnanevad pikklained, kesklained, lühilained ja ultralühilained?
+  A: Nad on elektromagnetlained.
+  B: Neil on sama lainepikkus.
+  C: Nad ei sarnane üksteisega.
+  oige: A
+  selgitus: Kõik on raadiolained. Erineb ainult lainepikkus.
+
+- id: M1D-9
+  kusimus: Mis vahe on pikklainetel, kesklainetel, lühilainetel ja ultralühilainetel?
+  A: Ultralühilained levivad helikiirusel.
+  B: Neil on erinev lainepikkus.
+  C: Neil ei ole mingit vahet.
+  oige: B
+  selgitus: Nimetus tulebki lainepikkusest. Kiirus on kõigil sama.
+
+- id: M1D-10
+  kusimus: Mis on lainepikkus?
+  A: Aeg, mis lainel kulub 300 000 kilomeetri läbimiseks.
+  B: Vahemaa kahe laineharja vahel.
+  C: Lainel ei ole pikkust.
+  oige: B
+  selgitus: Lainepikkus on kaugus ühest laineharjast järgmiseni.
+
+- id: M1D-11
+  kusimus: Mis on sagedus?
+  A: Aeg, mis lainel kulub 300 000 kilomeetri läbimiseks.
+  B: Vahemaa kahe laineharja vahel.
+  C: Ajaühikus kiirgunud lainete arv.
+  oige: C
+  selgitus: Sagedus näitab, mitu lainet kiirgub ühes sekundis.
+
+- id: M1D-12
+  kusimus: Kuidas on seotud elektromagnetlaine lainepikkus ja sagedus?
+  A: Lainepikkus meetrites on võrdne sagedusega hertsides.
+  B: Mida väiksem lainepikkus, seda suurem sagedus.
+  C: Nad ei ole omavahel seotud.
+  oige: B
+  selgitus: Kiirus on jääv, seega kui üks kasvab, siis teine kahaneb.
+  sildid: [kuidasonseotud]
+
+- id: M1D-13
+  kusimus: 'Kui saadetava raadiolaine sagedus suureneb 2 korda, siis tema lainepikkus:'
+  A: Väheneb 2 korda, sest laine jõuab enne järgmise laine kiirgamist läbida 2 korda väiksema teepikkuse.
+  B: Suureneb 2 korda, sest laine jõuab enne järgmise laine kiirgamist läbida 2 korda suurema teepikkuse.
+  C: Lainepikkus ei muutu.
+  oige: A
+  selgitus: Lainepikkus = kiirus / sagedus. Kaks korda suurem sagedus annab poole lühema laine.
+
+- id: M1D-14
+  kusimus: 'Raadiolaine pikkust mõõdetakse:'
+  A: Hertsides.
+  B: Meetrites.
+  C: Raadiolaine pikkust ei saa mõõta.
+  oige: B
+  selgitus: Lainepikkus on pikkus, järelikult meetrid.
+  sildid: [mõõdetakse, meetrites]
+
+- id: M1D-15
+  kusimus: 'Raadiolaine sagedust mõõdetakse:'
+  A: Hertsides.
+  B: Meetrites.
+  C: Raadiolaine sagedust ei saa mõõta.
+  oige: A
+  selgitus: 'Sageduse ühik on herts: võnkeid sekundis.'
+  sildid: [mõõdetakse, hertsides]
+
+- id: M1D-16
+  kusimus: Miks kasutatakse mõõtühikute ees liiteid “piko-”, “nano-”, “mikro-”, “milli-”, “kilo-“, “mega-“,
+    “giga-”, “tera”?
+  A: Selleks, et vähem nulle kirjutada.
+  B: Ilma eesliiteta ühikute kirjutamine pole lubatud.
+  C: Eesliiteid ei tohi mingil juhul kasutada.
+  oige: A
+  selgitus: 'Eesliide asendab nulle: 14 MHz on lühem kui 14 000 000 Hz.'
+
+- id: M1D-17
+  kusimus: Miks kasutatakse mõõtühikutes eesliidet “mega”?
+  A: Tegemist on eesliitega, mis lisatakse eriti sümpaatsele mõõtühikule.
+  B: Ühiku väärtuse miljonikordseks suurendamiseks.
+  C: Ühiku väärtuse miljonikordseks vähendamiseks.
+  oige: B
+  selgitus: Mega = miljon korda suurem.
+
+- id: M1D-18
+  kusimus: Kuidas on seotud sagedused 5 000 000 hertsi ja 5 megahertsi?
+  A: 5 000 000 hertsi on suurem kui 5 megahertsi
+  B: 5 000 000 hertsi on väiksem kui 5 megahertsi
+  C: Nad on võrdsed.
+  oige: C
+  selgitus: 5 MHz = 5 × 1 000 000 Hz = 5 000 000 Hz.
+  sildid: [kuidasonseotud]
+
+- id: M1D-19
+  kusimus: Kuidas on seotud sagedused 5 000 hertsi ja 5 megahertsi?
+  A: 5 000 hertsi on suurem kui 5 megahertsi
+  B: 5 000 hertsi on väiksem kui 5 megahertsi
+  C: Nad on võrdsed.
+  oige: B
+  selgitus: 5 000 Hz = 5 kHz, mis on tuhat korda vähem kui 5 MHz.
+  sildid: [kuidasonseotud]
+
+- id: M1D-20
+  kusimus: Kuidas on seotud sagedused 5 mHz ja 5 MHz?
+  A: 5 mHz on suurem kui 5 MHz
+  B: 5 mHz on väiksem kui 5 MHz
+  C: Nad on võrdsed.
+  oige: B
+  selgitus: Väike m on milli (tuhandik), suur M on mega (miljon).
+  sildid: [kuidasonseotud]
+
+- id: M1D-21
+  kusimus: 'Kilovatt on:'
+  A: 1 vatt.
+  B: 1000 vatti.
+  C: 0,001 vatti.
+  oige: B
+  selgitus: Kilo = tuhat.
+
+- id: M1D-22
+  kusimus: 'Te töötate sagedusel 14 250 kHz ja tahate sagedust muuta 5 kHz ülespoole. Te valite uueks
+    töösageduseks:'
+  A: 14 255 kHz.
+  B: 14 245 kHz.
+  C: 19 250 kHz.
+  oige: A
+  selgitus: 'Ülespoole tähendab liitmist: 14 250 + 5 = 14 255 kHz.'
+
+- id: M1D-23
+  kusimus: Kuidas on seotud suurused 10 kilohertsi ja 10 millivolti?
+  A: 10 kilohertsi on suurem kui 10 millivolti.
+  B: 10 kilohertsi on väiksem kui 10 millivolti.
+  C: Nad ei ole seotud.
+  oige: C
+  selgitus: Herts mõõdab sagedust, volt pinget. Eri suurusi ei saa võrrelda.
+  sildid: [kuidasonseotud]
+
+- id: M1D-24
+  kusimus: Mida mõõdetakse vattides?
+  A: Võimsust.
+  B: Kaitseriietuse pehmust.
+  C: Lainepikkust.
+  oige: A
+  selgitus: Vatt on võimsuse ühik.
+  sildid: [mõõdetakse]
+
+- id: M1D-25
+  kusimus: Mida mõõdetakse voltides?
+  A: Sagedust.
+  B: Kaitseriietuse voltide arvu.
+  C: Pinget.
+  oige: C
+  selgitus: Volt on pinge ühik.
+  sildid: [mõõdetakse]
+
+- id: M1D-26
+  kusimus: Mida mõõdetakse oomides?
+  A: Oomegategurit.
+  B: Takistust.
+  C: Sagedust.
+  oige: B
+  selgitus: Oom on takistuse ühik.
+  sildid: [mõõdetakse]
+
+- id: M1D-27
+  kusimus: Mida mõõdetakse amprites?
+  A: Voolutugevust.
+  B: Levitegurit.
+  C: Sagedust.
+  oige: A
+  selgitus: Amper on voolutugevuse ühik.
+  sildid: [mõõdetakse]
+
+- id: M1D-28
+  kusimus: Mida mõõdetakse hertsides?
+  A: Elektrivoolu kahjulikku mõju südamele.
+  B: Sagedust.
+  C: Lainepikkust.
+  oige: B
+  selgitus: Herts on sageduse ühik.
+  sildid: [mõõdetakse, hertsides]
+
+- id: M1D-29
+  kusimus: Mida mõõdetakse meetrites?
+  A: Takistust.
+  B: Lainepikkust.
+  C: Sagedust.
+  oige: B
+  selgitus: Loetletutest on pikkus ainult lainepikkus.
+  sildid: [mõõdetakse, meetrites]
+
+- id: M1D-30
+  kusimus: 'Lainepikkust mõõdetakse meetrites, kuna:'
+  A: Meeter on pikkusühik.
+  B: Elektromagnetlained levivad väga suure kiirusega.
+  C: Meetri kasutamisel saavutatakse kõige suurem saatja võimsus.
+  oige: A
+  selgitus: Pikkust mõõdetakse meetrites.
+  sildid: [mõõdetakse, meetrites]

@@ -1,0 +1,84 @@
+# Küsimuse ja vastuste sõnastus on ametlik, ära seda muuda. Paranda selgitust, vananenud või tapsustus rida.
+
+- id: M3D-1
+  kusimus: 'Alalisvooluahela kohta võib öelda:'
+  A: Pinge polaarsus selles ahelas ei muutu.
+  B: Pinge polaarsus selles ahelas muutub.
+  C: Alalisvooluahela otstel on pinge alati +1,5 volti.
+  oige: A
+  selgitus: Alalisvoolul on pluss ja miinus kogu aeg samal kohal.
+
+- id: M3D-2
+  kusimus: 'Vahelduvvooluahela kohta võib öelda:'
+  A: Pinge ja voolutugevus selles ahelas ei muutu.
+  B: Pinge polaarsus selles ahelas muutub.
+  C: Vahelduvvooluahela otstel on pinge maksimumväärtus alati 220V.
+  oige: B
+  selgitus: Vahelduvvoolul vahetavad pluss ja miinus pidevalt kohta.
+
+- id: M3D-3
+  kusimus: 'Transiiver vajab toiteks 12-voldilist alalispinget. Selle saamiseks Te:'
+  A: Vähendate elektrivõrgu pinget peakilbist 12 voldini.
+  B: Kasutate elektrivõrgu ja transiiveri vahel alalistoiteplokki.
+  C: Kasutate elektrivõrgu ja transiiveri vahel potentsiomeeterlülitust.
+  oige: B
+  selgitus: Toiteplokk teeb võrgupingest ohutu 12 V alalispinge.
+
+- id: M3D-4
+  kusimus: 'Toiteploki ülesandeks on:'
+  A: Seadmete sobiva toitepingega varustamine.
+  B: Seadmetest väljuva pinge tagastamine elektrivõrku.
+  C: Imiku toitmine vanemate äraolekul.
+  oige: A
+  selgitus: Toiteplokk annab seadmele just selle pinge, mida see vajab.
+
+- id: M3D-5
+  kusimus: 'Teil on vaja valmistada maanduskontuur. Selleks Te kasutate:'
+  A: Ülitugevat klaaskiudu.
+  B: Pikka metallvarrast.
+  C: Eriotstarbelist plastikkontuuri.
+  oige: B
+  selgitus: Maandus vajab head juhti, mis ulatub sügavale pinnasesse.
+  sildid: [maandus]
+
+- id: M3D-6
+  kusimus: 'Maandusjuhe on vajalik selleks, et:'
+  A: Vältida seadmete tuulega lendutõusmist.
+  B: Välistada seadme korpuse sattumine pinge alla.
+  C: Suurendada saatja võimsust.
+  oige: B
+  selgitus: Rikke korral läheb vool maasse, mitte läbi inimese.
+  sildid: [maandus]
+
+- id: M3D-7
+  kusimus: 'Maandusjuhtme paigaldamisel on kõige olulisem:'
+  A: Valida võimalikult hinnaline materjal.
+  B: Paigaldada juhe läbilöögi vältimiseks maast võimalikult kõrgele.
+  C: Tagada juhtme võimalikult hea ühendus maaga.
+  oige: C
+  selgitus: Maandus töötab ainult siis, kui kontakt maaga on hea.
+  sildid: [maandus]
+
+- id: M3D-8
+  kusimus: 'Raadioseadmetes kasutatakse sulavkaitsmeid järgmisel otstarbel:'
+  A: Jootetina sulamistemperatuuri alandamiseks, et raadiodetailid ei kahjustuks.
+  B: Vooluahela katkestamiseks liiga suure koormuse puhul.
+  C: Jää eemaldamiseks talvisel ajal kaitseks saatja lõppastme külmumise eest.
+  oige: B
+  selgitus: Liiga suure voolu korral sulab kaitse läbi ja katkestab ahela.
+
+- id: M3D-9
+  kusimus: 'Akude laadimiseks Te:'
+  A: Ühendate laetava aku elektrivõrku kolmefaasilise pistiku abil.
+  B: Kasutate akulaadijat.
+  C: Ühendate laetava aku elektrivõrgu nulljuhtmega, jälgides maanduse saavutamist.
+  oige: B
+  selgitus: Akut laetakse selleks mõeldud laadijaga.
+
+- id: M3D-10
+  kusimus: Miks kasutatavad juhtmed ei või olla liiga väikese läbimõõduga?
+  A: Nad kuumenevad liialt.
+  B: Nad on silmaga halvasti nähtavad.
+  C: Nad raiskavad liiga palju materjali.
+  oige: A
+  selgitus: Peenikesel juhtmel on suurem takistus, seepärast läheb see kuumaks.

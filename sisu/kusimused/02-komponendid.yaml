@@ -1,0 +1,81 @@
+# Küsimuse ja vastuste sõnastus on ametlik, ära seda muuda. Paranda selgitust, vananenud või tapsustus rida.
+
+- id: M2D-1
+  kusimus: 'Vaske kasutatakse raadiotehnikas seetõttu, et sellest valmistatud detailid:'
+  A: Juhivad hästi elektrit.
+  B: On head isolaatorid.
+  C: Sulavad kergesti.
+  oige: A
+  selgitus: Vask on väga hea elektrijuht.
+
+- id: M2D-2
+  kusimus: 'Kaablite ja juhtmete ümber oleva plastmassikihi ülesanne on:'
+  A: Kaabli elektriline isoleerimine.
+  B: Lühise korral kõrge temperatuuri tekkimise vältimine.
+  C: Kaabli juhtivuse parandamine.
+  oige: A
+  selgitus: Plastmass ei juhi voolu, seega isoleerib.
+
+- id: M2D-3
+  kusimus: 'Pooljuhi põhiomaduseks on:'
+  A: Juhib elektrit metallidest halvemini, kuid isolaatoritest paremini.
+  B: Saab jootmise abil montaažplaadile kinnitada.
+  C: Ei saa kasutada raadiolampides.
+  oige: A
+  selgitus: Pooljuht jääb juhi ja isolaatori vahele, sellest ka nimi.
+
+- id: M2D-4
+  kusimus: 'Raadiolampide kohta saab öelda:'
+  A: Neid enam ei kasutata.
+  B: Neid kasutatakse elektroonikaseadmetes.
+  C: Neis ei saa kasutada pooljuhte.
+  oige: B
+  selgitus: Lampe kasutatakse endiselt, näiteks suure võimsusega võimendites.
+
+- id: M2D-5
+  kusimus: Miks kasutatakse isolaatorite valmistamiseks portselani?
+  A: Portselan on vastupidav ja ei juhi elektrit.
+  B: Portselanist valmistatud isolaatorid on valged.
+  C: Portselan juhib väga hästi elektrit.
+  oige: A
+  selgitus: Isolaator ei tohi voolu juhtida ja peab ilmale vastu pidama.
+
+- id: M2D-6
+  kusimus: 'Antennikaabli ühendamiseks transiiveriga kasutatakse:'
+  A: Sulavkaitset.
+  B: Pistikut ja pistikupesa.
+  C: Transformaatorit.
+  oige: B
+  selgitus: Antennikaabel käib transiiverisse pistikuga.
+
+- id: M2D-7
+  kusimus: 'Takisteid kasutatakse:'
+  A: Raadiojaama ruumi võõraste isikute tuleku takistamiseks.
+  B: Sobiva takistusega vooluahelate koostamiseks.
+  C: Elektrienergia tarbimise vähendamiseks öisel ajal.
+  oige: B
+  selgitus: Takisti annab vooluahelasse vajaliku takistuse.
+
+- id: M2D-8
+  kusimus: Miks kasutatakse raadiodetailide monteerimisel jootmist?
+  A: Korralik jootmine tagab hea ühenduse.
+  B: Joodetud detailid peegeldavad paremini valgust.
+  C: Sulavkaitse rakendub joodetud detailide puhul paremini.
+  oige: A
+  selgitus: Joodetud ühendus on kindel nii elektriliselt kui ka mehaaniliselt.
+
+- id: M2D-9
+  kusimus: Kuidas ühendaksite omavahel kaks vasktraati?
+  A: Kasutate juhtsõlme kontrollsõlmega.
+  B: Panete otsad lähestikku, nii et magnetjõud mõjuma hakkavad.
+  C: Joodate kokku.
+  oige: C
+  selgitus: Jootmine annab püsiva elektrilise ühenduse.
+
+- id: M2D-10
+  kusimus: 'Kui sulavkaitse läbi põleb, Te:'
+  A: Uurite, miks kaitse läbi põles.
+  B: Asendate sulavkaitsme vastupidavamaga.
+  C: Ei kasuta edasises töös sulavkaitsmeid.
+  oige: A
+  selgitus: Läbipõlenud kaitse on tagajärg. Kõigepealt leia põhjus.

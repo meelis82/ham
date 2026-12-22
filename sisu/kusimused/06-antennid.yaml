@@ -1,0 +1,83 @@
+# Küsimuse ja vastuste sõnastus on ametlik, ära seda muuda. Paranda selgitust, vananenud või tapsustus rida.
+
+- id: M6D-1
+  kusimus: Miks on transiiverile vaja antenni?
+  A: Ilma antennita pole vastuvõtt ja saatmine võimalik.
+  B: Antenn kaitseb välgulöögi eest.
+  C: Antenn maandab aparatuuri ja välistab elektrilöögi ohu.
+  oige: A
+  selgitus: Antenn kiirgab ja püüab raadiolaineid.
+
+- id: M6D-2
+  kusimus: Miks on antenni ja transiiveri vahel antennikaabel?
+  A: Kõrgsagedussignaalide edastamiseks transiiveri ja antenni vahel.
+  B: Transiiveri täielikumaks maandamiseks.
+  C: Mikrofonist pärineva helisagedussignaali antenni juhtimiseks.
+  oige: A
+  selgitus: Kaabel viib kõrgsagedussignaali transiiveri ja antenni vahel.
+
+- id: M6D-3
+  kusimus: Miks antenn lahutatakse äikese ajaks transiiverist?
+  A: Vihma ajal võib vesi antennikaablit pidi transiiverisse tungida.
+  B: Korrespondent kuuleb elektrilaengutest mõjutatud signaali moonutatuna.
+  C: Äikese ajal tekkivad elektrilaengud võivad transiiverit ja operaatorit kahjustada.
+  oige: C
+  selgitus: Äikeselaeng võib kaablit pidi jõuda seadme ja inimeseni.
+
+- id: M6D-4
+  kusimus: Milline allpooltoodud teguritest on antenni juures oluline?
+  A: Antenn peab olema valmistatud tsingi ja vase sulamist.
+  B: Antenn peab olema õigete mõõtmetega.
+  C: Antenni peab saama pöörata.
+  oige: B
+  selgitus: Antenni mõõdud peavad sobima lainepikkusega.
+
+- id: M6D-5
+  kusimus: Millised on üldjuhul lühilaineantenni mõõtmed?
+  A: Tunduvalt väiksemad lainepikkusest.
+  B: Umbes sama suur kui lainepikkus.
+  C: Antenni mõõtmed ei sõltu lainepikkusest.
+  oige: B
+  selgitus: Antenni suurus on lainepikkusega samas suurusjärgus.
+  tapsustus: Lihtsustus. Levinud dipool on umbes pool lainepikkust. Teised variandid on siiski valed.
+
+- id: M6D-6
+  kusimus: Mida nimetatakse suundantenniks?
+  A: Antenni, mis teatud suundadesse kiirgab paremini või võtab teatud suundadest paremini vastu.
+  B: Antenni, mis suunab end Maa magnetjõujoonte sihis magnetpooluse suunda.
+  C: Antenni, mida saab pöörata.
+  oige: A
+  selgitus: Suundantenn eelistab kindlaid suundi. Pööratavus pole määrav.
+
+- id: M6D-7
+  kusimus: Miks suundantenne tavaliselt pööratakse?
+  A: Antenni paigutamiseks transiiverist võimalikult kaugele.
+  B: Antenni orienteerimiseks suunda, kust võib oodata maksimaalset vastuvõetava ja saadetava signaali
+    tugevust.
+  C: Antenni keeramiseks Maa magnetväljaga risti ja demagneetimiseks.
+  oige: B
+  selgitus: Antenn pööratakse sinna, kus on korrespondent.
+
+- id: M6D-8
+  kusimus: Miks on raske valmistada antenni 160 meetri lainealale?
+  A: Antenni mõõtmed on väga suured.
+  B: 160 meetri lainealal ei suuda signaal antennist kiirguda.
+  C: Antenni suunatoime ei lase teda põhjasuunast mujale keerata.
+  oige: A
+  selgitus: 160 m laine vajab kümnete meetrite pikkust antenni.
+
+- id: M6D-9
+  kusimus: Miks on raske valmistada ultralühilaineantenni?
+  A: Ultralühilaineantenni valmistamisel on vaja suurt täpsust.
+  B: Ultralühilaineantennide tegemisel on kasutatud alumiiniumi.
+  C: Maa magnetväli ei suuda ultralühilaineantenni enda sihis orienteerida.
+  oige: A
+  selgitus: Lühikese laine puhul rikub juba väike mõõtmisviga häälestuse.
+
+- id: M6D-10
+  kusimus: Miks ultralühilaineantenni ei saa kasutada lühilainealal?
+  A: Lühilaineantenni mõõtmed peavad olema ultralühilaineantenni mõõtmetest tunduvalt suuremad.
+  B: Lühilaineantennide tegemisel on kasutatud vaske.
+  C: Pööraja ei suuda ultralühilaineantenni õigesse suunda keerata.
+  oige: A
+  selgitus: Pikem laine vajab suuremat antenni.

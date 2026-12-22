@@ -1,0 +1,85 @@
+# Küsimuse ja vastuste sõnastus on ametlik, ära seda muuda. Paranda selgitust, vananenud või tapsustus rida.
+
+- id: M7D-1
+  kusimus: Mis on raadiolevi?
+  A: Võimalus kuulata avalikus kohas asuva raadiovastuvõtjat.
+  B: Raadiokaupluste võrk raadioamatööride varustamiseks.
+  C: Raadiolainete võime levida tekkimiskohast kaugemale.
+  oige: C
+  selgitus: Levi tähendab laine liikumist tekkekohast eemale.
+
+- id: M7D-2
+  kusimus: 'Ionosfääri seisundit ja raadiolainete levi mõjutab kõige rohkem:'
+  A: Päike.
+  B: Kuu.
+  C: Veenus.
+  oige: A
+  selgitus: Päikese kiirgus tekitab ionosfääri ja muudab seda.
+
+- id: M7D-3
+  kusimus: 'Ionosfäär on raadiosides oluline, kuna ta:'
+  A: Mõjutab raadiolainete levi.
+  B: Ümbritseb raadiojaama vahetut ümbrust.
+  C: Teeb võimalikuks raadiolainete tekkimise.
+  oige: A
+  selgitus: Ionosfäär peegeldab, murrab ja neelab raadiolaineid.
+
+- id: M7D-4
+  kusimus: 'Lühilainete kauglevi on võimalik tänu:'
+  A: Lühilainete peegeldumisele ionosfäärilt ja maapinnalt.
+  B: Otsese nähtavuse piirkonna laienemisele lühilainete toimel.
+  C: Maa ja Päikese kerakujulisusele.
+  oige: A
+  selgitus: Laine põrkub ionosfääri ja maapinna vahel ning jõuab kaugele.
+
+- id: M7D-5
+  kusimus: 'Raadiolainete otsenähtavuse leviala on võimalik suurendada, kui:'
+  A: Vähendada oluliselt Maakera kumerust.
+  B: Tõsta antenn võimalikult kõrgele.
+  C: Kasutada jämedamat antennikaablit.
+  oige: B
+  selgitus: Mida kõrgem on antenn, seda kaugemal on raadiohorisont.
+
+- id: M7D-6
+  kusimus: 'Päikeselt saabuvate osakeste tõttu tekkinud magnettormid:'
+  A: Aitavad raadiolainete abil avastada teisi universumi tsivilisatsioone.
+  B: Halvendavad oluliselt raadiolainete levi lühilainetel.
+  C: Ei mõjuta raadiolainete levi.
+  oige: B
+  selgitus: Magnettorm häirib ionosfääri ja lühilainelevi halveneb.
+
+- id: M7D-7
+  kusimus: 'Päevasel ajal saate Te 160 m ja 80 m lainealal tõenäoliselt kuulda:'
+  A: Ainult kohalikke jaamu, mis asuvad otsese nähtavuse piirkonnas.
+  B: Kõiki jaamu üle maailma.
+  C: Ainult DX-jaamu.
+  oige: A
+  selgitus: Päeval neelab ionosfääri alumine D-kiht need sagedused.
+  tapsustus: Lihtsustus. Pinnalaine ulatub neil lainealadel ka otsenähtavusest kaugemale. ES2ICE selgitus
+    nimetab neid pikk- ja kesklaineteks, tegelikult on 80 m lühilaine.
+
+- id: M7D-8
+  kusimus: 'Öisel ajal saate Te 10 m lainealal tõenäoliselt kuulda:'
+  A: Ainult kohalikke jaamu, mis asuvad otsese nähtavuse piirkonnas.
+  B: Kõiki jaamu üle maailma.
+  C: Ainult DX-jaamu.
+  oige: A
+  selgitus: Öösel on ionosfäär 10 m laine peegeldamiseks tavaliselt liiga hõre.
+
+- id: M7D-9
+  kusimus: 'Kui Te soovite ühel ja samal lainealal ööpäev läbi kaugsidesid teha, peaksite valima:'
+  A: 160 meetri laineala.
+  B: 20 meetri laineala.
+  C: 10 meetri laineala.
+  oige: B
+  selgitus: 160 m töötab kaugele peamiselt öösel, 10 m päeval. 20 m on kõige ühtlasem.
+  tapsustus: Levi kohta õige, kuid D-klass ise 20 m lainealal saata ei tohi.
+
+- id: M7D-10
+  kusimus: 'Kauglevi ultralühilainetel on võimalik juhul, kui:'
+  A: Ionosfäär on piisavalt tihe, et ultralühilaineid peegeldada.
+  B: Ionosfäär on piisavalt hõre, et ultralühilaineid maailmaruumi läbi lasta.
+  C: Kauglevi ultralühilainetel pole mingil juhul võimalik.
+  oige: A
+  selgitus: Tavaliselt läheb ultralühilaine ionosfäärist läbi. Peegeldumiseks peab kiht olema väga tihe.
+  tapsustus: Ionosfäär pole ainus võimalus. Ultralühilaine levib kaugele ka troposfääri kaudu.
