@@ -1,0 +1,54 @@
+name: Saada serverisse
+
+# Käivitub, kui "Kontroll ja ehitus" on main harus edukalt lõppenud.
+# Sisse lülitamiseks (Settings > Secrets and variables > Actions):
+#   Variables: SERVER_HOST, SERVER_KASUTAJA, SERVER_PORT (kui ei ole 22)
+#   Secrets:   SERVER_VOTI (privaatvõti), SERVER_HOSTIVOTI (ssh-keyscan väljund)
+on:
+  workflow_run:
+    workflows: [Kontroll ja ehitus]
+    types: [completed]
+    branches: [main]
+
+permissions:
+  actions: read
+
+concurrency:
+  group: server
+  cancel-in-progress: false
+
+jobs:
+  saada:
+    # Ainult selle repo enda main haru, mitte kellegi teise muudatusettepanek
+    if: >-
+      vars.SERVER_HOST != '' &&
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.event != 'pull_request' &&
+      github.event.workflow_run.head_repository.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: eksam
+          path: eksam
+          run-id: ${{ github.event.workflow_run.id }}
+          github-token: ${{ github.token }}
+      - name: Saada leht
+        env:
+          HOST: ${{ vars.SERVER_HOST }}
+          KASUTAJA: ${{ vars.SERVER_KASUTAJA }}
+          PORT: ${{ vars.SERVER_PORT || '22' }}
+          VOTI: ${{ secrets.SERVER_VOTI }}
+          HOSTIVOTI: ${{ secrets.SERVER_HOSTIVOTI }}
+        run: |
+          test -s eksam/index.html
+          umask 077
+          D="$(mktemp -d)"
+          printf '%s\n' "$VOTI" > "$D/voti"
+          printf '%s\n' "$HOSTIVOTI" > "$D/hostid"
+          # Kaust on serveris võtme külge lukustatud (rrsync), seepärast siin ainult "/"
+          rsync -rtz --delete-after --delay-updates --chmod=D755,F644 \
+            -e "ssh -p $PORT -i $D/voti -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$D/hostid" \
+            eksam/ "$KASUTAJA@$HOST:/"
+          rm -rf "$D"
