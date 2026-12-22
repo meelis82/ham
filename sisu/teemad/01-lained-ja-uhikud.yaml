@@ -1,0 +1,25 @@
+pealkiri: Lained ja ühikud
+kokkuvote:
+  - Raadiolaine on elektromagnetlaine nagu valgus. Mõlemad liiguvad umbes 300 000 km/s. Heli on hoopis
+    õhu võnkumine ja ligi miljon korda aeglasem.
+  - Lainepikkus on kaugus laineharjast laineharjani (m). Sagedus on lainete arv sekundis (Hz).
+  - Lainepikkus (m) = 300 / sagedus (MHz). Näiteks 145 MHz annab umbes 2 m.
+  - Vatt on võimsus, volt pinge, amper vool, oom takistus, herts sagedus.
+pane_tahele: 'mHz ja MHz: väike m on tuhandik, suur M on miljon.'
+lisa:
+  - pealkiri: Kuidas lainepikkust peast arvutada
+    tekst: 'Jaga 300 sagedusega megahertsides ja saad pikkuse meetrites. Lainealade nimed ongi selle tehte
+      ümardatud vastused: 145 MHz on „2 meetrit“, 433 MHz on „70 sentimeetrit“.'
+  - pealkiri: Kuidas ühikud omavahel seotud on
+    tekst: 'Oomi seadus: pinge = vool × takistus. Võimsus = pinge × vool. Näide: kui 12 V transiiver võtab
+      saates 5 A, kulub 60 W. Osa sellest läheb soojuseks, seega antenni jõuab vähem.'
+  - pealkiri: Kuidas küsimusi lahendada
+    tekst: 'Suur osa selle teema küsimusi kontrollib, kas tead, mida ühik mõõdab. Küsi endalt: kas jutt
+      on pikkusest (m), sagedusest (Hz), võimsusest (W), pingest (V), voolust (A) või takistusest (Ω)?'
+tabel:
+  veerud: [Sagedus, Arvutus, Lainepikkus]
+  read:
+    - ['3,6 MHz', '300 / 3,6', 83 m (80 m ala)]
+    - ['28,5 MHz', '300 / 28,5', '10,5 m (10 m ala)']
+    - [145 MHz, 300 / 145, '2,07 m (2 m ala)']
+    - [433 MHz, 300 / 433, '0,69 m (70 cm ala)']

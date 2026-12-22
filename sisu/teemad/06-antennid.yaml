@@ -1,0 +1,30 @@
+pealkiri: Antennid
+kokkuvote:
+  - 'Antenni mõõdud sõltuvad lainepikkusest: pikk laine, suur antenn.'
+  - Ultralühilaine antenn on väike, kuid nõuab täpsust.
+  - Suundantenn töötab kindlas suunas paremini, seepärast seda pööratakse.
+pane_tahele: Äikese ajaks ühendatakse antenn transiiverist lahti.
+lisa:
+  - pealkiri: Kui pikk antenn peab olema
+    tekst: Poollainedipooli kogupikkus on praktikas umbes 143 / sagedus (MHz) meetrit. Veerandlaine varras
+      on umbes 71 / sagedus. Lõplik pikkus sõltub ümbrusest, seepärast jäetakse traat veidi pikemaks ja
+      lühendatakse mõõtes.
+  - pealkiri: Seisulaine ehk SWR
+    tekst: 'SWR näitab, kui hästi antenn kaabli ja saatjaga sobib. 1 : 1 on ideaalne, alla 2 : 1 on tavaliselt
+      hea. Suure SWR-i korral vähendavad paljud jaamad ise võimsust.'
+  - pealkiri: Kus on rohkem antennidest
+    tekst: Vahelehel „Antennid“ on antennitüübid, mõõtude kalkulaator, 2 m antenni ehitusjuhis ja häälestamine.
+      PDF-is on see lisa õpiku lõpus.
+  - pealkiri: Kaabel sööb signaali
+    tekst: Kaod kasvavad sageduse ja pikkusega. 80 m alal pole 20 m kaablit eriti tunda, 70 cm alal võib
+      odav peenike kaabel samal pikkusel ära süüa üle poole võimsusest.
+  - pealkiri: Polarisatsioon
+    tekst: FM-sides 2 m ja 70 cm alal kasutatakse püstist antenni, sest autodel ja käsijaamadel on samuti
+      püstised antennid. Kui üks on püsti ja teine pikali, on signaal palju nõrgem.
+tabel:
+  veerud: [Laineala, Dipool umbes, Veerandlaine umbes]
+  read:
+    - ['80 m (3,65 MHz)', 39 m, 19 m]
+    - ['10 m (28,5 MHz)', '5,0 m', '2,5 m']
+    - [2 m (145 MHz), '0,99 m', '0,49 m']
+    - [70 cm (433 MHz), '0,33 m', '0,16 m']

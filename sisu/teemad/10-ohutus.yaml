@@ -1,0 +1,44 @@
+pealkiri: Ohutus
+kokkuvote:
+  - Antenn peab elektriliinidest kaugel olema. Jäisel katusel ei töötata.
+  - Masti otsas kasuta julgestusvööd. Kukkuv antenn lase kukkuda ja hoiata teisi.
+  - 'Üks käsi selja taga: vool ei saa minna käest kätte läbi südame.'
+  - Kogu jaama toide peab olema ühest kohast kiiresti väljalülitatav.
+pane_tahele: Vooluga juhtmest haaranu ei saa ise lahti lasta. Lülita enne vool välja.
+lisa:
+  - pealkiri: Antennitööde kontrollnimekiri
+    tekst: Vaata enne üle, kuhu mast või traat kukkudes ulatuks. Kui see võib puudutada elektriliini,
+      vali teine koht. Ära tööta üksi, tuulega, jääl ega äikese eel.
+  - pealkiri: Elektrilöögi korral
+    tekst: Ära puuduta kannatanut enne, kui vool on väljas. Lülita toide välja, helista 112 ja pane kõne
+      valjuhääldile. Kui inimene ei reageeri ega hinga normaalselt, alusta kohe kaudset südamemassaaži.
+      Päästekorraldaja juhendab.
+  - pealkiri: Ohtlik ka pärast väljalülitamist
+    tekst: Toiteplokkide ja lampvõimendite kondensaatorid võivad laetuna püsida ka siis, kui seade on
+      seinast väljas. Neid ei avata ilma vastavate teadmisteta.
+  - pealkiri: Raadiokiirgus
+    tekst: Ära puuduta antenni saate ajal, sest kõrgsagedus võib tekitada põletuse. Määrus nõuab, et antenn
+      oleks paigaldatud nii, et juhuslikku kokkupuudet pinge all osadega ei teki, ja et kiirgus jääks
+      lubatud piiridesse.
+  - pealkiri: Äike
+    tekst: 'Eksamil on äikese kohta kaks küsimust: M6D-3 (miks antenn lahti ühendada) ja M9D-7 (äikese
+      ajal ei töötata). Praktikas ühenda antenn lahti enne äikese saabumist. Kui müristamist on juba kuulda,
+      ära kaablit enam puutu, eemaldu antennist ja mine hoonesse või kinnisesse autosse. Oota viimasest
+      müristamisest vähemalt 30 minutit.'
+  - pealkiri: 'Välipäev: mis eksamil tuleb'
+    tekst: 'Välipäeval ehk ajutises välijaamas töötamise kohta eraldi küsimust ei ole. Kõik selle teema
+      küsimused kehtivad aga ka seal: elektriliinid, kukkuv antenn, julgestusvöö, maandus, kiire väljalülitamine
+      ja elektrilöök. Allpool on praktiline lisa, mida eksamil ei küsita.'
+  - pealkiri: 'Välipäev: mast ja antenn'
+    tekst: Vali koht, kus mast ei ulatu kukkudes elektriliini, telgi ega teeni. Püstitage mitmekesi ja
+      üks juhib. Kinnita tõmmitsad korralikult, märgi need lindiga ja hoia lapsed kukkumisalast eemal.
+      Ajutise masti otsa ei ronita. Antenn peab olema nii kõrgel, et keegi seda saate ajal ei puudutaks.
+  - pealkiri: 'Välipäev: generaator ja elekter'
+    tekst: Generaator töötab ainult õues, telkidest ja akendest eemal, sest vingugaas on lõhnatu ja tapab.
+      Kütust lisa siis, kui mootor seisab ja on jahtunud. Kasuta õue jaoks mõeldud ja lõpuni lahti keritud
+      pikendusjuhtmeid ning rikkevoolukaitset. Hoia ühendused märjast maast kõrgemal. Aku juurde pane
+      kaitse.
+  - pealkiri: 'Välipäev: enne alustamist'
+    tekst: Lepi kokku, kes ja kust kogu toite välja lülitab. Kõik peavad teadma koha aadressi või koordinaate,
+      et 112 abi kohale jõuaks. Hoia käepärast esmaabikomplekt ja tulekustuti. Vaata ilmateadet ja määra,
+      kes äikest jälgib.

@@ -1,0 +1,21 @@
+pealkiri: Komponendid
+kokkuvote:
+  - Vask juhib hästi, plastmass ja portselan isoleerivad. Pooljuht jääb vahepeale.
+  - Takisti annab ahelasse sobiva takistuse.
+  - Antennikaabel ühendatakse pistikuga, detailid ja juhtmed joodetakse.
+pane_tahele: Kui kaitse läbi põleb, otsi põhjus. Tugevamat kaitset ei panda.
+lisa:
+  - pealkiri: Mis töö igal komponendil on
+    tekst: Takisti piirab voolu. Kondensaator salvestab laengut ja laseb läbi vahelduvvoolu, kuid mitte
+      alalisvoolu. Pool salvestab energiat magnetväljas. Kondensaator ja pool koos moodustavad võnkeringi,
+      millega valitakse sagedust. Eksamil küsitakse nendest ainult takistit, aga teistega puutud kohe
+      kokku.
+  - pealkiri: Pooljuhid
+    tekst: Diood laseb voolu ühes suunas. Transistor võimendab või lülitab. Peaaegu kogu tänapäevane raadio
+      on ehitatud pooljuhtidest, lambid on alles peamiselt suurtes võimendites ja vanemas tehnikas.
+  - pealkiri: Pistikud praktikas
+    tekst: Autojaamadel on tihti UHF-pistik (PL-259), käsijaamadel SMA ja mõõteriistadel BNC või N. Enne
+      kaabli ostmist vaata, milline pesa on jaamal ja milline antennil.
+  - pealkiri: Miks tugevam kaitse on halb mõte
+    tekst: Kaitse on ahela kõige nõrgem lüli meelega. Kui paned tugevama, võib järgmine nõrk lüli olla
+      juhe seinas või transiiver ise.

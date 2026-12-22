@@ -1,0 +1,20 @@
+pealkiri: Vastuvõtt
+kokkuvote:
+  - 'Teekond: raadiolaine, antenn, kaabel, vastuvõtja, kõrvaklapid, helilaine.'
+  - Häälestusnupp muudab sagedust, helinupp ainult valjust.
+  - S-meeter näitab vastuvõetava signaali tugevust.
+pane_tahele: Antennini jõudnud heli vastuvõtjasse ei jõua. Antenn püüab ainult raadiolaineid.
+lisa:
+  - pealkiri: Mis vastuvõtjas toimub
+    tekst: Antennist tulev signaal on väga nõrk. Vastuvõtja valib välja õige sageduse, võimendab, eraldab
+      raadiolainest heli ja võimendab selle kõlarisse. Selektiivsus on oskus naabersagedusi eraldada,
+      tundlikkus oskus nõrka signaali kuulda.
+  - pealkiri: Mürapiiraja ehk squelch
+    tekst: FM-jaamal on nupp, mis vaigistab kahina, kui signaali pole. Kui see on liiga kinni keeratud,
+      jäävad nõrgad jaamad kuulmata. Kahtluse korral ava see lõpuni ja kuula.
+  - pealkiri: S-meetri skaala
+    tekst: Skaala on S1 kuni S9 ja edasi detsibellides („S9 pluss 20“). Üks S-aste on 6 dB ehk neljakordne
+      võimsuse vahe. See näitab tugevust, mitte arusaadavust.
+  - pealkiri: Lõks küsimustes
+    tekst: Mitmes küsimuses segatakse meelega raadiolainet ja heli. Raadiolaine lõpeb vastuvõtjas, heli
+      algab alles kõlarist või kõrvaklapist.

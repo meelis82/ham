@@ -1,0 +1,20 @@
+pealkiri: Häired
+kokkuvote:
+  - Häireid tekitavad elektriseadmed, atmosfäär ja teised jaamad. Linnas on neid rohkem.
+  - Naabri kaebuse korral selgita kõigepealt, kas põhjus on sinu jaam.
+  - Teise jaama häire korral muuda antenni suunda või sagedust.
+pane_tahele: Reisilennukis ja äikese ajal sidet ei peeta.
+lisa:
+  - pealkiri: Kuidas häire allikat leida
+    tekst: Lülita kodus seadmeid ükshaaval välja või katkesta korteri toide ja kuula akutoitel jaamaga.
+      Kui häire kaob, on allikas sinu juures. Tavalised süüdlased on odavad laadijad, LED-lambid, päikeseinverterid
+      ja võrguadapterid.
+  - pealkiri: Kui naaber kaebab
+    tekst: Pane kirja kellaaeg, sagedus ja võimsus, lepi kokku katse ja vaata, kas häire tekib samal ajal.
+      Aitavad ferriidid juhtmetel, väiksem võimsus ja antenni viimine majast kaugemale.
+  - pealkiri: Sekundaarne kasutus
+    tekst: Osal lainealadel, näiteks 50, 70 ja 1240 MHz juures, on amatöörid teisejärgulised kasutajad.
+      Seal ei tohi segada põhikasutajat ja ise häirete eest kaitset nõuda ei saa.
+  - pealkiri: Lennuki küsimus
+    tekst: Reisilennukis ei tohi. Isiklikus kasutuses oleva õhusõiduki jaoks on kutsungite määruses eraldi
+      lisand /AM.

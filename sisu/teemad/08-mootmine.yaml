@@ -1,0 +1,19 @@
+pealkiri: Mõõtmine
+kokkuvote:
+  - 'Tester mõõdab mitut suurust: pinget, voolu, takistust.'
+  - Vali enne mõõtmist õige mõõtepiirkond.
+  - Mõõteriista kontrollitakse tuntud suurust mõõtes.
+pane_tahele: Takistust ei mõõdeta kunagi pinge all olevas ahelas.
+lisa:
+  - pealkiri: Kuidas testrit kasutada
+    tekst: Pinget mõõdetakse rööbiti, seade jääb tööle. Voolu mõõdetakse jadamisi, ahel katkestatakse
+      ja vool läbib testrit. Takistust mõõdetakse ainult välja lülitatud ja toitest lahti ühendatud ahelas.
+  - pealkiri: Kõige tavalisem viga
+    tekst: Testri juhe jääb voolupessa ja siis mõõdetakse pinget. See on sisuliselt lühis. Vaata enne
+      iga mõõtmist, kus juhtmed on ja milline režiim on valitud.
+  - pealkiri: Tundmatu pinge
+    tekst: Alusta kõige suuremast mõõtepiirkonnast ja liigu allapoole. Võrgupinge mõõtmiseks sobib ainult
+      selleks ette nähtud tester ja terved juhtmed. Kui sa pole kindel, jäta see elektrikule.
+  - pealkiri: Raadioamatööri mõõteriistad
+    tekst: SWR-meeter näitab, kas antenn sobib. Antennianalüsaator näitab, millisel sagedusel antenn kõige
+      paremini töötab. Koormus (dummy load) lubab saatjat proovida ilma eetrisse kiirgamata.

@@ -1,0 +1,29 @@
+pealkiri: Raadiolevi
+kokkuvote:
+  - Lühilaine levib kaugele, põrkudes ionosfääri ja maapinna vahel.
+  - Ionosfääri mõjutab kõige rohkem Päike. Magnettorm halvendab lühilainelevi.
+  - 160 ja 80 m on päeval lähiside, 10 m on öösel lähiside, 20 m sobib ööpäev läbi.
+pane_tahele: Kõrgem antenn suurendab otsenähtavuse ala. Jämedam kaabel mitte.
+lisa:
+  - pealkiri: Ionosfääri kihid
+    tekst: D-kiht on kõige madalamal, tekib päeval ja neelab madalaid sagedusi. E- ja F-kiht on kõrgemal
+      ning peegeldavad lühilaineid. Öösel D-kiht kaob, seepärast avaneb 80 m siis kaugele. Kõige kõrgemad
+      lühilainealad jäävad öösel enamasti kinni.
+  - pealkiri: Päikese tsükkel
+    tekst: Päikese aktiivsus kõigub umbes 11-aastase tsükliga. Aktiivsel ajal on 10 m ala päeval kaugeteks
+      sideteks väga hea, vaiksel ajal võib see olla nädalaid tühi.
+  - pealkiri: Kui kaugele ulatub 2 m side
+    tekst: Raadiohorisont kilomeetrites on umbes 4,1 × ruutjuur antenni kõrgusest meetrites. 10 m kõrgune
+      antenn annab umbes 13 km, 25 m umbes 20 km. Mõlema jaama kaugused liidetakse. Repiiter kõrges mastis
+      pikendab sidet just seepärast.
+  - pealkiri: Ootamatu kauglevi
+    tekst: Suvel tekib vahel tihe sporaadiline E-kiht, mis toob 10 m, 6 m ja harva ka 2 m alale jaamad
+      üle Euroopa. Vaikse kõrgrõhkkonnaga võib 2 m ja 70 cm side ulatuda üle mere sadade kilomeetrite
+      taha.
+tabel:
+  veerud: [Laineala, Päeval, Öösel]
+  read:
+    - [80 m, lähiside, Euroopa ja kaugemale]
+    - [20 m, kaugside, sageli kaugside]
+    - [10 m, 'kaugside, kui Päike on aktiivne', enamasti lähiside]
+    - [2 m ja 70 cm, otsenähtavus, otsenähtavus]

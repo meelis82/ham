@@ -1,0 +1,33 @@
+pealkiri: Load ja kutsungid
+kokkuvote:
+  - Eksami korraldab ERAÜ, tööloa ja kutsungi annab TTJA.
+  - 'Tähti pärast numbrit: A-klassil kaks, B-klassil kolm, D-klassil neli.'
+  - 'Lisandid: /M mobiilne, /P välitingimustes, /number teises piirkonnas, ES5/ välisriigi kutsungi ees
+    tähendab töötamist Eestis.'
+  - Äriasju amatöörsides ei aeta.
+pane_tahele: Klubijaamas kehtivad järelevaataja õigused, mitte sinu D-klassi piirid.
+lisa:
+  - pealkiri: Mida D-klass lubab
+    tekst: Suurim lubatud võimsus on 10 dBW ehk 10 W kandesignaali. Lainealad on allolevas tabelis. Kõigil
+      muudel lühilainealadel, näiteks 40 m ja 20 m, D-klass saata ei tohi, kuulata võib.
+  - pealkiri: Kutsungi number
+    tekst: 'Number näitab piirkonda: 0 Hiiumaa ja Saaremaa, 1 Tallinn, 2 Harjumaa, 3 Lääne-, Rapla- ja
+      Järvamaa, 4 Lääne- ja Ida-Virumaa, 5 Tartu- ja Jõgevamaa, 6 Põlva-, Valga- ja Võrumaa, 7 Viljandimaa,
+      8 Pärnumaa, 9 ERAÜ.'
+  - pealkiri: Teises kohas töötamine
+    tekst: Lisa kutsungi lõppu piirkonna number, näiteks ES1ABCD/3 Läänemaal. Ajutiselt teises asukohas
+      tohib jaama kasutada kuni kuus kuud.
+  - pealkiri: Tööluba
+    tekst: Luba kehtib kuni viis aastat ja pikendamist tuleb taotleda vähemalt kuu aega enne lõppu. Alla
+      16-aastane vajab seadusliku esindaja nõusolekut. Klubijaamas peab A-klassiga vastutav järelevaataja
+      kohal olema.
+tabel:
+  veerud: [D-klassi laineala, Sagedus, Võimsus]
+  read:
+    - [80 m, 3500–3800 kHz, 10 W]
+    - [10 m, 28 000–29 700 kHz, 10 W]
+    - [6 m, '50,20–52,00 MHz', 10 W]
+    - [4 m, '70,000–70,300 MHz', 10 W]
+    - [2 m, 144–146 MHz, 10 W]
+    - [70 cm, '432–438 MHz ja kolm lõiku vahemikus 431,05–431,40 MHz', 10 W]
+    - [23 cm, '1240–1300 MHz, lisapiirangutega', 10 W]

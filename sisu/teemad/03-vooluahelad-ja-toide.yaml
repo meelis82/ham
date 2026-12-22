@@ -1,0 +1,20 @@
+pealkiri: Vooluahelad ja toide
+kokkuvote:
+  - Alalisvoolu polaarsus ei muutu, vahelduvvoolu oma muutub.
+  - 12 V transiiver vajab võrgutoitel alalistoiteplokki.
+  - 'Maandus: pikk metallvarras, hea kontakt maaga. See hoiab seadme korpuse pingevabana.'
+  - Kaitse katkestab ahela ülekoormuse korral.
+pane_tahele: Liiga peenike juhe kuumeneb üle.
+lisa:
+  - pealkiri: 12 volti on tegelikult 13,8
+    tekst: 'Enamik mobiiljaamu on tehtud autotoite jaoks ja nende nimipinge on umbes 13,8 V. Vaata toiteploki
+      valikul ka voolu: plokk peab andma rohkem, kui jaam saates võtab.'
+  - pealkiri: Miks juhe kuumeneb
+    tekst: Juhtmel on takistus ja seda läbiv vool tekitab soojust. Kui vool kahekordistub, kasvab soojus
+      neli korda. Seepärast vajab 12 V seade jämedamat juhet kui sama võimsusega 230 V seade.
+  - pealkiri: Kaitse asukoht
+    tekst: Kaitse pannakse toiteallika või aku lähedale. Siis on kaitstud kogu juhe, mitte ainult seade
+      selle otsas.
+  - pealkiri: Kaks eri maandust
+    tekst: Ohutusmaandus hoiab korpuse pingevabana. Antenni maandus või vastukaal on osa antennist ja
+      mõjutab kiirgamist. Eksamil räägitakse esimesest.

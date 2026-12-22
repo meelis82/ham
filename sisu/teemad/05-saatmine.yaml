@@ -1,0 +1,20 @@
+pealkiri: Saatmine
+kokkuvote:
+  - Mikrofon muudab hääle elektriliseks signaaliks. Telegraafivõti lülitab saatjat.
+  - Võimsus on ajaühikus kiiratav energia.
+  - Kasuta nii vähe võimsust kui võimalik.
+pane_tahele: Rohkem võimsust teeb signaali tugevamaks, mitte loetavamaks.
+lisa:
+  - pealkiri: Kui palju võimsus juurde annab
+    tekst: Neli korda rohkem võimsust teeb signaali korrespondendi juures tugevamaks ainult ühe S-astme
+      võrra. 10 vatilt 40 vatile minek on vaevu märgatav, parem või kõrgemal asuv antenn annab tihti rohkem.
+  - pealkiri: Miks signaal moonutub
+    tekst: 'Tavalised põhjused: räägid liiga lähedalt või liiga valjult mikrofoni, võimendus on liiga
+      suur, toitepinge langeb saates või antenn on häälest ära. Need kontrolli üle enne, kui võimsust
+      lisad.'
+  - pealkiri: Saateliigid
+    tekst: CW on telegraaf, SSB on lühilainetel tavaline kõneliik, FM on tavaline 2 m ja 70 cm alal. Digitaalliigid
+      (näiteks FT8) käivad arvuti kaudu. D-klassi praktiline eksam on FM-side.
+  - pealkiri: Enne esimest saadet
+    tekst: Ära vajuta saatenuppu ilma antenni või koormuseta. Võimsus peegeldub tagasi ja võib lõppastme
+      rikkuda.

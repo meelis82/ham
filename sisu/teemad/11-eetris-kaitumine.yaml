@@ -1,0 +1,90 @@
+pealkiri: Eetris käitumine
+kokkuvote:
+  - Enne kutsumist küsi, kas sagedus on hõivatud. Kui on, otsi uus.
+  - CQ on üldkutse, DX tähendab kauget jaama.
+  - 'Raport 59: esimene number on loetavus (1–5), teine tugevus (1–9).'
+pane_tahele: Raport 39 tähendab, et signaal on tugev, aga halvasti loetav. Kontrolli saatjat.
+lisa:
+  - pealkiri: Üldkutse
+    tekst: 'Kui sa ei kutsu kindlat inimest, vaid ükskõik keda: „CQ CQ, siin ES1ABCD, kuulan.“ Vastaja
+      ütleb kõigepealt sinu kutsungi ja siis enda oma. Edasi käib side nagu allolevas harjutuses.'
+  - pealkiri: Kui tihti kutsungit öelda
+    tekst: Side alguses ja lõpus ning pika saate ajal vähemalt iga 10 minuti järel.
+  - pealkiri: Repiiteri kasutamine
+    tekst: Saadad ühel ja kuulad teisel sagedusel. 2 m alal on vahe tavaliselt 600 kHz. Paljud repiiterid
+      vajavad ka CTCSS-tooni. Jäta saadete vahele paus, et teised saaksid vahele öelda.
+  - pealkiri: Levinud lühendid
+    tekst: QTH asukoht (täpsemalt vahelehel „QTH“), QSO side, QSL kinnitus, QRM teiste jaamade häired,
+      QRN looduslikud häired, QSY sageduse vahetus, QRP väike võimsus, QSB signaali kõikumine, 73 tervitus,
+      DX kauge jaam. Rahvusvaheline tähestik on allolevas tabelis.
+tabel:
+  veerud: [Täht, Täht, Täht]
+  read:
+    - [A Alfa, J Juliett, S Sierra]
+    - [B Bravo, K Kilo, T Tango]
+    - [C Charlie, L Lima, U Uniform]
+    - [D Delta, M Mike, V Victor]
+    - [E Echo, N November, W Whiskey]
+    - [F Foxtrot, O Oscar, X X-ray]
+    - [G Golf, P Papa, Y Yankee]
+    - [H Hotel, Q Quebec, Z Zulu]
+    - [I India, R Romeo, '']
+seletustabelid:
+  - pealkiri: Eesti tähed Õ, Ä, Ö, Ü, Š ja Ž
+    tekst: 'Rahvusvahelises tähestikus neid ei ole ja kutsungis neid ei kasutata, sest kutsung koosneb
+      ainult tähtedest A–Z ja numbritest. Vaja läheb neid nimede ja kohanimede ütlemisel. Need sõnad on
+      näited, mitte ametlik loend: sobib iga selge ja tuntud sõna, mis algab selle tähega. Näide: Võru
+      on Victor, Õnne, Romeo, Uniform. Välismaalasele ütle ilma täppideta: Victor, Oscar, Romeo, Uniform.'
+    veerud: [Täht, Täht, Täht]
+    read:
+      - [Õ Õnne, Ä Ärni, Ö Ööbik]
+      - [Ü Ülle, Š Šokolaad, Ž Žürii]
+  - pealkiri: Mida tähendab raport 59
+    tekst: '59 öeldakse „viis üheksa“ ja see tähendab: saan kõigest aru (5) ja signaal on väga tugev (9).
+      See on parim tavaline raport. 39 tähendab, et signaal on väga tugev, aga jutust on raske aru saada,
+      seega on saatja heli arvatavasti rikkis või valesti seadistatud. 53 tähendab nõrka, kuid täiesti
+      arusaadavat signaali. Tugevust näitab S-meeter, loetavust hindad kõrva järgi. Telegraafis lisatakse
+      kolmas number tooni kohta, näiteks 599. Anna aus raport: kui kõik ütlevad 59, ei saa keegi teada,
+      et tema jaamal on viga.'
+    veerud: [Number, 'Esimene: loetavus (R)', 'Teine: tugevus (S)']
+    read:
+      - ['1', ei saa aru, vaevu tajutav]
+      - ['2', üksikud sõnad, väga nõrk]
+      - ['3', suurte raskustega, nõrk]
+      - ['4', peaaegu raskusteta, rahuldav]
+      - ['5', täiesti arusaadav, üsna hea]
+      - ['6', '', hea]
+      - ['7', '', keskmiselt tugev]
+      - ['8', '', tugev]
+      - ['9', '', väga tugev]
+harjutused:
+  - pealkiri: 'Harjutus, 1. samm: PMR-jaamaga, luba ei ole vaja'
+    sissejuhatus: 'PMR446 on väikesed poest ostetavad käsijaamad, mida tohib igaüks kasutada. Nendega
+      saad enne eksamit päriselt harjutada. Kutsu nii: kõigepealt teise nimi, siis enda oma. „Kuuldel“
+      tähendab „nüüd räägi sina“, „kõik“ tähendab, et side on läbi.'
+    dialoog:
+      - Mari, siin Jüri, kuuldel.
+      - Siin Mari, kuuldel.
+      - Kuidas mind kuuled? Kuuldel.
+      - Kuulen viiele. Kuuldel.
+      - Selge, aitäh. Kõik.
+    lopp: Kui keegi ei vasta, kutsu uuesti ja ütle nimi kaks korda. „Viiele“ on siin ainult arusaadavus
+      skaalal 1–5.
+    pdf: PMR-harjutus.pdf
+  - pealkiri: 'Harjutus, 2. samm: sama side raadioamatöörina'
+    sissejuhatus: Nüüd on nimede asemel kutsungid ja raport on kahekohaline. Loe see kellegagi valjusti
+      läbi, vahetage siis pooled ja kirjutage teise andmed üles. Kutsungid on välja mõeldud.
+    dialoog:
+      - ES2XYZ, siin ES1ABCD, kuuldel.
+      - ES1ABCD, siin ES2XYZ. Sinu raport on viis üheksa, nimi on Mari. Kuuldel.
+      - ES2XYZ, siin ES1ABCD. Sain kõik kätte. Sinu raport on samuti viis üheksa, nimi on Jüri, asun Tallinnas.
+        Kuuldel.
+      - ES1ABCD, siin ES2XYZ. Aitäh side eest, 73, kõik.
+    lopp: 'Kui sagedusel on häireid, ütle kutsung ja nimi tähestiku järgi: Mari on Mike, Alfa, Romeo,
+      India.'
+  - pealkiri: Kui harjutad hädakutset
+    sissejuhatus: Kriisiside juhendis algab hädakutse sõnadega „kõigile, kõigile, kõigile“. Järgnevad
+      aadress, vajalik abi ja mis juhtus.
+    dialoog: []
+    lopp: Õppusel ütle iga saate alguses „õppus, õppus, õppus“, et keegi seda päris hädaks ei peaks. Päris
+      hädas helista võimalusel alati 112.
