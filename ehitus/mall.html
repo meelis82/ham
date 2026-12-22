@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="et"><head><meta charset="utf-8"><title>Raadioamatööri D-klassi õpik</title>
+<meta name="claude:search" content="Eestikeelne õppeleht raadioamatööri D-klassi eksamiks ka täiesti algajale: sissejuhatus, 16 joonistega aluste peatükki, õppeplaan, sõnastik, 12 teemat konspekti, näidete ja tabelitega, 150 valikvastustega küsimust selgitustega, harjutamine, 20 küsimusega proovieksam ja vananenud küsimuste loend. Sinine päis raadioskaalaga, mis näitab edenemist. Ham radio exam trainer, quiz, flashcards.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1020);--ink:light-dark(#11131a,#eef0f6);--soft:light-dark(#5a5f6e,#a9b0c4);--line:light-dark(#d4d7df,#323a54);--blue:light-dark(#1746c7,#2450cf);--link:light-dark(#1746c7,#9db5ff);--sun:#ffd21f;--card:light-dark(#fff,#141b31);--ok:light-dark(#0b6b3a,#7fe0a8);--okb:light-dark(#e0f5e8,#12382a);--no:light-dark(#b3201a,#ff9d94);--nob:light-dark(#fde6e3,#42191b);--old:light-dark(#fff3b8,#40370f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0}h1{font-size:clamp(32px,6vw,50px);line-height:1.05;font-weight:800}h2{font-size:28px;line-height:1.15;font-weight:800}h3{font-size:17px;line-height:1.35;font-weight:600}
+.w{max-width:1080px;margin:auto;padding-inline:max(16px,3vw)}
+button,select,input{font:inherit;color:inherit}button{cursor:pointer;min-height:44px;border:1.5px solid var(--line);background:var(--card);border-radius:6px;padding:8px 16px}
+button.go{background:var(--blue);border-color:var(--blue);color:#fff;font-weight:600}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px;box-shadow:0 0 0 2px #11131a}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--blue);color:#fff;padding-top:28px}header p{margin-top:10px;max-width:62ch}
+.pdf{display:inline-block;background:var(--sun);color:#11131a;font-weight:600;text-decoration:none;padding:10px 16px;border-radius:6px;margin-top:4px}
+#dial{display:grid;grid-template-columns:repeat(12,1fr);margin-top:24px;gap:2px}
+#dial button{background:none;border:0;border-radius:0;color:#fff;padding:0 2px 8px;text-align:center;font-weight:800;font-size:18px}
+#dial i{display:block;height:58px;margin-bottom:8px;background:repeating-linear-gradient(90deg,#ffffff66 0 1px,transparent 1px 12.5%) bottom/100% 14px no-repeat;border-left:2px solid #fff;position:relative}
+#dial i b{position:absolute;left:0;bottom:0;width:100%;background:var(--sun)}
+#dial [aria-current=true]{background:#0d2f92}
+nav{border-bottom:1.5px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:2}nav .w{display:flex;overflow-x:auto;gap:4px}
+@media(min-width:700px){nav .w{flex-wrap:wrap}nav a{padding-block:9px 6px!important}}
+nav a{flex:none;color:var(--ink);text-decoration:none;padding:14px 12px 11px;border-bottom:4px solid transparent;font-weight:600}nav a[aria-current=page]{border-color:var(--blue)}
+@media(max-width:560px){#dial{grid-template-columns:repeat(6,1fr)}#dial i{height:34px}nav a{padding-inline:8px}}
+</style>
+<header><div class="w"><h1>Raadioamatööri D&#8209;klass</h1><p>150 küsimust 12 teemas. Eksamil on 20 küsimust, läbimiseks on vaja 15 õiget, aega on kuni kaks tundi. Lisaks tuleb pidada üks FM-raadioside.</p><p id="sum"></p><p><a class="pdf" data-pdf="D-klassi-opik.pdf" href="/*PDFKAUST*/D-klassi-opik.pdf" download>Laadi alla printimiseks (PDF, /*LK*/ lk)</a> <span role="status"></span></p><div id="dial" aria-label="Teemad"></div></div></header>
+<nav><div class="w"><a href="#alusta">Alusta</a><a href="#alused">Alused</a><a href="#opi">Õpi</a><a href="#harjuta">Harjuta</a><a href="#eksam">Proovieksam</a><a href="#antennid">Antennid</a><a href="#aegunud">Vanad küsimused</a><a href="#sagedused">Sagedused</a><a href="#qth-lokaator">QTH</a></div></nav>
+<style>
+main{padding-block:32px 64px}section{display:grid;gap:20px}
+.note{display:grid;grid-template-columns:3fr 2fr;gap:16px 32px;align-items:start}.note ul{padding-left:20px;display:grid;gap:8px;max-width:66ch}
+.trap{background:var(--sun);color:#11131a;padding:16px 18px;border-radius:6px}.trap b{display:block}
+@media(max-width:640px){.note{grid-template-columns:minmax(0,1fr)}}
+.more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 32px;margin-top:28px}.more h3{margin-bottom:4px}.more p{max-width:66ch}
+.bh{font-size:20px;font-weight:800;margin-top:32px}.bp{max-width:68ch;margin-top:8px}.talk{list-style:none;margin:14px 0;padding:0;display:grid;gap:8px;max-width:640px}.talk li{background:var(--blue);color:#fff;padding:10px 14px;border-radius:6px;margin-right:12%}.talk .r{background:var(--sun);color:#11131a;margin:0 0 0 12%}
+#notes table{border-collapse:collapse;width:100%;max-width:760px;margin-top:24px}#notes th,#notes td{text-align:left;vertical-align:top;padding:8px 12px 8px 0;border-bottom:1.5px solid var(--line)}
+@media(max-width:640px){.more{grid-template-columns:minmax(0,1fr)}#notes table{font-size:14px}}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.bar input,.bar select{min-height:44px;border:1.5px solid var(--line);border-radius:6px;background:var(--card);padding:8px 12px;flex:1 1 220px;max-width:420px}
+.q{border-top:1.5px solid var(--line);padding-top:16px;display:grid;gap:8px}.q small,.soft{color:var(--soft);font-size:14px}
+.q ol{margin:0;padding:0;list-style:none;display:grid;gap:4px}.q li{padding:6px 10px;border-radius:5px}.q li.y{background:var(--okb);color:var(--ok);font-weight:600}.q li.n{background:var(--nob);color:var(--no)}
+.tag{display:inline-block;font-size:13px;font-weight:600;border-radius:4px;padding:1px 8px;background:var(--sun);color:#11131a;margin-left:6px}.tag.d{background:none;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--soft)}
+.info{background:var(--old);padding:10px 12px;border-radius:5px}
+.play{max-width:760px;display:grid;gap:16px}.play h2{font-size:24px}.opts{display:grid;gap:10px;border:0;margin:0;padding:0}
+.opts button{text-align:left;padding:12px 14px}.opts .y{background:var(--okb);color:var(--ok);border-color:currentColor;font-weight:600}.opts .n{background:var(--nob);color:var(--no);border-color:currentColor}
+.opts button:disabled{cursor:default;opacity:1}.opts [aria-pressed=true]{border-color:var(--link);box-shadow:inset 0 0 0 1.5px var(--link);font-weight:600}
+.res{background:var(--blue);color:#fff;padding:22px;border-radius:6px}.res b{font-size:40px;line-height:1.1;display:block}
+.kont{background:var(--blue);color:#fff;padding:18px 22px;border-radius:6px;margin-bottom:26px;font-size:16px;display:grid;gap:6px}.kont h2{font-size:22px}.kont a{color:#fff;font-weight:600;overflow-wrap:anywhere}
+footer{border-top:1.5px solid var(--line);padding-block:24px 40px;font-size:14px;color:var(--soft)}a{color:var(--link)}
+</style>
+<main class="w">
+<style>
+#v-alusta{gap:44px}#v-alusta p{max-width:68ch}#v-alusta h2{margin-bottom:12px}
+.path{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.path li{background:var(--blue);color:#fff;padding:14px;border-radius:6px;font-size:15px}.path b{display:block;font-size:17px}.path li.air{background:var(--sun);color:#11131a}
+.path li.air{grid-column:1/-1;text-align:center}
+.pairs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 32px;margin:16px 0 0}.pairs dt{font-weight:600}.pairs dd{margin:2px 0 0}
+#wave{display:block;width:100%;height:110px;margin-top:12px}#hz{width:100%;max-width:420px;height:44px;accent-color:var(--blue)}
+.sdr{list-style:none;margin:16px 0 0;padding:0;max-width:760px}.sdr li{display:grid;grid-template-columns:170px minmax(0,1fr);gap:4px 16px;padding:12px 0;border-top:1.5px solid var(--line)}.sdr a{font-weight:600}
+@media(max-width:640px){.sdr li{grid-template-columns:minmax(0,1fr)}}
+.plan{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:10px;max-width:760px}.plan li{border-top:1.5px solid var(--line);padding-top:12px}.plan div{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+@media(max-width:640px){.path{grid-template-columns:repeat(2,minmax(0,1fr))}.pairs{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="v-alusta" hidden>/*ALUSTA*/</section>
+<style>/*ACSS*/
+#v-alused{gap:26px}#v-alused p{max-width:68ch}.toc{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px}.toc button{text-align:left}.ch{display:grid;gap:12px;border-top:1.5px solid var(--line);padding-top:22px;scroll-margin-top:60px}.ex{background:var(--old);padding:12px 16px;border-radius:6px;max-width:700px}.lk{align-items:center;display:flex;flex-wrap:wrap;gap:8px}</style>
+<section id="v-alused" hidden>/*ALUSED*/</section>
+<section id="v-opi" hidden><div class="bar"><input id="find" type="search" placeholder="Otsi kõigist küsimustest" aria-label="Otsi kõigist küsimustest"></div><div id="notes"></div><div id="list" style="display:grid;gap:18px"></div></section>
+<section id="v-harjuta" hidden><div class="bar"><select id="pick" aria-label="Mida harjutada"></select></div><div class="play" id="play" aria-live="polite"></div></section>
+<section id="v-eksam" hidden><div id="exam" style="display:grid;gap:22px"></div></section>
+<style>#v-antennid p{max-width:68ch}#v-antennid ul,.steps{margin:0;padding-left:22px;display:grid;gap:7px;max-width:68ch}#ao{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}#ao span{display:block;font-size:14px}#ao b{font-size:26px}#afb button{background:#0d2f92;border-color:#fff6;color:#fff}</style>
+<section id="v-antennid" hidden>/*ANT*/</section>
+<section id="v-aegunud" hidden>
+<h2>Vananenud küsimused</h2><p style="max-width:68ch">Need võivad eksamil samamoodi ette tulla ja on seepärast ka harjutamises ning proovieksamis sees. Vananenud on ainult mõni nimi või juhis. Eksamil vasta küsimustiku järgi, päriselus kasuta kehtivat infot. Määrusi on võrreldud 21.12.2026 seisuga.</p><div id="oldl" style="display:grid;gap:18px"></div>
+<h2 style="margin-top:20px">Lihtsustatud või vaieldavad</h2><p style="max-width:68ch">Need ei ole vanad, aga vastus vajab täpsustust või on ES2ICE seda muutnud.</p><div id="disl" style="display:grid;gap:18px"></div></section>
+<style>#v-sagedused p{max-width:68ch}.fr{border-collapse:collapse;width:100%}.fr th,.fr td{text-align:left;vertical-align:top;padding:9px 10px 9px 8px;border-bottom:1.5px solid var(--line)}.fr td span,.fr td small{display:block}.fr small{color:var(--soft);font-size:13px}.fr .d{background:var(--old)}.fr .d td:nth-child(2){font-weight:600;white-space:nowrap}
+@media(max-width:640px){.fr{font-size:14px}.fr th,.fr td{padding:8px 6px 8px 4px}}</style>
+<section id="v-sagedused" hidden>/*FREQ*/</section>
+<style>.calc{background:var(--blue);color:#fff;padding:22px;border-radius:6px;display:grid;gap:12px}.calc label{font-size:22px}.calc .soft,.calc a{color:#fff}.calc input{color:var(--ink)}.calc .go{background:var(--sun);border-color:var(--sun);color:#11131a}#map{height:380px;border-radius:6px;color:#11131a;z-index:0}.calc #map a{color:#1746c7}.calc .leaflet-control a{min-height:0}#qo{display:grid;gap:6px}#qo .big{font-size:52px;font-weight:800;line-height:1.1}#v-qth-lokaator p{max-width:68ch}#v-qth-lokaator ul{margin:0;padding-left:20px}</style>
+<section id="v-qth-lokaator" hidden>/*QTH*/</section>
+</main>
+<footer><div class="w"><div class="kont"><h2>Kontakt</h2><p>Kui sul on küsimusi, ettepanekuid või leidsid vea, kirjuta: <a class="mail"></a></p><p>/*KOOSTAJA*/. Vea puhul lisa küsimuse number, näiteks M7D-9.</p></div>/*SRC*/<p style="margin-top:12px">Edenemine salvestub ainult sellesse brauserisse. <button id="reset">Kustuta edenemine</button></p></div></footer>
+<script>
+/*SKRIPT*/
+</script></body></html>
