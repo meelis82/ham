@@ -1,0 +1,136 @@
+# Allikas: amatöörraadioside määruse lisa 3. Võimsus vattides, puuduv klass = ei ole lubatud.
+- ala: 2200 m
+  sagedus: 135,7–137,8 kHz
+  B: 100
+  A: 100
+  liigid: [telegraaf, digi]
+  markus: kiirgusvõimsus kuni 1 W e.r.p.; sekundaarne
+- ala: 630 m
+  sagedus: 472–479 kHz
+  B: 100
+  A: 100
+  liigid: [telegraaf, digi]
+  markus: kiirgusvõimsus kuni 1 W e.r.p.; sekundaarne
+- ala: 160 m
+  sagedus: 1810–1850 kHz
+  B: 100
+  A: 1000
+  liigid: [telegraaf, kõne, digi]
+- ala: 160 m
+  sagedus: 1850–1955 kHz
+  B: 100
+  A: 1000
+  liigid: [telegraaf, kõne]
+  markus: kiirgusvõimsus kuni 10 W e.r.p.; sekundaarne
+- ala: 80 m
+  sagedus: 3500–3800 kHz
+  D: 10
+  B: 100
+  A: 1000
+  liigid: [telegraaf, kõne, digi]
+- ala: 60 m
+  sagedus: 5351,5–5366,5 kHz
+  B: 100
+  A: 100
+  liigid: [telegraaf, kõne, digi]
+  markus: kiirgusvõimsus kuni 15 W e.i.r.p.; sekundaarne
+- ala: 40 m
+  sagedus: 7000–7200 kHz
+  B: 100
+  A: 1000
+  liigid: [telegraaf, kõne, digi]
+- ala: 30 m
+  sagedus: 10 100–10 150 kHz
+  B: 100
+  A: 1000
+  liigid: [telegraaf, digi]
+  markus: sekundaarne
+- ala: 20 m
+  sagedus: 14 000–14 350 kHz
+  B: 100
+  A: 1000
+  liigid: [telegraaf, kõne, digi]
+- ala: 17 m
+  sagedus: 18 068–18 168 kHz
+  B: 100
+  A: 1000
+  liigid: [telegraaf, kõne, digi]
+- ala: 15 m
+  sagedus: 21 000–21 450 kHz
+  B: 100
+  A: 1000
+  liigid: [telegraaf, kõne, digi]
+- ala: 12 m
+  sagedus: 24 890–24 990 kHz
+  B: 100
+  A: 1000
+  liigid: [telegraaf, kõne, digi]
+- ala: 10 m
+  sagedus: 28 000–29 700 kHz
+  D: 10
+  B: 100
+  A: 1000
+  liigid: [telegraaf, kõne, digi]
+- ala: 6 m
+  sagedus: 50,0–52,0 MHz
+  D: 10
+  B: 100
+  A: 1000
+  liigid: [telegraaf, kõne, digi]
+  markus: D-klass ainult 50,20–52,00 MHz; sekundaarne
+- ala: 4 m
+  sagedus: 70,000–70,300 MHz
+  D: 10
+  B: 100
+  A: 1000
+  liigid: [telegraaf, kõne, digi]
+  markus: Ida-Virumaal kuni 100 W; sekundaarne
+- ala: 2 m
+  sagedus: 144–146 MHz
+  D: 10
+  B: 100
+  A: 1000
+  liigid: [telegraaf, kõne, digi]
+- ala: 70 cm
+  sagedus: 431,050–431,0875; 431,1125–431,2875; 431,3625–431,400 MHz
+  D: 10
+  B: 100
+  A: 1000
+  liigid: [telegraaf, kõne, digi]
+- ala: 70 cm
+  sagedus: 432–438 MHz
+  D: 10
+  B: 100
+  A: 1000
+  liigid: [telegraaf, kõne, digi, TV]
+- ala: 23 cm
+  sagedus: 1240–1300 MHz
+  D: 10
+  B: 100
+  A: 100
+  liigid: [telegraaf, kõne, digi, TV]
+  markus: lisapiirangud sageduse ja kasutusviisi järgi; sekundaarne
+- ala: 13 cm
+  sagedus: 2,30–2,45 GHz
+  B: 100
+  A: 100
+  liigid: [telegraaf, kõne, digi]
+  markus: sekundaarne
+- ala: 9 cm
+  sagedus: 3,400–3,401 GHz
+  B: 100
+  A: 100
+  liigid: [telegraaf, kõne, digi]
+  markus: sekundaarne
+- ala: 6 cm
+  sagedus: 5,65–5,85 GHz
+  B: 100
+  A: 100
+  liigid: [telegraaf, kõne, digi, TV]
+  markus: sekundaarne
+- ala: 3 cm
+  sagedus: 10,00–10,50 GHz
+  B: 100
+  A: 100
+  liigid: [telegraaf, kõne, digi, TV]
+  markus: sekundaarne

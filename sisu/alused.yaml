@@ -1,0 +1,176 @@
+- pealkiri: Mis on raadioamatörism
+  teemad: [12]
+  tekst:
+    - Raadioamatöör õpib, ehitab, katsetab ja peab sidet oma huvist. Üks räägib naaberlinnaga käsijaamast,
+      teine püüab lühilainel Jaapanit, kolmas saadab signaale satelliidi kaudu või ehitab antenne.
+    - 'Eetrit jagavad kõik, seepärast kehtivad reeglid: eksam, luba, kutsung ja kindlad lainealad. Hea
+      operaator kuulab rohkem kui räägib, ei sega teisi ja aitab algajaid.'
+
+- pealkiri: Pinge, vool, takistus ja võimsus
+  teemad: [1, 3]
+  tekst:
+    - Pinge paneb laengu liikuma, vool on see liikumine ja takistus piirab seda. Vool liigub ainult suletud
+      ringis. Kui ring katkeb, lõpeb vool kogu ahelas.
+    - Jadamisi ühendatud takistused liidetakse. Kaks võrdset takistit rööbiti annavad kokku poole väiksema
+      takistuse.
+  joonis: vooluahel
+  valem: 'Oomi seadus: U = I × R. Võimsus: P = U × I.'
+  naide: '12 V aku ja 6 Ω: vool on 12 / 6 = 2 A ja võimsus 12 × 2 = 24 W. LED-i takisti: 12 V toide, LED
+    vajab 2 V ja 10 mA, seega (12 − 2) / 0,01 = 1000 Ω.'
+
+- pealkiri: Vahelduvvool ja lained
+  teemad: [1, 7]
+  tekst:
+    - Vahelduvvool muudab pidevalt suunda. Üks edasi-tagasi liikumine on täisvõnge. Seinapistikus toimub
+      neid 50 sekundis, 2 m jaamas umbes 145 miljonit.
+    - 'Võrgupinge 230 V on efektiivväärtus: nii tugev on selle mõju. Laine tipp ulatub umbes 325 voldini.'
+  joonis: siinus
+  valem: Lainepikkus (m) = 300 / sagedus (MHz)
+  naide: '7 MHz: 300 / 7 = 43 m. 100 MHz (FM-raadio): 300 / 100 = 3 m.'
+
+- pealkiri: Komponendid ja skeemi lugemine
+  teemad: [2]
+  tekst:
+    - Skeem on ahela kaart. Jooned on juhtmed ja märgid on komponendid. Joone pikkus ega suund ei tähenda
+      midagi, tähtis on ainult, mis on millega ühendatud.
+    - Kondensaator laseb kõrgemat sagedust paremini läbi, pool vastupidi. Koos moodustavad nad võnkeringi,
+      mis eelistab ühte sagedust. Nii valib raadio välja õige jaama.
+  joonis: tingmargid
+  valem: 'Võnkeringi sagedus: f = 1 / (2π√(LC))'
+  naide: Pool 1 µH ja kondensaator 100 pF annavad umbes 15,9 MHz. Seda valemit D-klassi eksamil ei küsita.
+
+- pealkiri: Pooljuhid
+  teemad: [2]
+  tekst:
+    - Diood laseb voolu ühes suunas, nagu tagasilöögiklapp torus. Ränidioodil kulub selleks umbes 0,6–0,7
+      V. LED on diood, mis annab valgust.
+    - 'Transistor on elektriga juhitav kraan: väike signaal juhib suurt voolu. Nii saab võimendada ja
+      lülitada. Kiip ehk mikroskeem sisaldab väga palju transistore.'
+    - Enne pooljuhte tegid sama tööd elektronlambid. Neid leiab veel suurtest võimenditest, kus pinge
+      on eluohtlik.
+  eksamil: 'küsitakse ainult, mis on pooljuht (M2D-4). Dioodi ja transistori tööd D-klassis ei küsita.'
+
+- pealkiri: Toiteallikad ja akud
+  teemad: [3, 10]
+  tekst:
+    - Võrgutoiteplokk teeb 230 V vahelduvpingest ohutu alalispinge. Impulsstoiteplokk on kerge ja odav,
+      kuid kehv eksemplar tekitab vastuvõtjasse häireid.
+    - Akul loevad pinge ja mahtuvus. Plii-akut ära tühjenda üle poole. Liitiumaku vajab oma laadijat ja
+      kaitset. Pane kaitse alati aku juurde.
+  joonis: toiteplokk
+  valem: Tööaeg (h) = mahtuvus (Ah) / keskmine vool (A)
+  naide: 'Jaam võtab kuulates 0,5 A ja saates 5 A. Kui saadad viiendiku ajast, on keskmine 1,4 A. 7 Ah
+    akust kasutad poole: 3,5 / 1,4 = 2,5 tundi.'
+
+- pealkiri: Saatja
+  teemad: [5]
+  tekst:
+    - Saatja loob täpse sagedusega laine, paneb sellele hääle peale ja võimendab. Lõpus eemaldab filter
+      soovimatud lisalained.
+    - 'Need lisalained on harmoonilised: põhisageduse kordsed. 145 MHz saatja kolmas harmooniline on 435
+      MHz, mis langeb 70 cm alale. Hea filter hoiab need nõrgana.'
+  joonis: saatja
+  valem: 'Detsibell: 3 dB on kaks korda, 6 dB neli korda, 10 dB kümme korda rohkem võimsust.'
+  naide: 10 W pealt 40 W peale on 6 dB ehk ainult üks S-aste.
+  eksamil: 'harmoonilisi ja detsibelle D-klassis ei küsita.'
+
+- pealkiri: Vastuvõtja
+  teemad: [4]
+  tekst:
+    - Antennis on korraga tuhandeid signaale. Vastuvõtja viib soovitud signaali kindlale vahesagedusele,
+      kus hea filter jätab alles ainult ühe jaama. Seejärel eraldatakse heli.
+    - SDR ehk tarkvararaadio teeb filtri ja demodulaatori töö arvutis. Seepärast näeb SDR-i ekraanil tervet
+      laineala korraga.
+    - Segusti (B-klassi küsimustes „seguaste“) segab antenni signaali jaama enda ostsillaatori signaaliga.
+      Nii tekib vahesagedus, mida on lihtne filtreerida. Demodulaator võtab sellest hääle välja.
+  joonis: vastuvotja
+  valem: Vahesagedus = signaal − ostsillaator
+  naide: 145,5 MHz − 134,8 MHz = 10,7 MHz.
+  eksamil: 'segustit, ostsillaatorit ja vahesagedust D-klassis ei küsita. B-klassi küsimustes on need olemas, seal on segusti nimi „seguaste“.'
+
+- pealkiri: Auto-, käsi- ja kriisijaam
+  teemad: [9, 10]
+  tekst:
+    - Käsijaam on mugav, kuid nõrk ja väikese antenniga. Kõrgem koht või parem antenn aitab rohkem kui
+      lisavõimsus.
+    - Autojaam ühenda jämeda juhtmega otse aku külge, kaitse aku juures. Sõidu ajal hoia tähelepanu liiklusel.
+    - Kriisiks hoia valmis laetud aku, varuantenn, paberil sagedused ja kutsungid ning lepi kokku kindlad
+      sideajad. Jaam, mida pole proovitud, ei ole varujaam.
+  valem: Pingelang juhtmes = vool × juhtme takistus
+  naide: 3 m kaugusel ja 8 A juures kaob 1,5 mm² juhtmes umbes 0,6 V, 4 mm² juhtmes 0,2 V.
+
+- pealkiri: Kuidas hääl laine peale pannakse
+  teemad: [5, 11]
+  tekst:
+    - Modulatsioon tähendab, et raadiolainet muudetakse hääle järgi. CW-s lülitatakse lainet lihtsalt
+      sisse ja välja.
+    - 'SSB on AM-i säästlik variant: saadetakse ainult üks külgriba. Alla 10 MHz kasutatakse tavaliselt
+      LSB-d ja üle selle USB-d. Vale valiku korral on kõne arusaamatu.'
+    - FM annab puhta heli, kuid vajab laiemat riba. Repiiter võtab FM-signaali kõrges kohas vastu ja saadab
+      selle kohe teisel sagedusel edasi.
+  joonis: modulatsioon
+  valem: 'Riba laius umbes: FT8 50 Hz, CW 150 Hz, SSB 2,7 kHz, FM 12 kHz.'
+  naide: Ühe FM-jaama ruumi mahub umbes neli SSB-jaama.
+  eksamil: 'modulatsiooni ja SSB-d D-klassis ei küsita, aga eetris läheb neid kohe vaja.'
+
+- pealkiri: Häired ja mõõtmine
+  teemad: [8, 9]
+  tekst:
+    - 'Häire liigub saatjast teise seadmesse kas õhu või juhtmete kaudu. Alusta oma jaamast: korralikud
+      ühendused, hea antenn, võimalikult väike võimsus. Seejärel proovi häiritud seadme juhtmetel ferriitrõngast.'
+    - 'Neli kasulikku mõõteriista algajale: tester, SWR-meeter, antennianalüsaator ja koormus, mis asendab
+      katsetamisel antenni.'
+
+- pealkiri: Ehitamine ja jootmine
+  teemad: [2, 10]
+  tekst:
+    - Kuumuta korraga mõlemat detaili ja lisa tina ühenduskohale, mitte kolvile. Paari sekundiga peab
+      tina ilusti laiali valguma. Hea joodis on sile ja kaetud servadega, tuhm tomp on külmjoodis ja võib
+      katkeda.
+    - Kolb on umbes 350 °C. Tuuluta ruumi, kaitse silmi ja pese pärast plii-tina kasutamist käed. Hea
+      esimene töö on antennikaabli pistik või traatdipool.
+
+- pealkiri: Kuidas laine levib
+  teemad: [7]
+  tekst:
+    - Pinnalaine järgib maapinda, otselaine liigub nägemisulatuses ja ruumilaine peegeldub ionosfäärist.
+    - Pinnalaine lõpu ja esimese põrke vahele jääb vaikuse tsoon. Nii võid kuulda Itaaliat, aga mitte
+      Tartut. 80 m alal saab madala antenniga saata laine peaaegu otse üles. See tuleb alla lähedal ja
+      katab kogu Eesti.
+    - Suurimat sagedust, mis parajasti tagasi peegeldub, nimetatakse MUF-iks. Sellest kõrgem sagedus läheb
+      kosmosesse.
+  joonis: levi
+
+- pealkiri: Antennikaabel ja SWR
+  teemad: [6]
+  tekst:
+    - Koaksiaalkaabel viib signaali jaama ja antenni vahel. Amatööridel on see tavaliselt 50 Ω. Kui antenn
+      ei ole samuti umbes 50 Ω, peegeldub osa võimsusest tagasi.
+    - 'Kaod kasvavad kaabli pikkuse ja sagedusega. Hoia kaabel lühike ja võta 2 m ning 70 cm jaoks jämedam.
+      Väliühendused tee veekindlaks: vesi rikub kaabli seestpoolt.'
+  valem: 'Tagasi peegeldub: SWR 1,5 korral 4%, 2 korral 11%, 3 korral 25%.'
+  naide: '20 m peenikest RG-58 kaablit 2 m alal: 10 vatist jõuab antennini umbes 4 W. Jämedama RG-213-ga
+    umbes 7 W.'
+  eksamil: 'SWR-i D-klassis ei küsita. Päris antenniga on see esimene asi, mida mõõdad.'
+
+- pealkiri: Antennid
+  teemad: [6]
+  tekst:
+    - Dipool on kaks võrdset traati ja kaabel keskel. See on odav ja hea esimene lühilaineantenn. Vertikaal
+      kiirgab igasse suunda, kuid vajab vastukaalu, näiteks auto katust või traate.
+    - 'Yagi on suundantenn: üks aktiivne element ja abielemendid ees ning taga. See võtab võimsuse mujalt
+      ja suunab ette. Antenn võimsust juurde ei tee, ainult jagab seda ümber.'
+    - Kõrgus ja vaba ümbrus on tähtsamad kui antenni hind.
+  joonis: dipool
+  valem: Dipooli pikkus (m) = 143 / sagedus (MHz)
+  naide: '145 MHz: 143 / 145 = 0,99 m. 28,5 MHz: 143 / 28,5 = 5,0 m.'
+
+- pealkiri: Jaama töö ja logi
+  teemad: [11, 12]
+  tekst:
+    - Pane jaam kohta, kus on hea istuda, õhk liigub ja kogu toite saab ühest lülitist välja.
+    - 'Hea tava on pidada logi: kuupäev, kellaaeg, sagedus, saateliik, kutsung, antud ja saadud raport.
+      Kellaaeg kirjutatakse UTC järgi. Eesti aeg on talvel UTC + 2 ja suvel UTC + 3 tundi.'
+    - Sidet kinnitab QSL-kaart paberil või elektrooniliselt. Logist näed ka ise, millal ja kuhu levi oli.
+  valem: UTC = Eesti aeg − 2 h (talvel) või − 3 h (suvel)
+  naide: Kell 20.30 detsembris on logis 18.30 UTC.
