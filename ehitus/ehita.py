@@ -189,7 +189,7 @@ def ehita_leht(lehti, artifact=False):
         "/*QTH*/": "<h2>QTH ja lokaator</h2>" + leht("qth", True), "/*SRC*/": koostajad(True),
         "/*TOP*/": jsread([[t["pealkiri"], t["kokkuvote"], t["pane_tahele"]] for t in TEEMAD]), "/*MORE*/": jsread(MORE), "/*QS*/": jsread(Q),
         "/*PLAN*/": js([[x["samm"], x["teemad"]] for x in OPPEPLAAN]), "/*DICT*/": js(SONASTIK),
-        "/*PARANDA*/": js(parandus), "/*MEIL*/": js(SEADED["kontakt"]), "/*LK*/": str(lehti), "/*LYHIAADRESS*/": LYHIAADRESS,
+        "/*PARANDA*/": js(parandus), "/*MEIL*/": js(SEADED["kontakt"]), "/*LK*/": str(lehti.get("D-klassi-opik.pdf", "?")), "/*LEHED*/": js(lehti), "/*LYHIAADRESS*/": LYHIAADRESS,
         "/*ETTEPANEK*/": ettepanek()[0], "/*KIRJUTA*/": ettepanek()[1],
         "/*KOOSTAJA*/": SEADED["koostaja"].replace(" (", ", ").rstrip(")"),
         "/*PDFKAUST*/": AADRESS if artifact else "",
@@ -254,7 +254,7 @@ def tee_pdfid():
     import os
     from playwright.sync_api import sync_playwright
     harjutus = (SISU / "lehed/pmr-harjutus.html").read_text(encoding="utf-8").replace("{{fondid}}", fondid()).replace("{{aadress}}", LYHIAADRESS)
-    lehti = 0
+    lehti = {}
     with sync_playwright() as p:
         b = p.chromium.launch(executable_path=os.environ.get("CHROME") or None, args=["--no-sandbox"])
         for nimi, sisu, jalus in (("D-klassi-opik", tryki_html(), True), ("PMR-harjutus", harjutus, False)):
@@ -269,9 +269,8 @@ def tee_pdfid():
             f.unlink()
             n = max(int(x) for x in re.findall(rb"/Type\s*/Pages\b[^>]*?/Count\s+(\d+)|/Count\s+(\d+)[^>]*?/Type\s*/Pages\b", andmed) for x in x if x)
             print(f"{nimi}.pdf: {n} lk")
-            if jalus:
-                lehti = n
-            else:
+            lehti[f"{nimi}.pdf"] = n
+            if not jalus:
                 assert n == 1, "Harjutusleht peab mahtuma ühele lehele"
         b.close()
     return lehti
@@ -281,7 +280,7 @@ if __name__ == "__main__":
     shutil.rmtree(VALJA, ignore_errors=True)
     VALJA.mkdir()
     shutil.copytree(EHITUS / "fondid", VALJA / "fonts")
-    lehti = "?" if "--ilma-pdf" in sys.argv else tee_pdfid()
+    lehti = {} if "--ilma-pdf" in sys.argv else tee_pdfid()
     (VALJA / "index.html").write_text(ehita_leht(lehti), encoding="utf-8")
     if "--artifact" in sys.argv:
         (VALJA / "artifact.html").write_text(ehita_leht(lehti, artifact=True), encoding="utf-8")
