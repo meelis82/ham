@@ -38,7 +38,7 @@ def moot(v):
     return (f"{v:.1f} m" if v >= 3 else f"{v * 100:.1f} cm" if v < 1 else f"{v:.2f} m").replace(".", ",")
 
 
-ANTENNISAGEDUSED = [("80 m", 3.65), ("10 m", 28.5), ("6 m", 51.0), ("4 m", 70.2), ("2 m", 145.0), ("70 cm", 433.5), ("23 cm", 1297.0)]
+ANTENNISAGEDUSED = [("80 m", 3.67), ("10 m", 28.5), ("6 m", 51.51), ("4 m", 70.45), ("2 m", 145.5), ("70 cm", 433.5), ("23 cm", 1297.5)]
 
 
 def sagedustabel():
