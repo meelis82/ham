@@ -72,7 +72,7 @@
       MHz, mis langeb 70 cm alale. Hea filter hoiab need nõrgana.'
   joonis: saatja
   valem: 'Detsibell: 3 dB on kaks korda, 6 dB neli korda, 10 dB kümme korda rohkem võimsust.'
-  naide: 10 W pealt 40 W peale on 6 dB ehk ainult üks S-aste.
+  naide: 10 W pealt 40 W peale on 6 dB ehk ainult üks S-pall.
   eksamil: 'harmoonilisi ja detsibelle D-klassis ei küsita.'
 
 - pealkiri: Vastuvõtja
@@ -110,7 +110,7 @@
     - FM annab puhta heli, kuid vajab laiemat riba. Repiiter võtab FM-signaali kõrges kohas vastu ja saadab
       selle kohe teisel sagedusel edasi.
   joonis: modulatsioon
-  valem: 'Riba laius umbes: FT8 50 Hz, CW 150 Hz, SSB 2,7 kHz, FM 12 kHz.'
+  valem: 'Ribalaius umbes: FT8 50 Hz, CW 150 Hz, SSB 2,7 kHz, FM 12 kHz.'
   naide: Ühe FM-jaama ruumi mahub umbes neli SSB-jaama.
   eksamil: 'modulatsiooni ja SSB-d D-klassis ei küsita, aga eetris läheb neid kohe vaja.'
 
@@ -119,7 +119,7 @@
   tekst:
     - 'Häire liigub saatjast teise seadmesse kas õhu või juhtmete kaudu. Alusta oma jaamast: korralikud
       ühendused, hea antenn, võimalikult väike võimsus. Seejärel proovi häiritud seadme juhtmetel ferriitrõngast.'
-    - 'Neli kasulikku mõõteriista algajale: tester, SWR-meeter, antennianalüsaator ja koormus, mis asendab
+    - 'Neli kasulikku mõõteriista algajale: tester, SWR-meeter, antennianalüsaator ja antenni ekvivalent, mis asendab
       katsetamisel antenni.'
 
 - pealkiri: Ehitamine ja jootmine
@@ -135,7 +135,7 @@
   teemad: [7]
   tekst:
     - Pinnalaine järgib maapinda, otselaine liigub nägemisulatuses ja ruumilaine peegeldub ionosfäärist.
-    - Pinnalaine lõpu ja esimese põrke vahele jääb vaikuse tsoon. Nii võid kuulda Itaaliat, aga mitte
+    - Pinnalaine lõpu ja esimese põrke vahele jääb surnud tsoon. Nii võid kuulda Itaaliat, aga mitte
       Tartut. 80 m alal saab madala antenniga saata laine peaaegu otse üles. See tuleb alla lähedal ja
       katab kogu Eesti.
     - Suurimat sagedust, mis parajasti tagasi peegeldub, nimetatakse MUF-iks. Sellest kõrgem sagedus läheb

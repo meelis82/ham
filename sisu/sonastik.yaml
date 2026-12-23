@@ -4,7 +4,7 @@
 - DX: Kauge jaam, tavaliselt teises maailmajaos.
 - Eeter: Koht, kus raadiolained levivad. „Eetris olema“ tähendab saatma.
 - Fiider: Juhe jaama ja antenni vahel, tavaliselt antennikaabel.
-- FM: Kõneliik, mida kasutatakse lähisides ja D-klassi praktilisel eksamil.
+- FM: Kõneside viis, mida kasutatakse lähisides ja D-klassi praktilisel eksamil.
 - Ionosfäär: Õhkkonna kõrge kiht, mis suudab lühilaineid Maale tagasi peegeldada.
 - Isolaator: Materjal, mis voolu ei juhi, näiteks plastmass.
 - Kiirgama: Raadiolaineid välja saatma.
@@ -19,7 +19,7 @@
 - Operaator: Inimene, kes jaama kasutab.
 - Polaarsus: Kumb ots on pluss ja kumb miinus.
 - Raport: 'Hinnang teise signaalile, näiteks 59: hästi arusaadav ja tugev.'
-- Seisulaine, SWR: Näitab, kui palju võimsust antennist tagasi peegeldub.
+- Seisulainetegur, SWR: Näitab, kui palju võimsust antennist tagasi peegeldub.
 - Sulavkaitse: Osa, mis liiga suure voolu korral läbi põleb ja ahela katkestab.
 - Telefonitöö: Kõnega side raadios. Telefoniaparaadiga pole siin midagi pistmist.
 - Tester, multimeeter: Mõõdab pinget, voolu ja takistust.
@@ -33,3 +33,8 @@
 - Vahesagedus: Kindel sagedus, millele vastuvõtja signaali filtreerimiseks viib. D-eksamil ei küsita.
 - Ülelevi: Ilmast tingitud olukord, kus 2 m ja 70 cm lained ulatuvad tavalisest palju kaugemale. Nimetatakse ka tropoks.
 - MUF: Kõrgeim sagedus, mis parajasti ionosfäärilt soovitud kaugusele tagasi peegeldub.
+- Antenni ekvivalent: Takisti, mis asendab katsetamisel antenni ega kiirga peaaegu üldse. Inglise keeles dummy load.
+- Müralukustus: Vaigistab FM-jaama kahina, kui signaali ei ole. Inglise keeles squelch.
+- Surnud tsoon: Ala, kuhu pinnalaine enam ei ulatu ja ionosfäärist peegeldunud laine veel ei jõua.
+- Vastukaal: Traadid või metallpind, mis on varrasantenni teine pool.
+- Balun: 'Seade dipooli ja kaabli vahel, mis ei lase kaablil endal kiirata. Lihtsaim on ferriitrõngas, millest kaabel on mitu korda läbi keritud.'
