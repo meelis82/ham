@@ -4,6 +4,7 @@
   python ehitus/ehita.py             leht koos PDF-idega
   python ehitus/ehita.py --ilma-pdf  ainult leht (kiire, brauserit pole vaja)
 """
+from urllib.parse import quote
 import html
 import json
 import math
@@ -191,6 +192,7 @@ def ehita_leht(lehti, artifact=False):
         "/*PLAN*/": js([[x["samm"], x["teemad"]] for x in OPPEPLAAN]), "/*DICT*/": js(SONASTIK),
         "/*PARANDA*/": js(parandus), "/*MEIL*/": js(SEADED["kontakt"]), "/*LK*/": str(lehti.get("D-klassi-opik.pdf", "?")), "/*LEHED*/": js(lehti), "/*LYHIAADRESS*/": LYHIAADRESS,
         "/*ETTEPANEK*/": ettepanek()[0], "/*KIRJUTA*/": ettepanek()[1],
+        "/*IKOON*/": "data:image/svg+xml," + quote((EHITUS / "ikoon.svg").read_text(encoding="utf-8").strip()),
         "/*KOOSTAJA*/": SEADED["koostaja"].replace(" (", ", ").rstrip(")"),
         "/*PDFKAUST*/": AADRESS if artifact else "",
     }
