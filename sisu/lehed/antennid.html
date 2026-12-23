@@ -31,27 +31,28 @@
 </thead>
 <tbody>
 <tr><td>Dipool, kaabel keskel</td><td>50–75 Ω</td><td>sobib otse, lisa 1 : 1 balun</td></tr>
-<tr><td>Vertikaal, radiaalid otse küljele</td><td>36 Ω</td><td>sobib rahuldavalt</td></tr>
-<tr><td>Vertikaal, radiaalid 45° alla</td><td>50 Ω</td><td>sobib otse</td></tr>
-<tr><td>Täislaineraam</td><td>100–120 Ω</td><td>sobitus, näiteks 2 : 1 balun</td></tr>
+<tr><td>Vertikaal, vastukaalud otse küljele</td><td>36 Ω</td><td>sobib rahuldavalt</td></tr>
+<tr><td>Vertikaal, vastukaalud 45° alla</td><td>50 Ω</td><td>sobib otse</td></tr>
+<tr><td>Täislaine raamantenn</td><td>100–120 Ω</td><td>sobitus, näiteks 2 : 1 balun</td></tr>
 <tr><td>Poollaine, kaabel otsas</td><td>2500 Ω või rohkem</td><td>49 : 1 trafo</td></tr>
 </tbody></table>
+<div class="ex"><b>Mis on balun?</b><p>Väike seade antenni ja kaabli vahel. Nimi tuleb inglise sõnadest <i>balanced</i> ja <i>unbalanced</i>: sümmeetriline ja mittesümmeetriline. Dipoolil on kaks ühesugust poolt, kaablil aga kesksoon sees ja varjestus selle ümber. Kui need otse kokku ühendada, voolab osa voolust mööda kaabli välispinda tagasi ja kaabel hakkab ise kiirgama. Balun takistab seda.</p><p>Lihtsaima teed ise: keri antennikaabel 8–12 korda läbi suure ferriitrõnga, kohe antenni juures.</p></div>
 <p>Traadis liigub laine veidi aeglasemalt kui õhus ja otsad mõjuvad traadile lisapikkusena. Seepärast on dipool umbes 5% lühem kui pool lainepikkust: 150 asemel 143 / sagedus.</p>
 <h2 id="ant-tyybid">Põhitüübid</h2>
 {{joonis:antennituubid}}<dl class="pairs">
 <div><dt>Dipool</dt>
 <dd>Kaks võrdset haru, kaabel keskel. Kiirgab kõige rohkem traadiga risti.</dd>
 </div>
-<div><dt>Ümberpööratud V</dt>
+<div><dt>Ümberpööratud V (<i>inverted V</i>)</dt>
 <dd>Dipool ühe mastiga. Hoia harude vaheline nurk üle 90 kraadi ja otsad käeulatusest kõrgemal. Tee harud paar protsenti lühemaks.</dd>
 </div>
 <div><dt>Vertikaal</dt>
-<dd>Kiirgab igasse suunda ja madala nurga all. Vajab vastukaalu: radiaale, autokatust või plekk-katust.</dd>
+<dd>Kiirgab igasse suunda ja madala nurga all. Vajab vastukaalu: traate, autokatust või plekk-katust. Traatidega varianti müüakse sageli nime all GP (inglise keeles <i>ground plane</i>).</dd>
 </div>
 <div><dt>Yagi</dt>
 <dd>Aktiivne element, taga reflektor ja ees direktorid. Kolm elementi annab umbes 5–6 dB dipooliga võrreldes ehk ligi neljakordse võimsuse ühes suunas.</dd>
 </div>
-<div><dt>Täislaineraam</dt>
+<div><dt>Raamantenn</dt>
 <dd>Traat ringiratast, pikkus umbes 306 / sagedus (MHz) meetrit. Vaikne vastuvõtt, vajab mitut kinnituspunkti.</dd>
 </div>
 <div><dt>Otsast toidetud traat</dt>
@@ -101,20 +102,20 @@
 <h2 id="ant-moodud">Mõõdud D-klassi lainealadele</h2>
 {{tabel:antenni-moodud}}<p>Need on alguspikkused. Jäta traat paar protsenti pikemaks ja lühenda mõõtes. Isoleeritud traat tuleb veidi lühem kui paljas.</p>
 <h2 id="ant-ehita1">Ehita ise: 2 m vertikaal</h2>
-<ol class="steps">
+{{joonis:ehita-gp}}<ol class="steps">
 <li>Võta kruviaukudega SO-239 pesa ja umbes 3 m jäika vasktraati (2 mm).</li>
 <li>Lõika üks 50 cm traat ja joota see pesa keskkontakti külge püsti. See on kiirgur.</li>
-<li>Lõika neli 52 cm traati ja kinnita need pesa nurkadesse. Need on radiaalid.</li>
-<li>Painuta radiaalid umbes 45 kraadi alla. Nii tuleb takistus 50 Ω lähedale.</li>
+<li>Lõika neli 52 cm traati ja kinnita need pesa nurkadesse. Need on vastukaalud, inglise keeles <i>radials</i>.</li>
+<li>Painuta vastukaalud umbes 45 kraadi alla. Nii tuleb takistus 50 Ω lähedale.</li>
 <li>Mõõda SWR 145 MHz juures ja lühenda kiirgurit 2–3 mm kaupa.</li>
 <li>Kata ühendused välistingimustes veekindlalt ja pane traatide otstesse kork, et keegi silma ei vigastaks.</li>
 </ol>
 <h2 id="ant-ehita2">Ehita ise: 80 m traatdipool</h2>
-<p>Vaja on 41 m vastupidavat isoleeritud vasktraati (1,5 mm²), keskplaati, kahte isolaatorit, 1 : 1 balunit, nööri ja 50 Ω kaablit.</p>
-<ol class="steps">
+<p>Vaja on 41 m vastupidavat isoleeritud vasktraati (1,5 mm²), keskplaati, kahte isolaatorit, 1 : 1 balunit (ferriitrõngas, millest kaabel on mitu korda läbi keritud), nööri ja 50 Ω kaablit.</p>
+{{joonis:ehita-dipool}}<ol class="steps">
 <li>Lõika kaks 20,3 m haru. Lõplik mõõt on umbes 19,6 m, ülejääk on häälestamiseks.</li>
 <li>Kinnita mõlemad harud keskplaadile nii, et tõmme jääb plaadi, mitte jooteühenduse kanda.</li>
-<li>Ühenda harud baluniga ja balun kaabliga. Kata ühendused iseliituva teibiga.</li>
+<li>Ühenda harud baluniga ja balun kaabliga. Kata ühendused isevulkaniseeruva teibiga.</li>
 <li>Pane otstesse isolaatorid: plastist lõikelaud või veetoru jupp sobib hästi. Keera traadi ots läbi augu tagasi ja ümber iseenda.</li>
 <li>Tõmba antenn üles. Kui on ainult üks kõrge puu või mast, tee ümberpööratud V: keskkoht kõrgel, otsad vähemalt 3 m kõrgusel.</li>
 <li>Mõõda SWR, lase alla, lühenda mõlemat haru ühepalju ja mõõda uuesti. Lõikamise asemel võid otsa esialgu tagasi keerata.</li>
@@ -122,14 +123,14 @@
 <p>Samamoodi saad 10 m dipooli: kaks haru umbes 2,5 m, lõika 2,6 m. See mahub ka väikesesse aeda.</p>
 <p>80 m dipool on hästi häälestatud ainult osal lainealast. Vali keskkohaks see osa, mida päriselt kasutad.</p>
 <h2 id="ant-ehita3">Ehita ise: mõõdulindist Yagi</h2>
-<p>See on 2 m ala kolme elemendiga suundantenn, mille elemendid on terasest mõõdulindist. Metsas painduvad need okste vahelt läbi. Algse kujunduse autor on WB2HOL ja see tehti raadiopeilimiseks.</p>
-<table class="fr">
+<p>See on 2 m ala kolme elemendiga suundantenn, mille elemendid on terasest mõõdulindist. Metsas painduvad need okste vahelt läbi. Algse konstruktsiooni autor on WB2HOL ja see tehti raadiopeilimiseks.</p>
+{{joonis:ehita-yagi}}<table class="fr">
 <thead>
 <tr><th>Osa</th><th>Pikkus</th><th>Koht torul</th></tr>
 </thead>
 <tbody>
 <tr><td>Reflektor</td><td>105,1 cm</td><td>0 cm</td></tr>
-<tr><td>Aktiivne element</td><td>2 × 45,1 cm, vahe 2,5 cm</td><td>20,3 cm</td></tr>
+<tr><td>Aktiivne element (vibraator)</td><td>2 × 45,1 cm, vahe 2,5 cm</td><td>20,3 cm</td></tr>
 <tr><td>Direktor</td><td>89,2 cm</td><td>52,1 cm</td></tr>
 </tbody></table>
 <ol class="steps">
@@ -137,12 +138,12 @@
 <li>Võta umbes 60 cm plasttoru. Kinnita elemendid voolikuklambritega märgitud kohtadesse, kõik samas tasapinnas.</li>
 <li>Lihvi aktiivse elemendi keskmised otsad värvist puhtaks ja tinuta need.</li>
 <li>Painuta 12,5 cm traadist umbes 2 cm laiune U ja joota see kahe poole vahele. See sobitab antenni 50 Ω kaabliga.</li>
-<li>Joota kaabli südamik ühele ja punutis teisele poolele. Pane kaablile kohe antenni juurde ferriit.</li>
+<li>Joota kaabli kesksoon ühele ja varjestus (punutud sukk) teisele poolele. Pane kaablile kohe antenni juurde ferriit.</li>
 <li>Mõõda SWR. Muuda poolte vahet või U kuju, kuni see on väike.</li>
 </ol>
 <p>Meie mudelis andis see 145 MHz juures 7,8 dBi (5,7 dBd) ja oli taha umbes 20 dB nõrgem kui ette. Repiiteri jaoks hoia elemendid püsti, SSB jaoks pikali. Plekk on õhuke ja roostetab, püsivalt katusele see ei sobi.</p>
 <h2 id="ant-ruum">Kui ruumi on vähe</h2>
-<p>Lühike antenn töötab, aga maksab selle eest tõhususe või ribalaiusega. Ükski trikk seda kaotust täielikult ei kõrvalda.</p>
+<p>Lühike antenn töötab, aga selle kasutegur on väiksem või ribalaius kitsam. Ükski trikk seda kaotust täielikult ei kõrvalda.</p>
 <dl class="pairs">
 <div><dt>Rõdu, 2 m ja 70 cm</dt>
 <dd>Vertikaal torul rõdupiirdest väljas. Mida kaugemal seinast ja metallist, seda parem.</dd>
@@ -156,7 +157,7 @@
 <div><dt>Lühendatud varras pooliga</dt>
 <dd>Autoantenn 80 m alal on lainest väga palju lühem. Suur osa võimsusest läheb pooli ja maa soojendamiseks, kuulamiseks ja lähisideks siiski sobib.</dd>
 </div>
-<div><dt>Magnetraam</dt>
+<div><dt>Magnetiline raamantenn (<i>magnetic loop</i>)</dt>
 <dd>Umbes meetrine rõngas kondensaatoriga. Väike ja vaikne, kuid väga kitsa ribaga. Kondensaatoril on ka 10 W juures ohtlik pinge.</dd>
 </div>
 <div><dt>Käsijaama kummiantenn</dt>
@@ -179,13 +180,13 @@
 </thead>
 <tbody>
 <tr><td>SWR on kõikjal väga suur</td><td>katkestus või lühis pistikus, vale antenn sellele alale</td></tr>
-<tr><td>SWR on kõikjal ilus ja lai, aga kedagi ei kuule</td><td>kaabel on kadudega või vett täis</td></tr>
+<tr><td>SWR on kõikjal madal, aga kedagi ei kuule</td><td>kaabel on kadudega või vett täis</td></tr>
 <tr><td>SWR muutub, kui kaablit liigutad või puudutad</td><td>kaabel kiirgab ise: puudub balun või vastukaal</td></tr>
 <tr><td>SWR muutub vihmaga</td><td>vesi ühenduses või märg traat puulehtede vastas</td></tr>
-<tr><td>Madalaim SWR on õiges kohas, aga 1,8</td><td>takistus ei ole 50 Ω: muuda kõrgust, harude nurka või radiaalide kallet</td></tr>
+<tr><td>Madalaim SWR on õiges kohas, aga 1,8</td><td>takistus ei ole 50 Ω: muuda kõrgust, harude nurka või vastukaalude kallet</td></tr>
 </tbody></table>
 <p>SWR alla 2 on enamasti täiesti kasutatav. Ära kuluta päeva, et saada 1,3-st 1,1: vahet sa ei kuule.</p>
-<p>Häälesti ehk tuuner teeb saatja rahulolevaks, aga antenni ja kaabli kadusid see ei vähenda. Ka väga hea SWR ei tõesta, et antenn kiirgab hästi: koormustakisti SWR on samuti 1 : 1.</p>
+<p>Antennituuner sobitab antenni ja kaabli saatjaga, aga nende kadusid see ei vähenda. Ka väga hea SWR ei tõesta, et antenn kiirgab hästi: antenni ekvivalendi (<i>dummy load</i>) SWR on samuti 1 : 1, aga see ei kiirga peaaegu üldse.</p>
 <h2 id="ant-kaabel">Kaabel, balun ja drossel</h2>
 <table class="fr">
 <thead>
@@ -200,13 +201,13 @@
 <p>Dipool on sümmeetriline, koaksiaalkaabel ei ole. Ilma balunita võib ka kaabel kiirgama hakata ja tuua häireid koju. Lihtne lahendus on 1 : 1 balun või ferriidid kaablil kohe antenni juures.</p>
 <dl class="pairs">
 <div><dt>Balun 1 : 1</dt>
-<dd>Hoiab voolu kaabli välispinnalt eemal. Takistust ei muuda.</dd>
+<dd>Hoiab voolu kaabli välispinnalt eemal. Takistust ei muuda. Suhe 1 : 1 tähendabki, et takistus jääb samaks, 2 : 1 balun muudab selle kaks korda väiksemaks.</dd>
 </div>
-<div><dt>Trafo 49 : 1</dt>
+<div><dt>Sobitustrafo 49 : 1</dt>
 <dd>Muudab poollainetraadi otsa suure takistuse umbes 50 oomiks. Levinud variant on 3 keerdu ja 21 keerdu ferriitrõngal FT240-43. Selle järel pane kaablile veel drossel.</dd>
 </div>
 <div><dt>Drossel</dt>
-<dd>Kaabel 8–12 korda läbi suure ferriitrõnga. 2 m alal piisab mõnest ferriittorust kaablil.</dd>
+<dd>Kaabel 8–12 korda läbi suure ferriitrõnga. Dipooli juures teeb see sama töö mis 1 : 1 balun. 2 m alal piisab mõnest ferriittorust kaablil.</dd>
 </div>
 </dl>
 <p>Pistikutest on lühilainel ja 2 m alal levinud PL-259. 70 cm alal ja kõrgemal eelista N-tüüpi, välja sobib see ka paremini. Käsijaamadel on enamasti SMA, mille peenikesi keermeid ei tohi jõuga keerata. Jäta kaabel enne majja sisenemist allapoole aasaks, et vihmavesi tilguks maha.</p>
