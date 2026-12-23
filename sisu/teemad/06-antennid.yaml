@@ -24,7 +24,7 @@ lisa:
 tabel:
   veerud: [Laineala, Dipool umbes, Veerandlaine umbes]
   read:
-    - ['80 m (3,65 MHz)', 39 m, 19 m]
+    - ['80 m (3,67 MHz)', 39 m, '19,5 m']
     - ['10 m (28,5 MHz)', '5,0 m', '2,5 m']
-    - [2 m (145 MHz), '0,99 m', '0,49 m']
-    - [70 cm (433 MHz), '0,33 m', '0,16 m']
+    - ['2 m (145,5 MHz)', '0,98 m', '0,49 m']
+    - ['70 cm (433,5 MHz)', '0,33 m', '0,16 m']

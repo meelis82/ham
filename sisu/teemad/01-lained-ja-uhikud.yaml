@@ -3,18 +3,22 @@ kokkuvote:
   - Raadiolaine on elektromagnetlaine nagu valgus. Mõlemad liiguvad umbes 300 000 km/s. Heli on hoopis
     õhu võnkumine ja ligi miljon korda aeglasem.
   - Lainepikkus on kaugus laineharjast laineharjani (m). Sagedus on lainete arv sekundis (Hz).
-  - Lainepikkus (m) = 300 / sagedus (MHz). Näiteks 145 MHz annab umbes 2 m.
+  - Lainepikkus (m) = 300 / sagedus (MHz). Näiteks 145,5 MHz annab umbes 2 m.
   - Vatt on võimsus, volt pinge, amper vool, oom takistus, herts sagedus.
 pane_tahele: 'mHz ja MHz: väike m on tuhandik, suur M on miljon.'
 lisa:
   - pealkiri: Kuidas lainepikkust peast arvutada
     tekst: 'Jaga 300 sagedusega megahertsides ja saad pikkuse meetrites. Lainealade nimed ongi selle tehte
-      ümardatud vastused: 145 MHz on „2 meetrit“, 433 MHz on „70 sentimeetrit“.'
+      ümardatud vastused: 145,5 MHz on „2 meetrit“, 433,5 MHz on „70 sentimeetrit“.'
+  - pealkiri: Sagedused, mis tasub kohe meelde jätta
+    tekst: 'Näidetes kasutame sagedusi, mida läheb ka päriselt vaja. 145,500 MHz on 2 m, 433,500 MHz 70 cm ja
+      29,600 MHz 10 m ala FM-i kutsesagedus: seal kutsud ja lepid siis kokku teise sageduse. 3670 kHz ehk
+      3,67 MHz on 80 m ala sagedus, kus räägivad Eesti amatöörid.'
   - pealkiri: Kust tuleb 300
-    tekst: 'See on valguse kiirus. Raadiolaine läbib sekundis umbes 300 miljonit meetrit. 145 MHz tähendab
-      145 miljonit võnget sekundis. Ühe sekundiga jõuab laine 300 miljoni meetri kaugusele ja selle maa
-      peale mahub 145 miljonit võnget. Ühe võnke pikkus on seega 300 miljonit / 145 miljonit. Miljonid
-      taanduvad välja ja jääb 300 / 145 = 2,07 m. Seepärast peab sagedus olema megahertsides. Täpne arv on
+    tekst: 'See on valguse kiirus. Raadiolaine läbib sekundis umbes 300 miljonit meetrit. 145,5 MHz tähendab
+      145,5 miljonit võnget sekundis. Ühe sekundiga jõuab laine 300 miljoni meetri kaugusele ja selle maa
+      peale mahub 145,5 miljonit võnget. Ühe võnke pikkus on seega 300 miljonit / 145,5 miljonit. Miljonid
+      taanduvad välja ja jääb 300 / 145,5 = 2,06 m. Seepärast peab sagedus olema megahertsides. Täpne arv on
       299,8, aga 300-ga on lihtsam arvutada.'
   - pealkiri: Kuidas ühikud omavahel seotud on
     tekst: 'Oomi seadus: pinge = vool × takistus. Võimsus = pinge × vool. Näide: kui 12 V transiiver võtab
@@ -25,7 +29,7 @@ lisa:
 tabel:
   veerud: [Sagedus, Arvutus, Lainepikkus]
   read:
-    - ['3,6 MHz', '300 / 3,6', 83 m (80 m ala)]
-    - ['28,5 MHz', '300 / 28,5', '10,5 m (10 m ala)']
-    - [145 MHz, 300 / 145, '2,07 m (2 m ala)']
-    - [433 MHz, 300 / 433, '0,69 m (70 cm ala)']
+    - ['3,67 MHz', '300 / 3,67', 82 m (80 m ala)]
+    - ['29,6 MHz', '300 / 29,6', '10,1 m (10 m ala)']
+    - ['145,5 MHz', '300 / 145,5', '2,06 m (2 m ala)']
+    - ['433,5 MHz', '300 / 433,5', '0,69 m (70 cm ala)']
