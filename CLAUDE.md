@@ -43,6 +43,7 @@ Enne iga commit'i peavad `kontroll.py` ja `ehita.py` veata läbi minema. GitHub 
 - Lugeja ei tea raadiost midagi. Lühikesed laused, iga uus mõiste selgita esimesel kasutamisel.
 - Sideharjutus kriisiraadios on „õppus“, mitte „harjutus“.
 - Ära tõlgi termineid inglise keelest otse. Võta sõna ERAÜ A-, B- või D-klassi küsimustikust või Amburi lehelt. Kokku lepitud: vastukaal (mitte radiaal ega maandustasand), surnud tsoon, seisulainetegur, antenni ekvivalent, müralukustus, S-pall, raamantenn, ribalaius, kasutegur, kesksoon ja varjestus.
+- Näidetes ja arvutustes kasuta sagedusi, mis tasub meelde jätta: 145,5 MHz, 433,5 MHz ja 29,6 MHz (FM-i kutsesagedused) ning 3,67 MHz (Eesti amatöörid 80 m alal). 10 m antennimõõdud on 28,5 MHz järgi, sest seal käib SSB.
 - Mis läheb eksamist kaugemale, selle juurde kirjuta, et eksamil seda ei küsita.
 - Ära mõtle välja numbreid, sagedusi ega reegleid. Kasuta allikat ja lisa see faili `sisu/allikad.yaml`. Kui sa ei leia allikat, ütle seda.
 - Õigusaktide ja võimsuste puhul kontrolli kehtivat teksti Riigi Teatajast.
