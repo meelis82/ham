@@ -16,4 +16,4 @@ lisa:
       selleks ette nähtud tester ja terved juhtmed. Kui sa pole kindel, jäta see elektrikule.
   - pealkiri: Raadioamatööri mõõteriistad
     tekst: SWR-meeter näitab, kas antenn sobib. Antennianalüsaator näitab, millisel sagedusel antenn kõige
-      paremini töötab. Koormus (dummy load) lubab saatjat proovida ilma eetrisse kiirgamata.
+      paremini töötab. Antenni ekvivalent (dummy load) lubab saatjat proovida ilma eetrisse kiirgamata.

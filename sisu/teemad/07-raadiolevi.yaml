@@ -36,7 +36,7 @@ lisa:
       udu, selge õhtu või varahommik. Kuuled võõraid repiitereid ja FM-raadiosse ilmuvad kaugjaamad. Ülelevi
       kestab tundidest mõne päevani. Eksamiküsimus M7D-10 räägib ainult ionosfäärist, vasta seal nii nagu
       küsimustikus.'
-  - pealkiri: Sporaadiline E
+  - pealkiri: Sporaadiline E-levi
     tekst: Mai lõpust augustini tekib umbes 100 km kõrgusele vahel väga tihe laik. See peegeldab 10 m, 6 m ja
       4 m, harva ka 2 m laineid. Korraga on kuulda üht piirkonda 800–2200 km kaugusel, näiteks Itaaliat, ja
       signaal on tugev ka väikese võimsusega. Levi võib kaduda minutitega, seega pea side lühike.
@@ -62,5 +62,5 @@ seletustabelid:
     read:
       - [Otsenähtavus, alati, 2 m ja 70 cm, kümned kilomeetrid]
       - [Ülelevi, 'kõrgrõhkkond, õhtu ja hommik', '2 m, 70 cm, 23 cm', sadu kilomeetreid]
-      - [Sporaadiline E, 'suvi, enamasti päeval', '10 m, 6 m, 4 m, harva 2 m', 800–2200 km]
+      - [Sporaadiline E-levi, 'suvi, enamasti päeval', '10 m, 6 m, 4 m, harva 2 m', 800–2200 km]
       - [Virmalised, magnettormi ajal, 6 m ja 2 m, kuni umbes 2000 km]

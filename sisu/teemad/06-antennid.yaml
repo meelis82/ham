@@ -9,7 +9,7 @@ lisa:
     tekst: Poollainedipooli kogupikkus on praktikas umbes 143 / sagedus (MHz) meetrit. Veerandlaine varras
       on umbes 71 / sagedus. Lõplik pikkus sõltub ümbrusest, seepärast jäetakse traat veidi pikemaks ja
       lühendatakse mõõtes.
-  - pealkiri: Seisulaine ehk SWR
+  - pealkiri: Seisulainetegur ehk SWR
     tekst: 'SWR näitab, kui hästi antenn kaabli ja saatjaga sobib. 1 : 1 on ideaalne, alla 2 : 1 on tavaliselt
       hea. Suure SWR-i korral vähendavad paljud jaamad ise võimsust.'
   - pealkiri: Kus on rohkem antennidest
