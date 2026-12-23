@@ -29,7 +29,7 @@ def modw():
     ph=lambda x:(x-150)*.55-22*(math.cos((x-150)/270*2*math.pi)-1)*.62
     o+=put(155,'FM: sagedus muutub',22,ph)
     return svg(700,185,o,'AM ja FM võrdlus')
-hop=svg(700,190,'<path class="sk" d="M0 34Q350 -6 700 34V58Q350 18 700 58Q350 18 0 58Z"/><path class="gr" d="M0 176Q350 146 700 176V190H0Z"/><path class="wv" d="M60 168L210 36L350 158L490 36L640 168"/><path class="wd" d="M60 168L150 160"/>'+tx(350,17,'ionosfäär','st')+tx(60,186,'saatja','gt')+tx(640,186,'kaugjaam','gt')+tx(228,132,'vaikuse tsoon')+tx(156,164,'pinnalaine','','start',12),'Laine põrkub ionosfääri ja maa vahel')
+hop=svg(700,190,'<path class="sk" d="M0 34Q350 -6 700 34V58Q350 18 700 58Q350 18 0 58Z"/><path class="gr" d="M0 176Q350 146 700 176V190H0Z"/><path class="wv" d="M60 168L210 36L350 158L490 36L640 168"/><path class="wd" d="M60 168L150 160"/>'+tx(350,17,'ionosfäär','st')+tx(60,186,'saatja','gt')+tx(640,186,'kaugjaam','gt')+tx(228,132,'surnud tsoon')+tx(156,164,'pinnalaine','','start',12),'Laine põrkub ionosfääri ja maa vahel')
 dip=svg(700,150,'<path class="wv" d="M150 40H344M356 40H550"/><path class="ln" d="M346 40V118M354 40V118M150 62H550M150 56v12M550 56v12"/><circle cx="150" cy="40" r="4" class="s"/><circle cx="550" cy="40" r="4" class="s"/>'+tx(350,25,'dipool')+tx(338,82,'umbes 143 / sagedus (MHz) meetrit','','end')+tx(366,115,'50 Ω kaabel jaama','','start'),'Dipoolantenn')
 
 def cell(x,t,b):return f'<g transform="translate({x} 0)">{b}{tx(110,142,t)}</g>'
@@ -37,9 +37,9 @@ gnd='<path class="th" d="M10 122H210"/>'
 antennituubid=svg(700,310,
  '<g>'+cell(5,'dipool','<path class="wv" d="M20 30H106M114 30H200"/><path class="ln" d="M110 32V122M20 30V122M200 30V122"/>'+gnd)
  +cell(240,'ümberpööratud V','<path class="ln" d="M110 22V122"/><path class="wv" d="M107 24L25 96M113 24L195 96"/>'+gnd)
- +cell(475,'maandustasandiga vertikaal','<path class="wv" d="M110 60V12"/><path class="ln" d="M110 64V122"/><path class="wd" d="M110 64L70 98M110 64L150 98M110 64L92 104M110 64L128 104"/>'+gnd)+'</g><g transform="translate(0 158)">'
+ +cell(475,'vastukaaludega vertikaal','<path class="wv" d="M110 60V12"/><path class="ln" d="M110 64V122"/><path class="wd" d="M110 64L70 98M110 64L150 98M110 64L92 104M110 64L128 104"/>'+gnd)+'</g><g transform="translate(0 158)">'
  +cell(5,'Yagi, suunaga paremale','<path class="ln" d="M40 65H185M110 65V122"/><path class="wv" d="M45 20V110M92 26V104M140 31V99M182 34V96"/>'+gnd)
- +cell(240,'täislaineraam','<path class="wv" d="M65 20H155V98H65Z"/><path class="ln" d="M110 98V122"/>'+gnd)
+ +cell(240,'raamantenn','<path class="wv" d="M65 20H155V98H65Z"/><path class="ln" d="M110 98V122"/>'+gnd)
  +cell(475,'otsast toidetud traat','<path class="wv" d="M28 92L195 24"/><path class="ln" d="M20 88h16v14h-16zM28 102V122M195 24V122"/>'+gnd)+'</g>','Kuus antennitüüpi')
 antenni_korgus=svg(700,150,'<path class="gr" d="M0 128H700V150H0Z"/><path class="ln" d="M175 128V104M525 128V44"/><path class="wv" d="M130 104H220M480 44H570"/><path class="wd" d="M175 100V22M168 100L120 26M182 100L230 26"/><path class="wd" d="M532 40L655 8M518 40L395 8"/>'+tx(175,145,'madal: laine läheb üles, side lähedale','gt')+tx(525,145,'kõrge: laine läheb kaugele','gt'),'Antenni kõrgus ja kiirgusnurk')
 # ---------- antenni töö: vool ja pinge, kiirgusmuster ----------
@@ -55,6 +55,30 @@ def muster(x,nimi,nurk,g):
     return (f'<path class="th" d="M{x-104} 128A104 104 0 0 1 {x+104} 128"/><path class="wv" fill="none" d="M{x} 128L'+'L'.join(X(a,r) for a,r in p)+'Z"/>'
             +f'<path class="ln" d="M{x-108} 128H{x+108}"/>'+tx(x,150,f'kõrgus {nimi}')+tx(x,170,f'tugevaim {nurk}° all' if nurk<60 else "enamik läheb üles"))
 kiirgusmuster=svg(700,180,''.join(muster(118+232*i,*m) for i,m in enumerate(MUSTER)),'Dipooli kiirgus külgvaates kolmel kõrgusel')
-CSS='.fig{display:block;width:100%;max-width:700px;height:auto;margin:6px 0}.fig text{fill:var(--ink)}.fig .b{fill:var(--blue)}.fig .s{fill:var(--sun)}.fig .bt{fill:#fff}.fig .st,.fig .gt{fill:#11131a}.fig .ln{fill:none;stroke:var(--ink);stroke-width:2}.fig .th{fill:none;stroke:var(--line);stroke-width:1.5}.fig .wv{fill:none;stroke:var(--link);stroke-width:3;stroke-linejoin:round}.fig .wd{fill:none;stroke:var(--link);stroke-width:3;stroke-dasharray:5 5}.fig .sk{fill:#ffd21f}.fig .gr{fill:#8fce9b}'
+# ---------- ehitusjuhendite joonised ----------
+def moot(x1,y1,x2,y2,s,dx=0,dy=-8,a='middle'):
+    """Mõõtjoon kahe otsakriipsuga ja kiri selle juures."""
+    v=x1==x2;o=(f'M{x1} {y1}V{y2}M{x1-6} {y1}h12M{x2-6} {y2}h12' if v else f'M{x1} {y1}H{x2}M{x1} {y1-6}v12M{x2} {y2-6}v12')
+    return f'<path class="mt" d="{o}"/>'+tx((x1+x2)/2+dx,(y1+y2)/2+dy,s,'',a,19)
+T=lambda x,y,s,a='middle',c='':tx(x,y,s,c,a,19)
+ehita_gp=svg(700,420,'<path class="wd" d="M190 200L140 296M190 200L240 296"/><path class="wv" d="M190 190V50M190 200L87 303M190 200L293 303"/><path class="ln" d="M172 190h36v10h-36zM182 200v22h16v-22M190 222V400"/>'
+ +moot(150,50,150,190,'50 cm',-12,6,'end')+T(204,80,'kiirgur','start')+T(204,392,'kaabel','start')+T(190,30,'küljelt')
+ +T(20,335,'4 vastukaalu,','start')+T(20,360,'igaüks 52 cm','start')+'<path class="mt" d="M190 200H290M250 200A60 60 0 0 1 232 242"/>'+T(262,232,'45°','start')
+ +'<path class="wv" d="M510 160L440 90M590 160L660 90M510 240L440 310M590 240L660 310"/><rect x="500" y="150" width="100" height="100" rx="8" class="pl"/><circle cx="550" cy="200" r="27" class="ln"/><circle cx="550" cy="200" r="8" class="b"/><path class="ln" d="M505 155l10 10M595 155l-10 10M505 245l10 -10M595 245l-10 -10"/>'
+ +T(550,30,'pesa SO-239 pealt')+T(550,58,'keskel kiirgur')+T(550,350,'nurkade aukudes')+T(550,375,'vastukaalud'),'2 m vertikaali ehitus: kiirgur 50 cm, neli 52 cm vastukaalu 45 kraadi all')
+puu=lambda x:f'<circle cx="{x}" cy="62" r="42" class="gr"/><path class="ln" d="M{x} 62V240"/>'
+ehita_dipool=svg(700,470,'<path class="gr" d="M0 240H700V256H0Z"/>'+puu(48)+puu(652)
+ +'<path class="mt" d="M48 62L128 70M572 70L652 62" stroke-dasharray="6 5"/><path class="wv" d="M142 72Q240 84 334 86M366 86Q460 84 558 72"/><path class="ln" d="M128 64h14v14h-14zM558 64h14v14h-14zM334 76h32v22h-32zM350 98V240"/>'
+ +moot(142,46,334,46,'19,6 m')+moot(366,46,558,46,'19,6 m')+T(110,104,'nöör')+T(150,124,'isolaator','start')+T(362,140,'balun ja kaabel','start')+moot(300,98,300,240,'umbes 10 m',-12,6,'end')
+ +T(150,292,'traadi ots')+'<rect x="70" y="350" width="110" height="34" rx="10" class="pl"/><circle cx="90" cy="367" r="7" class="ln"/><circle cx="160" cy="367" r="7" class="ln"/><path class="mt" d="M10 367H84" stroke-dasharray="6 5"/><path class="wv" d="M330 367H198Q176 350 160 367Q176 384 198 367"/><path class="ln" d="M200 360v14M208 360v14M216 360v14M224 360v14M232 360v14"/>'
+ +T(40,346,'nöör')+T(125,412,'isolaator')+T(222,346,'keera ümber','start')
+ +T(540,292,'keskplaat')+'<rect x="460" y="310" width="160" height="100" rx="8" class="pl"/><path class="wv" d="M370 332H480V346H500M690 332H600V346H580"/><circle cx="480" cy="332" r="6" class="ln"/><circle cx="600" cy="332" r="6" class="ln"/><rect x="500" y="336" width="80" height="50" rx="5" class="b"/>'+tx(540,367,'1 : 1','bt','middle',19)+'<path class="ln" d="M534 386V450M546 386V450"/>'+T(558,440,'kaabel','start')+T(448,440,'tõmme on plaadil'),'80 m traatdipooli ehitus')
+ehita_yagi=svg(700,470,'<rect x="82" y="222" width="400" height="12" rx="4" class="pl"/><path class="lt" d="M100 70V386M242 90V223M242 233V366M465 94V362"/>'
+ +T(100,30,'reflektor')+T(100,54,'105,1 cm')+T(256,30,'aktiivne element')+T(256,54,'2 × 45,1 cm')+T(465,30,'direktor')+T(465,54,'89,2 cm')
+ +moot(100,420,242,420,'20,3 cm',0,28)+moot(242,420,465,420,'31,8 cm',0,28)
+ +'<path class="ln" d="M310 190h90m-9 -7l9 7l-9 7"/>'+T(355,176,'suund')
+ +T(612,110,'ühendus')+'<path class="lt" d="M612 130V208M612 238V316"/><path class="wv" d="M612 198H660Q672 198 672 210V236Q672 248 660 248H612"/><path class="ln" d="M530 190H596M530 256H596M530 190Q520 223 530 256M524 223H500"/>'
+ +T(590,180,'kesksoon','end')+T(590,282,'varjestus','end')+T(650,180,'U-traat')+T(612,344,'vahe 2,5 cm'),'Mõõdulindist Yagi pealtvaates ja aktiivse elemendi ühendus')
+CSS='.fig{display:block;width:100%;max-width:700px;height:auto;margin:6px 0}.fig text{fill:var(--ink)}.fig .b{fill:var(--blue)}.fig .s{fill:var(--sun)}.fig .bt{fill:#fff}.fig .st,.fig .gt{fill:#11131a}.fig .ln{fill:none;stroke:var(--ink);stroke-width:2}.fig .th{fill:none;stroke:var(--line);stroke-width:1.5}.fig .wv{fill:none;stroke:var(--link);stroke-width:3;stroke-linejoin:round}.fig .wd{fill:none;stroke:var(--link);stroke-width:3;stroke-dasharray:5 5}.fig .sk{fill:#ffd21f}.fig .gr{fill:#8fce9b}.fig .mt{fill:none;stroke:var(--soft,#555b68);stroke-width:1.5}.fig .pl{fill:var(--old,#fff1b8);stroke:var(--ink);stroke-width:2}.fig .lt{fill:none;stroke:var(--sun);stroke-width:11;paint-order:stroke}'
 JOONISED={"vooluahel":circ,"siinus":sine,"tingmargid":sym,"toiteplokk":psu,"saatja":txb,"vastuvotja":rxb,"modulatsioon":modw(),"levi":hop,"dipool":dip,"antennituubid":antennituubid,"antenni-korgus":antenni_korgus,
- "antenni-vool":antenni_vool,"kiirgusmuster":kiirgusmuster}
+ "antenni-vool":antenni_vool,"kiirgusmuster":kiirgusmuster,"ehita-gp":ehita_gp,"ehita-dipool":ehita_dipool,"ehita-yagi":ehita_yagi}

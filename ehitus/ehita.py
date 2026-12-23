@@ -53,7 +53,7 @@ def sagedustabel():
 
 TABELID = {
     "sagedused": sagedustabel,
-    "antenni-moodud": lambda: tabel(["Ala", "MHz", "Dipool kokku", "Üks haru või veerandlaine", "Täislaineraam"],
+    "antenni-moodud": lambda: tabel(["Ala", "MHz", "Dipool kokku", "Üks haru või veerandlaine", "Raamantenn"],
                                     [(a, str(f).replace(".", ","), moot(143 / f), moot(71.5 / f), moot(306 / f)) for a, f in ANTENNISAGEDUSED]),
     "linnad": lambda: tabel(["Linn", "Lokaator"] * 2,
                             [sum(([x["linn"], lokaator(x["laius"], x["pikkus"])] for x in LINNAD[i:i + 2]), []) for i in range(0, len(LINNAD), 2)]),
@@ -207,20 +207,53 @@ def ehita_leht(lehti, artifact=False):
 
 
 # ---------- PDF ----------
-def tryki_html():
-    plaan = ('<ol class="plan">' + "".join(f'<li><b>{e(x["samm"])}</b>: teema ' + ", ".join(f'{n} ({e(TEEMAD[n - 1]["pealkiri"].lower())})' for n in x["teemad"]) + "</li>" for x in OPPEPLAAN)
-             + "<li><b>Proovieksam</b>: vali igast teemast mõni küsimus ja kontrolli vastuseid lõpust.</li></ol>")
-    algus = leht("alusta", False).replace('<ol class="plan" id="plan"></ol>', plaan)
+def sisukord(lk):
+    """PDF-i teine leht. lk: ankru nimi -> leheküljenumber."""
+    def rida(ankur, nimi, lisa="", nr=""):
+        return (f'<li><a href="#{ankur}"><b class="nr">{nr}</b><span>{e(nimi)}</span><small>{e(lisa)}</small><i></i><b>{lk.get(ankur, 0) or "00"}</b></a></li>')
+
+    def osa(pealkiri, read):
+        return f'<h2>{e(pealkiri)}</h2><ul class="sk">' + "".join(read) + "</ul>"
+    arv = [sum(q["m"] == n for q in Q) for n in range(1, len(TEEMAD) + 1)]
+    return (osa("Alustuseks", [rida("plaan", "Õppeplaan", "mis järjekorras õppida"), rida("sonastik", "Sõnastik", f"{len(SONASTIK)} sõna"), rida("kuula", "Kuula kohe, ilma jaama ja loata", "vastuvõtjad internetis"),
+                               rida("alused", "Alused", f"{len(ALUSED)} lühikest peatükki")])
+            + osa("Eksami teemad", [rida(f"teema-{n}", t["pealkiri"], f"{arv[n - 1]} küsimust", n) for n, t in enumerate(TEEMAD, 1)])
+            + osa("Lisad huvilisele", [rida("lisa-antennid", "Antennid", "valik, mõõdud ja ehitamine"), rida("lisa-sagedused", "Kus tohib rääkida", "sagedused"),
+                                               rida("lisa-qth", "QTH ja lokaator", "asukoht eetris")])
+            + osa("Kontrolli ennast", [rida("vastused", "Vastused", "kiire tabel"), rida("selgitused", "Vastuste selgitused", "miks just see vastus")]))
+
+
+def oppeplaan(lk):
+    """PDF-i kolmas leht: õppimise järjekord koos kastidega, kuhu linnuke teha."""
+    o = ""
+    for n, x in enumerate(OPPEPLAAN, 1):
+        o += f'<div class="samm"><b class="sn">{n}</b><div><h3>{e(x["samm"])}</h3>' + "".join(
+            f'<p><a href="#teema-{t}"><i class="kast"></i>Teema {t}. {e(TEEMAD[t - 1]["pealkiri"])}<span>lk {lk.get(f"teema-{t}", 0) or "00"}</span></a></p>' for t in x["teemad"]) + "</div></div>"
+    n = len(OPPEPLAAN) + 1
+    o += (f'<div class="samm"><b class="sn">{n}</b><div><h3>Proovieksam</h3><p><i class="kast"></i>Vali igast teemast mõni küsimus, kokku 20<span></span></p>'
+          f'<p><a href="#vastused"><i class="kast"></i>Kontrolli vastuseid, 15 õiget on läbitud<span>lk {lk.get("vastused", 0) or "00"}</span></a></p></div></div>')
+    return ('<p>Teemade numbrid on eksami järjekorras, aga algajal on lihtsam õppida nii. Loe teema läbi, vasta selle küsimustele ja tee kasti linnuke, kui saad enamiku õigeks.</p>'
+            f'<p>Kui sa raadiost midagi ei tea, loe enne läbi raamatu esimene leht. Kui mõni sõna on võõras, vaata sõnastikku (lk {lk.get("sonastik", 0) or "00"}). Kui mõni asi jääb segaseks, otsi selle kohta peatükk osast „Alused“ (lk {lk.get("alused", 0) or "00"}).</p>' + o)
+
+
+def tryki_html(lk):
+    algus, n = re.subn(r"<div><h2>Õppeplaan</h2>.*?</ol></div>", "", leht("alusta", False), flags=re.S)
+    assert n == 1, "failis alusta.html ei leitud õppeplaani"
+    assert algus.count("<div><h2>Sõnastik</h2>") == 1, "failis alusta.html ei leitud sõnastikku"
     algus = algus.replace('<dl class="pairs" id="dict"></dl>', '<dl class="pairs">' + "".join(f"<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>" for a, b in SONASTIK) + "</dl>")
     algus = re.sub(r"<style>.*?</style>", "", algus, flags=re.S)
     algus = re.sub(r'<a href="#[^"]*">(.*?)</a>', r"„\1“", algus)
     algus = re.sub(r'<a href="([^"]+)">(.*?)</a>', r'<b>\2</b> <span class="u">\1</span>', algus)
 
+    # Avalehele jääb tutvustus, sõnastik ja kuulamine lähevad pärast õppeplaani.
+    avaleht, edasi = algus.split("<div><h2>Sõnastik</h2>")
+    edasi = '<div id="sonastik"><h1>Sõnastik</h1>' + edasi
+
     def lihttabel(v, read):
         return "<table><tr>" + "".join(f"<th>{e(c)}</th>" for c in v) + "</tr>" + "".join("<tr>" + "".join(f"<td>{e(str(c))}</td>" for c in r) + "</tr>" for r in read) + "</table>"
     o = ""
     for i, (t, M) in enumerate(zip(TEEMAD, MORE), 1):
-        o += (f'<section class="t"><h1>{i}. {e(t["pealkiri"])}</h1><ul>' + "".join(f"<li>{e(x)}</li>" for x in t["kokkuvote"])
+        o += (f'<section class="t" id="teema-{i}"><h1>{i}. {e(t["pealkiri"])}</h1><ul>' + "".join(f"<li>{e(x)}</li>" for x in t["kokkuvote"])
               + f'</ul><p class="trap"><b>Pane tähele.</b> {e(t["pane_tahele"])}</p>' + "".join(f'<div class="k"><h3>{e(a)}</h3><p>{e(c)}</p></div>' for a, c in M["b"]))
         if M.get("t"):
             o += lihttabel(*M["t"])
@@ -243,21 +276,25 @@ def tryki_html():
     css = (EHITUS / "trykk.css").read_text(encoding="utf-8").replace("/*JOONISED*/", JOONISTE_CSS)
     return f'''<!DOCTYPE html><html lang="et"><head><meta charset="utf-8"><title>Raadioamatööri D-klassi õpik</title><style>{fondid()}{css}</style></head><body>
 <h1 style="font-size:28pt">Raadioamatööri D-klassi õpik</h1><p>150 küsimust 12 teemas koos konspektiga. Eksamil on 20 küsimust, läbimiseks on vaja 15 õiget, aega on kuni kaks tundi. Lisaks tuleb pidada üks FM-raadioside.</p>
-<p><b>Kuidas kasutada:</b> loe teema läbi, märgi küsimustes oma vastus ruutu ja kontrolli raamatu lõpust. Seal on kiire vastuste tabel ja selgitused.</p>{algus}
-<section class="new">{alused(False)}</section>{o}<section class="new an1"><h1>Lisa: antennid</h1>{leht("antennid", False)}</section><section class="new"><h1>Lisa: kus tohib rääkida</h1>{leht("sagedused", False)}</section><section class="new q1"><h1>Lisa: QTH ja lokaator</h1>{leht("qth", False)}</section>
-<section class="new"><h1>Vastused</h1><p>Number on küsimuse number teema sees, täht on õige vastus.</p>{voti}</section>
-<section class="new"><h1>Vastuste selgitused</h1>{seletused}
+{avaleht}
+<section class="new"><h1>Sisukord</h1><p><b>Kuidas kasutada:</b> loe teema läbi, märgi küsimustes oma vastus ruutu ja kontrolli raamatu lõpust.</p>{sisukord(lk)}</section>
+<section class="new" id="plaan"><h1>Õppeplaan</h1>{oppeplaan(lk)}</section><section class="new">{edasi}</section>
+<section class="new" id="alused">{alused(False)}</section>{o}<section class="new an1" id="lisa-antennid"><h1>Lisa: antennid</h1>{leht("antennid", False)}</section><section class="new" id="lisa-sagedused"><h1>Lisa: kus tohib rääkida</h1>{leht("sagedused", False)}</section><section class="new q1" id="lisa-qth"><h1>Lisa: QTH ja lokaator</h1>{leht("qth", False)}</section>
+<section class="new" id="vastused"><h1>Vastused</h1><p>Number on küsimuse number teema sees, täht on õige vastus.</p>{voti}</section>
+<section class="new" id="selgitused"><h1>Vastuste selgitused</h1>{seletused}
 {koostajad(False)}</section></body></html>'''
 
 
 def tee_pdfid():
     import os
     from playwright.sync_api import sync_playwright
+    from pypdf import PdfReader
     harjutus = (SISU / "lehed/pmr-harjutus.html").read_text(encoding="utf-8").replace("{{fondid}}", fondid()).replace("{{aadress}}", LYHIAADRESS)
     lehti = {}
     with sync_playwright() as p:
         b = p.chromium.launch(executable_path=os.environ.get("CHROME") or None, args=["--no-sandbox"])
-        for nimi, sisu, jalus in (("D-klassi-opik", tryki_html(), True), ("PMR-harjutus", harjutus, False)):
+
+        def tryki(nimi, sisu, jalus):
             f = VALJA / f"{nimi}.tmp.html"
             f.write_text(sisu, encoding="utf-8")
             g = b.new_page()
@@ -265,14 +302,23 @@ def tee_pdfid():
             g.evaluate("document.fonts.ready")
             g.wait_for_timeout(300)
             k = dict(display_header_footer=True, header_template="<span></span>", footer_template='<div style="font-size:8pt;width:100%;text-align:center"><span class="pageNumber"></span> / <span class="totalPages"></span></div>', outline=True) if jalus else {}
-            andmed = g.pdf(path=str(VALJA / f"{nimi}.pdf"), prefer_css_page_size=True, print_background=True, tagged=True, **k)
+            g.pdf(path=str(VALJA / f"{nimi}.pdf"), prefer_css_page_size=True, print_background=True, tagged=True, **k)
+            g.close()
             f.unlink()
-            n = max(int(x) for x in re.findall(rb"/Type\s*/Pages\b[^>]*?/Count\s+(\d+)|/Count\s+(\d+)[^>]*?/Type\s*/Pages\b", andmed) for x in x if x)
-            print(f"{nimi}.pdf: {n} lk")
-            lehti[f"{nimi}.pdf"] = n
-            if not jalus:
-                assert n == 1, "Harjutusleht peab mahtuma ühele lehele"
+            r = PdfReader(VALJA / f"{nimi}.pdf")
+            lehti[f"{nimi}.pdf"] = len(r.pages)
+            return {a.lstrip("/"): r.get_destination_page_number(d) + 1 for a, d in r.named_destinations.items()}
+        # Sisukorra numbrid selguvad alles valmis PDF-ist, seepärast trükitakse õpik kaks korda.
+        lk = tryki("D-klassi-opik", tryki_html({}), True)
+        uus = tryki("D-klassi-opik", tryki_html(lk), True)
+        assert lk and uus == lk, "sisukorra leheküljenumbrid ei klapi"
+        ankrud = set(re.findall(r'href="#([^"]+)"', sisukord({}) + oppeplaan({})))
+        assert ankrud <= set(lk), f"sisukorras puudub lehekülg: {ankrud - set(lk)}"
+        tryki("PMR-harjutus", harjutus, False)
+        assert lehti["PMR-harjutus.pdf"] == 1, "Harjutusleht peab mahtuma ühele lehele"
         b.close()
+    for nimi, n in lehti.items():
+        print(f"{nimi}: {n} lk")
     return lehti
 
 

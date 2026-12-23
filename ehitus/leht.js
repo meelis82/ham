@@ -77,7 +77,7 @@ if(self===top&&/^https?:$/.test(location.protocol)){const B=$('mapb');B.hidden=f
  document.head.append(c,s)}}
 const AB=[['80 m',3.65],['10 m',28.5],['6 m',51],['4 m',70.2],['2 m',145],['70 cm',433.5],['23 cm',1297]],mm=v=>(v>=3?v.toFixed(2)+' m':v>=1?v.toFixed(2)+' m':(v*100).toFixed(1)+' cm').replace('.',',');
 $('afb').innerHTML=AB.map(b=>`<button data-f="${b[1]}">${b[0]}</button>`).join('');
-const ant=()=>{const f=+$('af').value.trim().replace(',','.');$('ao').innerHTML=f>=1&&f<=3000?[['Dipool kokku',143/f],['Dipooli üks haru',71.5/f],['Veerandlaine varras',71.5/f],['Radiaal (4 tk)',75/f],['Täislaineraam',306/f],['Lainepikkus',300/f]].map(x=>`<p><span>${x[0]}</span><b>${mm(x[1])}</b></p>`).join(''):'<p>Kirjuta sagedus vahemikus 1–3000 MHz, näiteks 145 või 28,5.</p>'};
+const ant=()=>{const f=+$('af').value.trim().replace(',','.');$('ao').innerHTML=f>=1&&f<=3000?[['Dipool kokku',143/f],['Dipooli üks haru',71.5/f],['Veerandlaine varras',71.5/f],['Vastukaal (4 tk)',75/f],['Raamantenn',306/f],['Lainepikkus',300/f]].map(x=>`<p><span>${x[0]}</span><b>${mm(x[1])}</b></p>`).join(''):'<p>Kirjuta sagedus vahemikus 1–3000 MHz, näiteks 145 või 28,5.</p>'};
 $('af').oninput=ant;$('afb').onclick=e=>{const b=e.target.closest('[data-f]');if(b){$('af').value=b.dataset.f.replace('.',',');ant()}};
 // Aadress pannakse kokku skriptis, et lihtsad robotid seda lehe koodist ei korjaks.
 const mail=/*MEIL*/.join(String.fromCharCode(64));document.querySelectorAll('.mail').forEach(a=>{a.href='mailto:'+mail+'?subject='+encodeURIComponent('D-klassi õpik');a.textContent=mail});
