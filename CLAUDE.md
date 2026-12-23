@@ -42,6 +42,7 @@ Enne iga commit'i peavad `kontroll.py` ja `ehita.py` veata läbi minema. GitHub 
 - Vananenud küsimused jäävad alles, sest need võivad eksamil tulla. 220 V ei vaja märkust.
 - Lugeja ei tea raadiost midagi. Lühikesed laused, iga uus mõiste selgita esimesel kasutamisel.
 - Sideharjutus kriisiraadios on „õppus“, mitte „harjutus“.
+- Ära tõlgi termineid inglise keelest otse. Võta sõna ERAÜ A-, B- või D-klassi küsimustikust või Amburi lehelt. Kokku lepitud: vastukaal (mitte radiaal ega maandustasand), surnud tsoon, seisulainetegur, antenni ekvivalent, müralukustus, S-pall, raamantenn, ribalaius, kasutegur, kesksoon ja varjestus.
 - Mis läheb eksamist kaugemale, selle juurde kirjuta, et eksamil seda ei küsita.
 - Ära mõtle välja numbreid, sagedusi ega reegleid. Kasuta allikat ja lisa see faili `sisu/allikad.yaml`. Kui sa ei leia allikat, ütle seda.
 - Õigusaktide ja võimsuste puhul kontrolli kehtivat teksti Riigi Teatajast.
@@ -53,6 +54,7 @@ Enne iga commit'i peavad `kontroll.py` ja `ehita.py` veata läbi minema. GitHub 
 - Kirjatüüp Archivo tuleb kaustast `ehitus/fondid/`. Serveri versioon ei lae midagi võõrastelt aadressidelt enne, kui kasutaja nuppu vajutab.
 - Edenemine salvestub ainult kasutaja brauserisse. Jälgimist ega vorme lehele ei lisata.
 - PMR-harjutusleht peab mahtuma ühele lehele.
+- PDF-i 1. leht on tutvustus („Mis juhtub, kui keegi raadiosse räägib“), 2. leht sisukord ja 3. leht õppeplaan. Tutvustus peab mahtuma ühele lehele. Leheküljenumbrid tulevad ehitusel valmis PDF-ist, neid käsitsi ei kirjutata.
 
 ## Avaldamine
 
