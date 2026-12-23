@@ -26,7 +26,7 @@
     - 'Võrgupinge 230 V on efektiivväärtus: nii tugev on selle mõju. Laine tipp ulatub umbes 325 voldini.'
   joonis: siinus
   valem: Lainepikkus (m) = 300 / sagedus (MHz)
-  naide: '300 on valguse kiirus miljonites meetrites sekundis. 7 MHz: 300 / 7 = 43 m. 100 MHz (FM-raadio): 300
+  naide: '300 on valguse kiirus miljonites meetrites sekundis. 145,5 MHz: 300 / 145,5 = 2,06 m. 100 MHz (FM-raadio): 300
     / 100 = 3 m.'
 
 - pealkiri: Komponendid ja skeemi lugemine
@@ -68,7 +68,7 @@
   tekst:
     - Saatja loob täpse sagedusega laine, paneb sellele hääle peale ja võimendab. Lõpus eemaldab filter
       soovimatud lisalained.
-    - 'Need lisalained on harmoonilised: põhisageduse kordsed. 145 MHz saatja kolmas harmooniline on 435
+    - 'Need lisalained on harmoonilised: põhisageduse kordsed. 145,5 MHz saatja kolmas harmooniline on 436,5
       MHz, mis langeb 70 cm alale. Hea filter hoiab need nõrgana.'
   joonis: saatja
   valem: 'Detsibell: 3 dB on kaks korda, 6 dB neli korda, 10 dB kümme korda rohkem võimsust.'
@@ -164,7 +164,7 @@
     - Kõrgus ja vaba ümbrus on tähtsamad kui antenni hind.
   joonis: dipool
   valem: Dipooli pikkus (m) = 143 / sagedus (MHz)
-  naide: '145 MHz: 143 / 145 = 0,99 m. 28,5 MHz: 143 / 28,5 = 5,0 m.'
+  naide: '145,5 MHz: 143 / 145,5 = 0,98 m. 3,67 MHz: 143 / 3,67 = 39 m.'
 
 - pealkiri: Jaama töö ja logi
   teemad: [11, 12]
